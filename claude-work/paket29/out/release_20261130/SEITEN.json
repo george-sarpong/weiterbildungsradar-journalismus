@@ -1,0 +1,26 @@
+{
+ "auftrag": [
+  "E311",
+  "E312"
+ ],
+ "stichtag": "2026-11-30",
+ "fusszeile": "Stand der Angaben: 30.11.2026",
+ "sitemap_methodik_lastmod": [
+  "2026-11-17",
+  "2026-11-30"
+ ],
+ "vorher": {
+  "404.html": "6f4c68a30d91194c0eca267053df3865c75e5081074f42797466a54f05fc05fd",
+  "datenschutz.html": "39f85ee9a4a782e512e7a3dab9117118e00a8925c7c85adc738484ef099a1fee",
+  "impressum.html": "f046c21bf399f4627aa7bee3be87a38462da02775f581d04391e0e9312f107a1",
+  "methodik.html": "30588ade8076889c3b5a27888adf1571095e2eb54d2f4f8ce01f46e40f683144",
+  "sitemap.xml": "674b9e9112ef930f6387115e8df44f7a5dd3cc73f635eaec84a538d6db7ea04e"
+ },
+ "nachher": {
+  "404.html": "09439848e0796b3eb388923d76dabb4f405c51603ecf36b69d3e603b42dfa11c",
+  "datenschutz.html": "b2d1e2b6e6192aa8e82dd37448d9f97252f6a65548fb1315aef7de3912324de2",
+  "impressum.html": "058703a9c1387f87723643b519babc28867ba09a01a622a257611d92b550408a",
+  "methodik.html": "77c49119878d02e1acc0c76ea789f5ca009e82b55358a69450736b26849c4dda",
+  "sitemap.xml": "1e4c8d82ed54c583302563c69b0c66512c304ca0627579b23ae5e220d9effa9a"
+ }
+}

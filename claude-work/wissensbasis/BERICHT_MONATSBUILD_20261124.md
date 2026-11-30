@@ -95,6 +95,8 @@ Beleg: [GEPRÜFT] von Claude gemessen oder getestet.
 - **Release-Kandidat** `mediaskills_monatsbuild_20261130.zip` (Stichtag 30.11.2026): 1'016 Angebote (CH 936, AT 76, LI 4), 15 Dateien in website/, 2,23 MB, optimiert nach E296, `SHA256SUMS.txt` neben website/, `.htaccess` bleibt unverändert. Bauprotokoll `paket29/out/release_20261130/`. Sichtbar am 24.11. 1'051, am 30.11. 1'016 (35 abgelaufen).
 - **Tests** [GEPRÜFT]: Eingang 26 Dateien ohne Fehler, P24 14/14, Nachträge 14/14, P30 34/34, `test_paket29.py` 9/1 (P12 +3'977 Byte, Art wie E253), Anzeige P01, P03, P05, P06, P08 PASS, P04 PASS mit nachgemessener Sollliste 30.11. (627 Zeilen; der erste Lauf war FAIL, weil ich die 40'112 Wortproben der Messung mit angehängt hatte), Stufe 1 35/0/4 an 30.11. und 09.12., Unterseiten pixelgleich.
 
+- **Nachtrag 30.11. (E311–E313):** Methodik mit Satz zum Prüfabruf und Abschnitt «Einsatz von KI» (E311), Fusszeile der Unterseiten «Stand der Angaben: 30.11.2026» = Build-Stichtag (E312), sitemap lastmod Methodik 30.11. Umsetzung `paket29/scripts/seiten_release.py` nach `optimiere_release.py`; geändert nur 404, Datenschutz, Impressum, Methodik und sitemap.xml (`release_20261130/SEITEN.json`). Paket `mediaskills_monatsbuild_20261130_v2.zip` freigegeben (E313). Für künftige Releases: Bau, dann `optimiere_release.py`, dann `seiten_release.py`.
+
 ## 2. Tests [GEPRÜFT]
 
 | Test | Ergebnis |
@@ -118,7 +120,7 @@ Beleg: [GEPRÜFT] von Claude gemessen oder getestet.
 2. erledigt: Testanpassung Q12 (E295), `test_paket30.py` 34/34.
 3. erledigt: Zweifelsfälle 95 (E291) verkleinert und entschieden (E302–E306, Lauf 041), §1e.
 4. erledigt: OFFER-SPC-011 archiviert (E309, Lauf 042; Eintrag passte zu keinem Kurs der Seite), sichtbar am 24.11. jetzt 1'051; V05 für v4 bestätigt (E307); UNIGE-V22-03, -004, -005, -009, -010 in Chrome belegt, keine Änderung (E308).
-5. erledigt: Routine-Eingang Lauf 043 (E310), Release-Kandidat 30.11. gebaut und getestet (§1f). Offen: Release-Freigabe; Wortlaut Methodik Prüfabruf und KI-Offenlegung (E188).
+5. erledigt: Routine-Eingang Lauf 043 (E310), Release-Kandidat 30.11. gebaut und getestet (§1f). Release v2 freigegeben (E313), Methodik E311, Fusszeile E312; Upload offen.
 
 ## 5. Nicht Teil dieses Monatsbuilds
 
