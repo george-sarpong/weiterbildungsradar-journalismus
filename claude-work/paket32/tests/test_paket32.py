@@ -1,5 +1,5 @@
 """Paket 32 Tests K03–K06 (SPEZIFIKATION_PAKET32_20261130.md §5): Fehlfälle L01–L08 je Regel, Gutfall, DJA-Fall,
-Messung A. Kopiert den Eingang in einen temporären Ordner, legt dort eine Testdatei 045_20261130_kernliste.csv an und
+Messung A. Kopiert den Eingang in einen temporären Ordner, legt dort eine Testdatei 999_20261130_kernliste.csv an und
 ruft scripts/eingang_pruefen.py auf; das Repo bleibt unverändert. Aufruf (aus claude-work/): python3 -I paket32/tests/test_paket32.py"""
 import csv, io, pathlib, shutil, subprocess, sys, tempfile
 R = pathlib.Path(__file__).resolve().parents[2]
@@ -46,7 +46,7 @@ def lauf(zeilen):
             basis.write_text((R / "daten/kernliste.csv").read_text(encoding="utf-8") + "\n".join(zeilen[1:]) + "\n", encoding="utf-8")
             zeilen = NEU(FREI2)
         kopf = [] if zeilen and zeilen[0].startswith("markt,") else [KOPF]
-        (e / "045_20261130_kernliste.csv").write_text("\n".join(kopf + zeilen) + "\n", encoding="utf-8")
+        (e / "999_20261130_kernliste.csv").write_text("\n".join(kopf + zeilen) + "\n", encoding="utf-8")
         return subprocess.run([sys.executable, "-I", str(R / "scripts/eingang_pruefen.py"), "--eingang", str(e), "--kernliste", str(basis)],
                               capture_output=True, text=True, cwd=R)
 
@@ -56,9 +56,10 @@ def main():
     for name, zeilen, regel in FAELLE:
         p = lauf(zeilen); out = p.stdout
         if regel is None:
-            gut = p.returncode == 0 and "KERNLISTE DE ALLE: abgedeckt 2 von 42" in out
+            soll = sum(1 for z in csv.DictReader(open(R / "paket3/out/kernliste_aktuell.csv", encoding="utf-8")) if z["markt"] == "DE" and z["status"] == "AUFGENOMMEN") + 1
+            gut = p.returncode == 0 and f"KERNLISTE DE ALLE: abgedeckt 2 von {soll} " in out
         else:
-            datei = "FEHLER kernliste.csv:" if zeilen[0] == "@BASIS" else "045_20261130_kernliste.csv"
+            datei = "FEHLER kernliste.csv:" if zeilen[0] == "@BASIS" else "999_20261130_kernliste.csv"
             gut = p.returncode == 1 and f" {regel} " in out and datei in out
         ok += gut
         print(("PASS " if gut else "FAIL ") + name + ("" if gut else "\n" + out[-600:]))

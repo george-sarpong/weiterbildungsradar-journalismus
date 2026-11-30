@@ -1,4 +1,4 @@
-# GESAMTWISSENSSTAND mediaskills.ch – Kurzfassung, Stand 30.11.2026 (E324)
+# GESAMTWISSENSSTAND mediaskills.ch – Kurzfassung, Stand 30.11.2026 (E325)
 
 Einstieg für jeden neuen Chat. Enthält nur, was gilt und was offen ist. Die Geschichte (Nachträge, Paketverläufe, frühere Zählstände, erledigte Owner-Punkte) steht unverändert in `CHRONIK_GESAMTWISSENSSTAND_BIS_20261130.md`; dort nachlesen, wenn ein früherer Stand oder Beleg gebraucht wird.
 Lesereihenfolge: dieses Dokument → `ENTSCHEIDUNGSREGISTER.csv` (Vorrang: jüngster datierter Owner-Entscheid) → jüngster Bericht (`BERICHT_PAKET32_20261130.md`) → bei Bedarf `ERLEDIGT.md`, die Chronik, ältere Berichte und Spezifikationen, `FACHROLLEN.md`, `QUELLENVERZEICHNIS.md`, `WIDERSPRUECHE.md`.
@@ -28,7 +28,7 @@ mediaskills.ch ist ein nicht-kommerzieller Weiterbildungsradar für Schweizer Me
 **Daten**
 - Nichts erfinden, Unbekanntes sichtbar, Herkunft je Feld, keine stillen Überschreibungen (E031, E047). Objektklassen trennen (E029); ein Angebot = ein Eintrag, Ort, Kursform, Sprache, Datum sind Eigenschaften der Durchführung (E138). Neue Angebote nur mit Angaben der Anbieterseite (E143). Vergangene Durchführungen bleiben, Angebote ohne aktuelle Kurse werden archiviert (HOLD, bleibt im Master, umkehrbar) (E014, E015).
 - Master `claude-work/paket3/out/master_3818_aktuell.csv` ist die einzige Quelle der Website (P24, P25); Generator `scripts/generator_website.py`.
-- Jede Änderung nur über `claude-work/eingang/` (E203), Kurzanleitung `eingang/LIESMICH.md`. Vier Dateiarten je Laufnummer in dieser Reihenfolge: `NNN_JJJJMMTT_anbieter.csv` (Regeln B01–B08), `…_kernliste.csv` (L01–L08, P32), `…_korrekturen.csv` (K01–K16), `…_neue_angebote.csv` (N01–N11, Scope-Code Pflicht, E205). Prüfen mit `python3 -I scripts/eingang_pruefen.py` (schreibt nichts), fortschreiben mit `python3 -I scripts/master_nachtraege.py --out paket3/out`. «wie oben» verboten (E204), Dubletten nur mit Owner-Entscheid (E206). Nächste freie Laufnummer: 045.
+- Jede Änderung nur über `claude-work/eingang/` (E203), Kurzanleitung `eingang/LIESMICH.md`. Vier Dateiarten je Laufnummer in dieser Reihenfolge: `NNN_JJJJMMTT_anbieter.csv` (Regeln B01–B08), `…_kernliste.csv` (L01–L08, P32), `…_korrekturen.csv` (K01–K16), `…_neue_angebote.csv` (N01–N11, Scope-Code Pflicht, E205). Prüfen mit `python3 -I scripts/eingang_pruefen.py` (schreibt nichts), fortschreiben mit `python3 -I scripts/master_nachtraege.py --out paket3/out`. «wie oben» verboten (E204), Dubletten nur mit Owner-Entscheid (E206). Nächste freie Laufnummer: 046.
 - Anbieter-Tabelle: Ausgangsstand `daten/anbieter.csv`, aktueller Stand `paket3/out/anbieter_aktuell.csv` (E214, E219); K15: Anbieterland = Sitzland der Kennung oder «nicht erfasst» (E218). Sitzland = Sitz des Anbieters mit Beleg (E065, E118): Domain-Endung .ch/.at/.li bzw. für deutsche Anbieter .de der Kursübersicht (E322 F1), Impressum geht vor (E123); Zweigniederlassung im CH-Handelsregister = CH (E132), Vereine und Stiftungen nach Impressum (E133).
 - Kernliste je Markt: Ausgangsstand `daten/kernliste.csv`, aktueller Stand `paket3/out/kernliste_aktuell.csv` (E222, P32); Status AUFGENOMMEN / PRUEFEN / NICHT_AUFGENOMMEN mit Grund, Abdeckung OFFEN / ERFASST / KEIN_PASSENDES_ANGEBOT mit Datum; Messung A in `eingang_pruefen.py`.
 - Länder: `release_markt`, `anbieter_land`, `durchfuehrungsort` (+ Sicherheitsgrad), `ch_zugang`, ISO-3166-1 (E043). CH-Zugang nie aus dem Anbieterland (E030); genannter CH-Durchführungsort = CH-Zugang JA (E066); deutsche Kurse: JA bei offener Anmeldung ohne Beschränkung (Wohnsitz, Mitgliedschaft, Arbeitgeber, Förderung), NEIN bei genannter Beschränkung, sonst «nicht erfasst»; Präsenz in Deutschland gilt als zugänglich (E321). Ort ohne Angabe: Schulregel MAZ Luzern, CFJM Lausanne, ZHdK Zürich, cap fotoschule Bern-Liebefeld, Canal9 Sierre (E134, E135), sonst nur mit Quelle (E136).
@@ -48,7 +48,7 @@ mediaskills.ch ist ein nicht-kommerzieller Weiterbildungsradar für Schweizer Me
 | Release-Bau | `paket29/scripts/release_monat.py <Stichtag> <Ziel>` (Bau, Optimierung, Seiten, Prüfsummen, ZIP; zwei Bauten bytegleich, E314) |
 | Master | 3'823 Zeilen × 130 Spalten (CH 1'228, AT 124, LI 5, DE 111, US 2'355; HOLD 203), Protokoll 14'337 Zeilen; SHA-256 5d82d9a1… |
 | Anbieter-Tabelle | 1'376 Anbieter (nach Lauf 044) |
-| Kernliste | DE 117 Einträge: AUFGENOMMEN 41, PRUEFEN 63, NICHT_AUFGENOMMEN 13; Abdeckung 0 von 41; CH, AT, LI, FR, IT noch ohne Kernliste |
+| Kernliste | DE 117 Einträge: AUFGENOMMEN 104 (medienspezifisch 71, allgemein 33), NICHT_AUFGENOMMEN 13 (nur Ausbildung); Owner hat alle Kandidaten aufgenommen (E325, Lauf 045); Abdeckung 0 von 104; CH, AT, LI, FR, IT noch ohne Kernliste |
 | DE im Master | 111 Zeilen bei 35 Anbietern, Stand R4/V112, nicht auf der Website; vor Übernahme Nachfolge- und Dublettenprüfung (E178) |
 | Aktualisierung | Vollauf 24.11.: Linkquote 95,6 %; offen für den Vollauf Ende Dezember: 125 GEAENDERT, 116 WERT_FEHLT, 133 CHROME (E310); 21 + 9 Angebote auf nicht lesbaren Websites (E281, E306) |
 | Letzter Commit | `claude/datenharmonisierung` nach P32 (siehe Bericht P32 §5 und Git-Log) |
@@ -57,7 +57,7 @@ Tests, die vor jedem Write laufen: `eingang_pruefen.py`, `scripts/test_paket24.p
 
 ## 4. Nächster Schritt
 
-1. Owner füllt das Prüfblatt Kernliste DE aus: https://claude.ai/artifact/QJXXuoKV8cRYkeUjnFtPna (Spalte «Dein Entscheid»; fünf mögliche Dubletten markiert). Claude übernimmt die Entscheide als Folgelauf.
+1. Prüfblatt Kernliste DE erledigt: alle Kandidaten aufgenommen (E325, Lauf 045).
 2. Nächster Teillauf Kernliste DE (BERICHT_PAKET32 §6): Volkshochschulen breit (Grossstädte, grenznah Lörrach, Weil am Rhein, Waldshut-Tiengen, Freiburg, Friedrichshafen, auch kleine), weitere DJV-Landesverbände, WPK, VDS, Rosa-Luxemburg- und Bosch-Stiftung, Landeszentralen, Hochschul-Zertifikate, private Foto-, Audio-, Sprech-, Lektoratsschulen.
 3. Danach Angebote DE je Anbieter der Kernliste über `eingang/` (CH-Zugang nach E321) und Prüfung der 111 DE-Zeilen (E178); DE auf der Website braucht einen eigenen Entscheid vor dem ersten DE-Release (Build, Methodik «Schweiz, Österreich und Liechtenstein», Länderfilter).
 4. Kernlisten FR, IT (und CH, AT, LI für Kriterium A).
@@ -66,7 +66,7 @@ Später: Seiten je Kurs, Sitemap mit Kursadressen, JSON-LD erst mit einem Hostin
 
 ## 5. Offen für den Owner
 
-1. Prüfblatt Kernliste DE (rund 30–40 Min.).
+1. erledigt: Prüfblatt Kernliste DE (E325).
 2. Projektregel 7 an E173 anpassen (kein Rollback mehr; Projektanweisungen).
 3. Testfragenliste D mit 50 Anfragen für den Beta-Ausstieg (E258; Claude legt vor).
 4. Test P27 (`paket27/tests/test_paket27.py`) an die Angebote aus Lauf 035 anpassen (bricht an OFFER-HEVS-006 ab; Testanpassung wie E199).
