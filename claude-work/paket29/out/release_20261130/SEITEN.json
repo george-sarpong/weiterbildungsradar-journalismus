@@ -1,7 +1,8 @@
 {
  "auftrag": [
   "E311",
-  "E312"
+  "E312",
+  "E314"
  ],
  "stichtag": "2026-11-30",
  "fusszeile": "Stand der Angaben: 30.11.2026",
@@ -20,7 +21,7 @@
   "404.html": "09439848e0796b3eb388923d76dabb4f405c51603ecf36b69d3e603b42dfa11c",
   "datenschutz.html": "b2d1e2b6e6192aa8e82dd37448d9f97252f6a65548fb1315aef7de3912324de2",
   "impressum.html": "058703a9c1387f87723643b519babc28867ba09a01a622a257611d92b550408a",
-  "methodik.html": "77c49119878d02e1acc0c76ea789f5ca009e82b55358a69450736b26849c4dda",
+  "methodik.html": "ce1dc01261532ccf9db6c6c67c56a28459fcc999424de894dc5c8da65e3659d8",
   "sitemap.xml": "1e4c8d82ed54c583302563c69b0c66512c304ca0627579b23ae5e220d9effa9a"
  }
 }

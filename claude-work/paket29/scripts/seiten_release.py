@@ -2,7 +2,7 @@
 1. Fusszeile der vier Unterseiten: «Datenstand: 30. September 2026» → «Stand der Angaben: TT.MM.JJJJ» = Build-Stichtag
    aus BAUPROTOKOLL.json (wie die Startseite, E154, E312).
 2. methodik.html: Satz zum Prüfabruf am Schluss von «Aktualisierung und abgelaufene Angebote» und neuer Abschnitt
-   «Einsatz von KI» direkt danach (Wortlaut vom Owner freigegeben, E311, E188).
+   «Einsatz von KI» direkt danach (Wortlaut vom Owner freigegeben, E311, E188; Satz zur Dokumentation präzisiert, E314).
 3. sitemap.xml: lastmod der Methodik = Build-Stichtag.
 4. SHA256SUMS.txt neben website/ neu; Nachweis SEITEN.json (Dateien vorher/nachher mit SHA-256).
 Bricht ab, ohne etwas zu ändern, wenn eine Fundstelle nicht genau einmal vorkommt.
@@ -23,9 +23,9 @@ KI_ANKER = '      <section class="content-section" aria-labelledby="klassifikati
 KI_ABSCHNITT = ('      <section class="content-section" aria-labelledby="ki">\n'
                 '        <h2 id="ki">Einsatz von KI</h2>\n'
                 "        <p>Recherche, Datenpflege und Programmierung erledigt zu grossen Teilen ein KI-System (Claude von "
-                "Anthropic); eine zweite KI (ChatGPT von OpenAI) prüft ausgewählte Schritte gegen. Jede Angabe ist mit "
-                "Quelle und Prüfdatum dokumentiert. Über Aufnahme, Zweifelsfälle und Veröffentlichung entscheidet der "
-                "Betreiber.</p>\n"
+                "Anthropic); eine zweite KI (ChatGPT von OpenAI) prüft ausgewählte Schritte gegen. Zu jedem Eintrag sind "
+                "Kurslink und Prüfdatum festgehalten, zu jeder Angabe ihre Herkunft. Über Aufnahme, Zweifelsfälle und "
+                "Veröffentlichung entscheidet der Betreiber.</p>\n"
                 "      </section>\n\n")
 SITEMAP_ALT = "<loc>https://mediaskills.ch/methodik.html</loc><lastmod>"
 
@@ -54,7 +54,7 @@ def main():
     for f, t in neu.items(): (web / f).write_text(t, encoding="utf-8", newline="")
     summen = "".join(f"{sha(p.read_bytes())}  website/{p.name}\n" for p in sorted(web.iterdir()) if p.is_file())
     (rel / "SHA256SUMS.txt").write_text(summen, encoding="utf-8", newline="")
-    (rel / "SEITEN.json").write_text(json.dumps({"auftrag": ["E311", "E312"], "stichtag": st.isoformat(), "fusszeile": f"Stand der Angaben: {d}",
+    (rel / "SEITEN.json").write_text(json.dumps({"auftrag": ["E311", "E312", "E314"], "stichtag": st.isoformat(), "fusszeile": f"Stand der Angaben: {d}",
         "sitemap_methodik_lastmod": [alt_lm, st.isoformat()], "vorher": vorher,
         "nachher": {f: sha((web / f).read_bytes()) for f in neu}}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"OK Seiten nachgeführt: Fusszeile «Stand der Angaben: {d}» in {len(SEITEN)} Seiten, Methodik +2 Absätze, sitemap {alt_lm} → {st}")
