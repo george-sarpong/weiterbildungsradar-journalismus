@@ -1,7 +1,8 @@
 """Paket 32 (SPEZIFIKATION_PAKET32_20261130.md §2 Schritt 4, E319–E323): erzeugt Lauf 044 aus der Kandidatenliste
 paket32/config/kandidaten_de.csv (aus dem Recherchebericht P32 vom 30.11.2026, von Hand übertragen):
 eingang/044_20261130_anbieter.csv (neue Anbieter, Sitzland nach F1) und eingang/044_20261130_kernliste.csv (Markt DE).
-Master unverändert. Bricht ab, wenn ein neuer Name normalisiert schon als Schreibweise eines Anbieters vorkommt.
+Master unverändert. Basis: paket32/config/anbieter_vor_044.csv (Anbieter-Tabelle vor Lauf 044, Commit d1e071c),
+damit der Lauf wiederholbar ist. Sitzland DE nur bei Domain-Endung .de der Kursübersicht (F1). Bricht ab, wenn ein neuer Name normalisiert schon als Schreibweise eines Anbieters vorkommt.
 Aufruf (aus claude-work/): python3 -I paket32/scripts/lauf_044.py"""
 import csv, json, pathlib, sys, urllib.parse
 sys.dont_write_bytecode = True
@@ -20,14 +21,14 @@ def de_domain(u):
 
 
 def main():
-    A = {z["anbieter_id"]: z for z in csv.DictReader(open(R / "paket3/out/anbieter_aktuell.csv", encoding="utf-8"))}
+    A = {z["anbieter_id"]: z for z in csv.DictReader(open(R / "paket32/config/anbieter_vor_044.csv", encoding="utf-8"))}   # Stand d1e071c, vor Lauf 044 (Gegenprüfung H2)
     belegt = {}
     for i, z in A.items():
         for s in json.loads(z["schreibweisen"]): belegt[E.norm_text(s)] = i
     nxt = max(int(i[4:]) for i in A) + 1
     an, kl, fehler = [], [], []
     for k in csv.DictReader(open(R / "paket32/config/kandidaten_de.csv", encoding="utf-8")):
-        u = k["kursuebersicht"]; dom = de_domain(u) or de_domain(k["quelle"].split(" ")[0])
+        u = k["kursuebersicht"]; dom = de_domain(u)   # F1: nur die Kursübersicht (Gegenprüfung B1)
         quelle = QV + k["quelle"]
         if k["anbieter_id"]:
             i = k["anbieter_id"]; a = A[i]

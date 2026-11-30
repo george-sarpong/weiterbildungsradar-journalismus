@@ -429,7 +429,11 @@ def wende_an(M, T, eingang, p25, bis=None, anbieter_basis=None, kernliste_basis=
         if bis is not None and nnn > bis: break
         if nnn > LAUF_P25: schritte(2)
         if k == 0 or liste[k - 1][0] != nnn: M.quellen = {}
-        if art == "kernliste" and M.kernliste is None: M.kernliste = Kernliste(kernliste_basis or R / "daten/kernliste.csv", T)
+        if art == "kernliste" and M.kernliste is None:
+            M.kernliste = Kernliste(kernliste_basis or R / "daten/kernliste.csv", T)
+            fl = [f"{M.kernliste.pfad}:{M.kernliste.zeilen[k]}:anbieter_id: L02 «{k[1]}» nicht in der Anbieter-Tabelle"
+                  for k in M.kernliste.by if k[1] not in M.anbieter.byid]
+            if fl: raise Abbruch(fl)
         anz = (anbieter_lauf(M, T, nnn, datum, p) if art == "anbieter" else kernliste_lauf(M, T, nnn, datum, p)
                if art == "kernliste" else korrekturen(M, T, nnn, datum, p)
                if art == "korrekturen" else neue_angebote(M, T, nnn, datum, p))
@@ -650,11 +654,17 @@ class Kernliste:
         pfad = pathlib.Path(pfad); n = pfad.name
         head, zeilen = lies(pfad, None, "L01")
         if head != KOPF_KL: raise Abbruch([f"{n}:1:-: L01 Kopf nicht genau «{','.join(KOPF_KL)}»"])
-        self.rows, self.by, self.proto = [], {}, []
+        self.rows, self.by, self.proto = [], {}, []; fehler = []
         for nr, w in zeilen:
             z = dict(zip(head, w)); k = (z["markt"], z["anbieter_id"])
             if k in self.by: raise Abbruch([f"{n}:{nr}:anbieter_id: L04 {k} doppelt"])
             self.by[k] = z; self.rows.append(z)
+            for c, regel, grund in kernliste_zeile_fehler(z): fehler.append(f"{n}:{nr}:{c}: {regel} {k}: {grund}")   # Gegenprüfung H3
+            if z["markt"] not in T.iso: fehler.append(f"{n}:{nr}:markt: L03 «{z['markt']}» kein ISO-3166-1-alpha-2-Code")
+            for c in ("herkunft", "register_id", "quelle"):
+                if not z[c].strip(): fehler.append(f"{n}:{nr}:{c}: L08 leer")
+        if fehler: raise Abbruch(fehler)
+        self.pfad = n; self.zeilen = {k: nr for nr, k in enumerate(self.by, 2)}
 
     def schreibe(self, tpfad, ppfad):
         with open(tpfad, "w", encoding="utf-8", newline="") as f:
@@ -675,6 +685,8 @@ def kernliste_zeile_fehler(z):
         except ValueError: f.append(("abdeckung_am", "L07", f"{z['abdeckung']} ohne gültiges Datum JJJJ-MM-TT"))
     elif z["abdeckung_am"]: f.append(("abdeckung_am", "L07", "Datum nur bei ERFASST oder KEIN_PASSENDES_ANGEBOT"))
     if z["abdeckung"] != "OFFEN" and z["status"] != "AUFGENOMMEN": f.append(("abdeckung", "L07", "Abdeckung nur bei AUFGENOMMEN"))
+    u = z["kursuebersicht"]
+    if u != NE and not re.fullmatch(r"https?://[^\s/]+\.[^\s]+", u): f.append(("kursuebersicht", "L05", f"«{u}» weder http(s)-Adresse noch «nicht erfasst»"))
     return f
 
 
@@ -741,7 +753,9 @@ def kernliste_abdeckung(M, wo):
         k = (z["markt"], z["anbieter_id"])
         if z["abdeckung"] == "ERFASST" and k not in da:
             n, nr, _ = M.quellen.get((("KL",) + k, "abdeckung"), (wo, "-", ""))
-            fehler.append(f"{n}:{nr}:abdeckung: L07 {k}: ERFASST, aber kein nicht gesperrtes Angebot mit release_markt {k[0]} im Master")
+            weg = sorted(r[ix["id"]] for r in M.rows if (r[ix["release_markt"]], r[ix["anbieter_id"]]) == k)
+            fehler.append(f"{n}:{nr}:abdeckung: L07 {k}: ERFASST, aber kein nicht gesperrtes Angebot mit release_markt {k[0]} im Master"
+                          + (f" (gesperrt oder Dublette: {', '.join(weg[:5])}; Quelle der Sperre im Protokoll)" if weg else ""))   # Gegenprüfung H5
     if fehler: raise Abbruch(fehler)
 
 

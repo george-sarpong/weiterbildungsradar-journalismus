@@ -29,6 +29,9 @@ FAELLE = [  # (Name, Zeilen, erwartete Regel oder None)
     ("L08 wie oben", NEU(FREI1, [OK("DE", FREI1, "kursuebersicht", "(neu)", "https://x.de", q="wie oben")]), "L08"),
     ("L08 Herkunft", NEU(FREI1, [OK("DE", FREI1, "kursuebersicht", "(neu)", "https://x.de", h="ERFUNDEN")]), "L08"),
     ("L08 Register", NEU(FREI1, [OK("DE", FREI1, "kursuebersicht", "(neu)", "https://x.de", r="E999")]), "L08"),
+    ("L05 Kursübersicht keine Adresse", NEU(FREI1, [OK("DE", FREI1, "kursuebersicht", "(neu)", "blabla")]), "L05"),
+    ("H3 Ausgangsstand ungültig", ["@BASIS", "DE,ANB-0001,XYZ,ALLGEMEIN,AUFGENOMMEN,,OFFEN,,nicht erfasst,RECHERCHE_P32,E322,x"], "L05"),
+    ("H3 Ausgangsstand Markt", ["@BASIS", "ZZ,ANB-0001,PRIVAT,ALLGEMEIN,AUFGENOMMEN,,OFFEN,,nicht erfasst,RECHERCHE_P32,E322,x"], "L03"),
     ("K04 Gutfall", NEU(FREI1) + NEU(FREI2, [OK("DE", FREI2, "status_grund", "(neu)", "NUR_AUSBILDUNG")], status="NICHT_AUFGENOMMEN")
         + [OK("DE", "ANB-0190", "abdeckung", "OFFEN", "ERFASST"), OK("DE", "ANB-0190", "abdeckung_am", "", "2026-11-30"),
            OK("DE", "ANB-0173", "abdeckung", "OFFEN", "KEIN_PASSENDES_ANGEBOT"), OK("DE", "ANB-0173", "abdeckung_am", "", "2026-11-30")], None),
@@ -37,10 +40,14 @@ FAELLE = [  # (Name, Zeilen, erwartete Regel oder None)
 
 def lauf(zeilen):
     with tempfile.TemporaryDirectory() as t:
-        e = pathlib.Path(t) / "eingang"; shutil.copytree(R / "eingang", e)
+        e = pathlib.Path(t) / "eingang"; shutil.copytree(R / "eingang", e); basis = R / "daten/kernliste.csv"
+        if zeilen and zeilen[0] == "@BASIS":   # Gegenprüfung H3: ungültiger Ausgangsstand, gültige Laufdatei
+            basis = pathlib.Path(t) / "kernliste.csv"
+            basis.write_text((R / "daten/kernliste.csv").read_text(encoding="utf-8") + "\n".join(zeilen[1:]) + "\n", encoding="utf-8")
+            zeilen = NEU(FREI2)
         kopf = [] if zeilen and zeilen[0].startswith("markt,") else [KOPF]
         (e / "045_20261130_kernliste.csv").write_text("\n".join(kopf + zeilen) + "\n", encoding="utf-8")
-        return subprocess.run([sys.executable, "-I", str(R / "scripts/eingang_pruefen.py"), "--eingang", str(e)],
+        return subprocess.run([sys.executable, "-I", str(R / "scripts/eingang_pruefen.py"), "--eingang", str(e), "--kernliste", str(basis)],
                               capture_output=True, text=True, cwd=R)
 
 
@@ -49,9 +56,10 @@ def main():
     for name, zeilen, regel in FAELLE:
         p = lauf(zeilen); out = p.stdout
         if regel is None:
-            gut = p.returncode == 0 and "KERNLISTE DE ALLE: abgedeckt 2 von 48" in out
+            gut = p.returncode == 0 and "KERNLISTE DE ALLE: abgedeckt 2 von 42" in out
         else:
-            gut = p.returncode == 1 and f" {regel} " in out and "045_20261130_kernliste.csv" in out
+            datei = "FEHLER kernliste.csv:" if zeilen[0] == "@BASIS" else "045_20261130_kernliste.csv"
+            gut = p.returncode == 1 and f" {regel} " in out and datei in out
         ok += gut
         print(("PASS " if gut else "FAIL ") + name + ("" if gut else "\n" + out[-600:]))
     print(f"{ok}/{len(FAELLE)}")

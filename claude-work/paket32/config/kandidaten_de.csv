@@ -2,10 +2,10 @@ anbieter_id,name,typ,bezug,status,status_grund,kursuebersicht,quelle
 ANB-0166,TIDE GmbH / TIDE.akademie,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.tidenet.de/akademie/kursuebersicht,https://www.tidenet.de/akademie/kursuebersicht
 ANB-0173,Berliner Journalistenschule,JOURNALISTENSCHULE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.berliner-journalisten-schule.de/seminarkalender/,https://www.berliner-journalisten-schule.de/seminare/moderation-im-fernsehen/
 ANB-0174,Hamburg Media School,HOCHSCHULE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.hamburgmediaschool.com/weiterbildung,https://www.hamburgmediaschool.com/weiterbildung/digitaler-journalismus/redaktion-als-organisation
-ANB-0175,Media Lab Bayern,MEDIENHAUS,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.media-lab.de/de/angebote/media-leadership-masterclass/,https://www.media-lab.de/de/events/media-innovation-slam-2026/
+ANB-0175,Media Lab Bayern,MEDIENHAUS,MEDIENSPEZIFISCH,PRUEFEN,,https://www.media-lab.de/de/angebote/media-leadership-masterclass/,"https://www.media-lab.de/de/events/media-innovation-slam-2026/ (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ANB-0176,Bonn Institute,MEDIENHAUS,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.bonn-institute.org/fuer-journalisten-redaktionen,https://www.bonn-institute.org/fuer-journalisten-redaktionen
 ANB-0177,dju in ver.di,VERBAND,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://dju.verdi.de/aus-und-weiterbildung,https://dju.verdi.de/aus-und-weiterbildung/++co++8ae23212-e54d-11e2-a183-525400438ccf
-ANB-0178,Netzwerk Recherche,VERBAND,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://netzwerkrecherche.org/blog/newsletter-263/,https://netzwerkrecherche.org/blog/newsletter-261/
+ANB-0178,Netzwerk Recherche,VERBAND,MEDIENSPEZIFISCH,PRUEFEN,,https://netzwerkrecherche.org/blog/newsletter-263/,"https://netzwerkrecherche.org/blog/newsletter-261/ (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ANB-0181,ifp,JOURNALISTENSCHULE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://journalistenschule-ifp.de/unsere-angebote,https://journalistenschule-ifp.de/unsere-angebote
 ANB-0184,Akademie der Deutschen Medien,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.medien-akademie.de/seminarkategorie/seminare/,https://www.medien-akademie.de/seminarkategorie/seminare/
 ANB-0185,Akademie für Publizistik,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.akademie-fuer-publizistik.de/seminare/alle-seminare,https://www.akademie-fuer-publizistik.de/seminare/alle-seminare
@@ -18,7 +18,7 @@ ANB-0191,Akademie der Bayerischen Presse,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENO
 ANB-0192,Leipzig School of Media,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.leipzigschoolofmedia.de/,https://www.leipzigschoolofmedia.de/datenjournalismus/
 ANB-0193,Journalistenakademie Dr. Hooffacker,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://shop.journalistenakademie.de/seminar-shop/,https://www.journalistenakademie.de/blog/2026/08/06/seminarprogramm-2026-fuer-journalismus-und-pr-texten/
 ANB-0194,JAB – Journalistische Aus- und Berufsbildung Baden-Württemberg,VERBAND,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://jab-bw.de/gesamtprogramm/,https://jab-bw.de/fachseminare/
-ANB-0197,publicon Medienakademie,MEDIENAKADEMIE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.publicon.org/,https://www.publicon.org/creatunity-camp-2026creator-feiern-drei-tage-glauben-kreativitaet-und-gemeinschaft/
+ANB-0197,publicon Medienakademie,MEDIENAKADEMIE,MEDIENSPEZIFISCH,PRUEFEN,,https://www.publicon.org/,"https://www.publicon.org/creatunity-camp-2026creator-feiern-drei-tage-glauben-kreativitaet-und-gemeinschaft/ (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ANB-0075,Deutsche Journalisten-Akademie (DJA),FERNSCHULE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://deutschejournalistenakademie.de/lehrgang/ki-fuer-journalismus/,https://deutschejournalistenakademie.de/lehrgang/unternehmerischer-journalismus/
 ANB-0165,Fernseh Akademie Mitteldeutschland,MEDIENAKADEMIE,MEDIENSPEZIFISCH,PRUEFEN,,https://fernseh-akademie.de/,"Master (R4, V112-Stand); im Recherchebericht P32 nicht belegt"
 ANB-0167,WAVE AKADEMIE für Digitale Medien,PRIVAT,ALLGEMEIN,PRUEFEN,,https://wave-akademie.de/,"Master (R4, V112-Stand); im Recherchebericht P32 nicht belegt"
@@ -78,7 +78,7 @@ ANB-0183,Reportageschule Reutlingen / VHS Reutlingen,JOURNALISTENSCHULE,MEDIENSP
 ,Hochschule Magdeburg-Stendal,HOCHSCHULE,MEDIENSPEZIFISCH,NICHT_AUFGENOMMEN,NUR_AUSBILDUNG,nicht erfasst,"Recherchebericht P32, Abschnitt «nur Ausbildung» (Master Cross Media)"
 ,Martin-Luther-Universität Halle-Wittenberg,HOCHSCHULE,MEDIENSPEZIFISCH,NICHT_AUFGENOMMEN,NUR_AUSBILDUNG,nicht erfasst,"Recherchebericht P32, Abschnitt «nur Ausbildung» (Master Online Radio)"
 ,Freie Journalistenschule,FERNSCHULE,MEDIENSPEZIFISCH,PRUEFEN,,http://www.freie-journalistenschule.de,"https://www.fernstudi.net/weiterbildung/medien/journalismus/11834 (Fernlehrgang, Abgrenzung Ausbildung offen)"
-,Reporterfabrik (CORRECTIV),FERNSCHULE,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://reporterfabrik.org/,https://correctiv.org/aktuelles/bildung/reporterfabrik/2022/10/12/wie-man-mit-sprache-politik-macht/
+,Reporterfabrik (CORRECTIV),FERNSCHULE,MEDIENSPEZIFISCH,PRUEFEN,,https://reporterfabrik.org/,"https://correctiv.org/aktuelles/bildung/reporterfabrik/2022/10/12/wie-man-mit-sprache-politik-macht/ (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ,Schule des Schreibens,FERNSCHULE,ALLGEMEIN,PRUEFEN,,http://www.schule-des-schreibens.de/,"https://www.fernstudi.net/weiterbildung/medien/journalismus (Fernlehrgang, Abgrenzung Ausbildung offen)"
 ,ILS Institut für Lernsysteme,FERNSCHULE,ALLGEMEIN,PRUEFEN,,nicht erfasst,"https://www.fernstudi.net/weiterbildung/medien/journalismus (Fernlehrgang «Journalist», Abgrenzung Ausbildung offen)"
 ,SGD Studiengemeinschaft Darmstadt,FERNSCHULE,ALLGEMEIN,PRUEFEN,,nicht erfasst,"https://www.fernstudi.net/weiterbildung/medien/journalismus (Fernlehrgang «Journalist», Abgrenzung Ausbildung offen)"
@@ -92,7 +92,7 @@ ANB-0183,Reportageschule Reutlingen / VHS Reutlingen,JOURNALISTENSCHULE,MEDIENSP
 ,Volkshochschule Landkreis Konstanz,VOLKSHOCHSCHULE,ALLGEMEIN,AUFGENOMMEN,,https://www.vhs-landkreis-konstanz.de/programm/kultur-kreativitaet-tanz/kategorie/3016,https://www.vhs-landkreis-konstanz.de/programm/kultur-kreativitaet-tanz/kategorie/3016
 ,Volkshochschule Kaarst-Korschenbroich,VOLKSHOCHSCHULE,ALLGEMEIN,AUFGENOMMEN,,https://www.vhs-kk.de/programm/digitale-welt,https://www.vhs-kk.de/programm/digitale-welt
 ,Volkshochschule Hochschwarzwald,VOLKSHOCHSCHULE,ALLGEMEIN,PRUEFEN,,nicht erfasst,https://vhs-hochschwarzwald.de/Veranstaltung/cmx6a183a24a7113.html (Jugendkurs ab 10 Jahren)
-,IHK-Akademie Ostwestfalen,BILDUNGSWERK,ALLGEMEIN,AUFGENOMMEN,,nicht erfasst,https://www.fortbildung24.com/medien/journalismus-weiterbildung/ («Schreiben im Internet und Social Web»)
+,IHK-Akademie Ostwestfalen,BILDUNGSWERK,ALLGEMEIN,PRUEFEN,,nicht erfasst,"https://www.fortbildung24.com/medien/journalismus-weiterbildung/ («Schreiben im Internet und Social Web») (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ,IHK-Akademie Koblenz,BILDUNGSWERK,ALLGEMEIN,PRUEFEN,,nicht erfasst,https://www.fortbildung24.com/medien/journalismus-weiterbildung/ (Kurstitel unklar)
 ,b.itmap GmbH,PRIVAT,ALLGEMEIN,PRUEFEN,,nicht erfasst,"https://www.fortbildung24.com/medien/journalismus-weiterbildung/ (Seminar Korrekturlesen, Titel unbekannt)"
 ,HSB Akademie,PRIVAT,ALLGEMEIN,PRUEFEN,,nicht erfasst,https://www.fortbildung24.com/medien/journalismus-weiterbildung/ (nur Anbietername)
@@ -105,7 +105,7 @@ ANB-0183,Reportageschule Reutlingen / VHS Reutlingen,JOURNALISTENSCHULE,MEDIENSP
 ,DIEFREISPRECHER,TRAINER,MEDIENSPEZIFISCH,PRUEFEN,,https://die-freisprecher.com/,https://die-freisprecher.com/ (Einzeltraining)
 ,onlinejournalismus.de,TRAINER,MEDIENSPEZIFISCH,PRUEFEN,,https://onlinejournalismus.de/workshops-trainings/,https://onlinejournalismus.de/workshops-trainings/ (Inhouse über Auftraggeber)
 ,Susanne Reimann Medientraining,TRAINER,ALLGEMEIN,PRUEFEN,,https://susannereimann.de/medientraining/,https://susannereimann.de/medientraining/ (Zielgruppe eher Unternehmen)
-,Medieninnovationszentrum Babelsberg (MIZ),MEDIENHAUS,MEDIENSPEZIFISCH,AUFGENOMMEN,,https://www.miz-babelsberg.de/veranstaltungen/formate.html,https://miz-babelsberg.de/aktuelles/details/10-jahre-miz-babelsberg.html
+,Medieninnovationszentrum Babelsberg (MIZ),MEDIENHAUS,MEDIENSPEZIFISCH,PRUEFEN,,https://www.miz-babelsberg.de/veranstaltungen/formate.html,"https://miz-babelsberg.de/aktuelles/details/10-jahre-miz-babelsberg.html (Beleg ohne konkreten Kurs 2026/27, Gegenprüfung H7)"
 ,CORRECTIV.Lokal,MEDIENHAUS,MEDIENSPEZIFISCH,PRUEFEN,,https://reporterfabrik.org/reporterlokal/,https://reporterfabrik.org/reporterlokal/ (für Netzwerkmitglieder)
 ,Landesanstalt für Medien NRW,MEDIENHAUS,MEDIENSPEZIFISCH,PRUEFEN,,nicht erfasst,https://www.media-lab.de/de/events/media-innovation-slam-2026/ (Kursangebot ungeprüft)
 ,ALEX Berlin,MEDIENHAUS,ALLGEMEIN,PRUEFEN,,nicht erfasst,https://miz-babelsberg.de/aktuelles/details/10-jahre-miz-babelsberg.html (Kursangebot ungeprüft)
