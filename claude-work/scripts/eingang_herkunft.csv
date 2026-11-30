@@ -48,3 +48,6 @@ OWNER_E303,Archiviert nach E015 auf Owner-Entscheid E303: Kurs nicht mehr auf de
 OWNER_E304,Termin «keine Angabe» bis zur neuen Ausschreibung nach Owner-Entscheid E304 (wiederkehrendes Angebot),E304,0
 OWNER_E305,"Titel, Termin, Preis nach der Anbieterseite für ein umbenanntes Angebot nach Owner-Entscheid E305",E305,0
 OWNER_E309,Archiviert nach E015 auf Owner-Entscheid E309: Katalogeintrag passt zu keinem Kurs der Anbieterseite,E309,0
+RECHERCHE_P32,Recherche Kernliste DE (Websuche und Anbieterseiten 30.11.2026; Quelle je Zeile),E322,0
+DOMAIN_P32,Sitzland nach Domain-Endung .de (F1 sinngemäss E118; Impressum geht vor),E322,0
+OWNER_E319,Owner-Entscheid E319 (Weiterbildung zuerst; nur Ausbildung = nicht aufgenommen),E319,0

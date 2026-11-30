@@ -8,7 +8,10 @@ Paket 27 (SPEZIFIKATION_PAKET27_20261122.md A1–A5, E213–E218): fester Modell
 (Spalten anbieter_id, h_anbieter_id, scope_code, scope_begruendung, h_scope_code aus der Anbieter-Tabelle daten/anbieter.csv
 und der Scope-Steuerspalte); dritte Dateiart NNN_JJJJMMTT_anbieter.csv (eine Zeile = eine Zelle der Anbieter-Tabelle,
 Regeln B01–B08); nach jeder Laufnummer ab 027 die Regeln K15 (Anbieter) und K16 (eine Währung je Angebot) am ganzen Master.
-Neue Läufe ab 027."""
+Neue Läufe ab 027.
+Paket 32 (SPEZIFIKATION_PAKET32_20261130.md §4, E222, E319–E323): vierte Dateiart NNN_JJJJMMTT_kernliste.csv (eine Zeile =
+eine Zelle der Kernliste daten/kernliste.csv, Schlüssel markt + anbieter_id, Regeln L01–L08); Reihenfolge je Laufnummer
+Anbieter, Kernliste, Korrekturen, neue Angebote; L07 (Abdeckung ERFASST) nach jeder Laufnummer am ganzen Master."""
 import ast, csv, datetime, io, json, pathlib, re, sys, unicodedata, urllib.parse
 
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -16,7 +19,7 @@ NE = "nicht erfasst"
 KOPF_K = ["id", "feld", "alt", "neu", "alt_anzeige", "herkunft", "register_id", "quelle", "url_status", "url_geprueft_am", "ursprung"]
 STEUER_N = ["herkunft", "register_id", "quelle", "url_status", "url_geprueft_am", "scope_code", "scope_begruendung",
             "dedupe_freigabe", "url_geteilt", "ursprung"]
-NAME = re.compile(r"(\d{3})_(\d{8})_(anbieter|korrekturen|neue_angebote)\.csv")
+NAME = re.compile(r"(\d{3})_(\d{8})_(anbieter|kernliste|korrekturen|neue_angebote)\.csv")
 LAUF_P25 = 25                # fester Lieferform-Schritt aus P25 zwischen Altbestand (013–022) und Läufen ab 026 (A1)
 ALTBESTAND = {13, 14, 16, 17, 18, 21, 22}   # überführte Läufe (A7); sonst nur Laufnummern ab 027 (023–026 vergeben, 025 = Lieferform-Schritt)
 LAUF_P27 = 26                # fester Modellschritt P27 (A1) nach 025, vor den Läufen ab 027
@@ -24,6 +27,17 @@ KOPF_A = ["anbieter_id", "feld", "alt", "neu", "herkunft", "register_id", "quell
 KOPF_T = ["anbieter_id", "name", "schreibweisen", "sitzland", "sitzland_beleg", "herkunft", "register_id", "quelle"]   # P27 A2
 FELDER_A = ["name", "schreibweisen", "sitzland", "sitzland_beleg"]
 ANB_MUSTER = re.compile(r"ANB-\d{4}")
+KOPF_L = ["markt", "anbieter_id", "feld", "alt", "neu", "herkunft", "register_id", "quelle", "ursprung"]   # P32 §4
+KOPF_KL = ["markt", "anbieter_id", "typ", "bezug", "status", "status_grund", "abdeckung", "abdeckung_am", "kursuebersicht",
+           "herkunft", "register_id", "quelle"]
+CODES_L = {"typ": {"JOURNALISTENSCHULE", "MEDIENAKADEMIE", "VERBAND", "STIFTUNG", "BILDUNGSWERK", "HOCHSCHULE", "FERNSCHULE",
+                   "VOLKSHOCHSCHULE", "PRIVAT", "TRAINER", "MEDIENHAUS"},
+           "bezug": {"MEDIENSPEZIFISCH", "ALLGEMEIN"},
+           "status": {"AUFGENOMMEN", "NICHT_AUFGENOMMEN", "PRUEFEN"},
+           "status_grund": {"", "NUR_AUSBILDUNG", "NUR_INTERN", "AUSSERHALB_SCOPE", "KEIN_PASSENDER_KURS", "ERLOSCHEN", "OWNER"},
+           "abdeckung": {"OFFEN", "ERFASST", "KEIN_PASSENDES_ANGEBOT"}}
+FELDER_L = ["typ", "bezug", "status", "status_grund", "abdeckung", "abdeckung_am", "kursuebersicht"]
+VORGABE_L = {"status_grund": "", "abdeckung": "OFFEN", "abdeckung_am": "", "kursuebersicht": NE}
 P27_COLS = ["anbieter_id", "h_anbieter_id", "scope_code", "scope_begruendung", "h_scope_code"]
 ANZ = {"termin_text": "termin_anzeige", "ort_text": "ort_anzeige", "dauer": "dauer_anzeige", "preis_text": "preis_anzeige",
        "durchfuehrungen": "durchfuehrungen_anzeige"}
@@ -128,7 +142,7 @@ class Master:
         if any(c in self.head for c in ANZ_COLS): raise Abbruch(["ABBRUCH: Basis enthält schon Anzeigefelder"])
         self.head = self.head + ANZ_COLS; self.rows = [r + [""] * len(ANZ_COLS) for r in self.rows]
         self.neu_index(); self.proto = []; self.geteilt = []
-        self.anbieter = None; self.scope_steuer = {}; self.quellen = {}   # quellen: Zeile je (ID, Feld) im laufenden Lauf (Meldungen K15/K16)   # P27: Anbieter-Tabelle ab Schritt 026; Scope neuer Angebote vor 026
+        self.kernliste = None; self.anbieter = None; self.scope_steuer = {}; self.quellen = {}   # quellen: Zeile je (ID, Feld) im laufenden Lauf (Meldungen K15/K16)   # P27: Anbieter-Tabelle ab Schritt 026; Scope neuer Angebote vor 026
 
     def neu_index(self):
         self.ix = {c: i for i, c in enumerate(self.head)}
@@ -153,11 +167,11 @@ def dateien(eingang):
     for p in sorted(eingang.iterdir()):
         if p.name == "LIESMICH.md" or p.is_dir(): continue
         m = NAME.fullmatch(p.name)
-        if not m: fehler.append(f"{p.name}:-:-: K01 Dateiname nicht nach NNN_JJJJMMTT_korrekturen.csv, NNN_JJJJMMTT_neue_angebote.csv bzw. NNN_JJJJMMTT_anbieter.csv"); continue
+        if not m: fehler.append(f"{p.name}:-:-: K01 Dateiname nicht nach NNN_JJJJMMTT_korrekturen.csv, NNN_JJJJMMTT_neue_angebote.csv, NNN_JJJJMMTT_anbieter.csv bzw. NNN_JJJJMMTT_kernliste.csv"); continue
         nnn, dat, art = int(m.group(1)), m.group(2), m.group(3)
         try: datetime.date(int(dat[:4]), int(dat[4:6]), int(dat[6:]))
         except ValueError: fehler.append(f"{p.name}:-:-: K01 ungültiges Datum im Dateinamen"); continue
-        if nnn not in ALTBESTAND and nnn <= LAUF_P27 or (art == "anbieter" and nnn <= LAUF_P27):
+        if nnn not in ALTBESTAND and nnn <= LAUF_P27 or (art in ("anbieter", "kernliste") and nnn <= LAUF_P27):
             fehler.append(f"{p.name}:-:-: K01 Laufnummer {nnn:03d} nicht zulässig (Altbestand 013, 014, 016, 017, 018, 021, 022; neue Läufe ab 027)"); continue
         laeufe.setdefault(nnn, []).append((dat, art, p))
     for nnn, dd in laeufe.items():
@@ -170,7 +184,7 @@ def dateien(eingang):
             fehler.append(f"{laeufe[b][0][2].name}:-:-: K01 Laufnummer {b:03d} nicht aufsteigend (Datum vor Lauf {a:03d})")
     if fehler: raise Abbruch(fehler)
     for nnn in folge:
-        for art in ("anbieter", "korrekturen", "neue_angebote"):
+        for art in ("anbieter", "kernliste", "korrekturen", "neue_angebote"):
             out += [(nnn, d, a, p) for d, a, p in laeufe[nnn] if a == art]
     return out
 
@@ -402,7 +416,7 @@ def neue_angebote(M, T, nnn, datum, p):
     return len(zeilen)
 
 
-def wende_an(M, T, eingang, p25, bis=None, anbieter_basis=None):
+def wende_an(M, T, eingang, p25, bis=None, anbieter_basis=None, kernliste_basis=None):
     """Alle Dateien der Reihe nach; vor dem ersten Lauf ab 026 der Lieferform-Schritt p25(M) (A1 P26), danach der
     Modellschritt P27 (026); nach jeder Laufnummer ab 027 K15/K16 am ganzen Master. bis: nur Läufe ≤ bis."""
     erg, stufe = [], 0
@@ -415,10 +429,14 @@ def wende_an(M, T, eingang, p25, bis=None, anbieter_basis=None):
         if bis is not None and nnn > bis: break
         if nnn > LAUF_P25: schritte(2)
         if k == 0 or liste[k - 1][0] != nnn: M.quellen = {}
-        anz = (anbieter_lauf(M, T, nnn, datum, p) if art == "anbieter" else korrekturen(M, T, nnn, datum, p)
+        if art == "kernliste" and M.kernliste is None: M.kernliste = Kernliste(kernliste_basis or R / "daten/kernliste.csv", T)
+        anz = (anbieter_lauf(M, T, nnn, datum, p) if art == "anbieter" else kernliste_lauf(M, T, nnn, datum, p)
+               if art == "kernliste" else korrekturen(M, T, nnn, datum, p)
                if art == "korrekturen" else neue_angebote(M, T, nnn, datum, p))
         erg.append((p.name, anz))
-        if nnn > LAUF_P27 and (k + 1 == len(liste) or liste[k + 1][0] != nnn): konsistenz(M, f"Lauf {nnn:03d}")
+        if nnn > LAUF_P27 and (k + 1 == len(liste) or liste[k + 1][0] != nnn):
+            konsistenz(M, f"Lauf {nnn:03d}")
+            if M.kernliste is not None: kernliste_abdeckung(M, f"Lauf {nnn:03d}")
     if bis is None or bis >= LAUF_P27: schritte(2)
     elif bis >= LAUF_P25: schritte(1)
     return erg
@@ -621,3 +639,118 @@ def schema_bericht(M, T):
         zeilen.append((c, f["typ"] + (" " + f["codeliste"] if f["codeliste"] else ""), anz,
                        "; ".join(sorted(bsp)), "; ".join(f"«{v[:40]}»" for v in list(bsp.values())[:3])))
     return zeilen
+
+
+# ---------------- Paket 32 ----------------
+
+class Kernliste:
+    """P32 §4 (E222): Kernliste je Markt (Ausgangsstand daten/kernliste.csv) im Speicher; Protokoll eigener Zeilen.
+    Wie die Anbieter-Tabelle (E219): der Ausgangsstand bleibt, die Kernliste-Dateien werden bei jedem Lauf neu angewendet."""
+    def __init__(self, pfad, T):
+        pfad = pathlib.Path(pfad); n = pfad.name
+        head, zeilen = lies(pfad, None, "L01")
+        if head != KOPF_KL: raise Abbruch([f"{n}:1:-: L01 Kopf nicht genau «{','.join(KOPF_KL)}»"])
+        self.rows, self.by, self.proto = [], {}, []
+        for nr, w in zeilen:
+            z = dict(zip(head, w)); k = (z["markt"], z["anbieter_id"])
+            if k in self.by: raise Abbruch([f"{n}:{nr}:anbieter_id: L04 {k} doppelt"])
+            self.by[k] = z; self.rows.append(z)
+
+    def schreibe(self, tpfad, ppfad):
+        with open(tpfad, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, lineterminator="\n"); w.writerow(KOPF_KL); w.writerows([[z[c] for c in KOPF_KL] for z in self.rows])
+        with open(ppfad, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, lineterminator="\n"); w.writerow(["markt", "anbieter_id", "feld", "alt", "neu", "herkunft", "register_id", "quelle"]); w.writerows(self.proto)
+
+
+def kernliste_zeile_fehler(z):
+    """L05, L06, L07 (Datum) für einen ganzen Eintrag; Liste (Feld, Regel, Grund)."""
+    f = []
+    for c, codes in CODES_L.items():
+        if z[c] not in codes: f.append((c, "L05", f"«{z[c]}» nicht zulässig ({', '.join(sorted(x for x in codes if x))})"))
+    if (z["status"] == "NICHT_AUFGENOMMEN") != (z["status_grund"] != ""):
+        f.append(("status_grund", "L06", "status_grund nur und immer bei NICHT_AUFGENOMMEN"))
+    if z["abdeckung"] in ("ERFASST", "KEIN_PASSENDES_ANGEBOT"):
+        try: datetime.date.fromisoformat(z["abdeckung_am"])
+        except ValueError: f.append(("abdeckung_am", "L07", f"{z['abdeckung']} ohne gültiges Datum JJJJ-MM-TT"))
+    elif z["abdeckung_am"]: f.append(("abdeckung_am", "L07", "Datum nur bei ERFASST oder KEIN_PASSENDES_ANGEBOT"))
+    if z["abdeckung"] != "OFFEN" and z["status"] != "AUFGENOMMEN": f.append(("abdeckung", "L07", "Abdeckung nur bei AUFGENOMMEN"))
+    return f
+
+
+def kernliste_lauf(M, T, nnn, datum, p):
+    """P32 §4, L01–L08: wendet die Kernliste-Datei an (Master unverändert); wirft Abbruch mit allen Fehlern."""
+    n = p.name; head, zeilen = lies(p, KOPF_L, "L01"); K, A = M.kernliste, M.anbieter; fehler = []; gesehen = set()
+    F = lambda nr, sp, regel, grund: fehler.append(f"{n}:{nr}:{sp}: {regel} {grund}")
+    neu, aend, proto, zn = {}, {}, [], {}
+    lauf_tag = datetime.date(int(datum[:4]), int(datum[4:6]), int(datum[6:]))
+    for nr, werte in zeilen:
+        z = dict(zip(KOPF_L, werte)); vor = len(fehler); k = (z["markt"], z["anbieter_id"]); feld = z["feld"]
+        for c in ("markt", "anbieter_id", "feld", "herkunft", "register_id", "quelle"):
+            if not z[c].strip(): F(nr, c, "L08" if c in ("herkunft", "register_id", "quelle") else "L01", "leer")
+        if feld and feld not in FELDER_L: F(nr, "feld", "L01", f"{feld} (zulässig {', '.join(FELDER_L)})")
+        if (k, feld) in gesehen: F(nr, "feld", "L04", f"{k} + {feld} mehrmals in der Datei")
+        gesehen.add((k, feld))
+        if z["markt"] and z["markt"] not in T.iso: F(nr, "markt", "L03", f"«{z['markt']}» kein ISO-3166-1-alpha-2-Code")
+        if z["anbieter_id"] and (A is None or z["anbieter_id"] not in A.byid): F(nr, "anbieter_id", "L02", f"«{z['anbieter_id']}» nicht in der Anbieter-Tabelle (zuerst über …_anbieter.csv derselben oder einer früheren Laufnummer)")
+        if z["herkunft"] and z["herkunft"] not in T.herkunft: F(nr, "herkunft", "L08", f"{z['herkunft']} nicht in der Herkunftsliste")
+        if z["register_id"]:
+            g = pruefe_register(T, z["register_id"], False)
+            if g: F(nr, "register_id", "L08", g[1])
+        if VERBOTEN.fullmatch(z["quelle"].strip()): F(nr, "quelle", "L08", f"«{z['quelle']}» verboten (E204)")
+        if feld == "abdeckung_am" and z["neu"]:
+            try:
+                if datetime.date.fromisoformat(z["neu"]) > lauf_tag: F(nr, "neu", "L07", "abdeckung_am nach dem Laufdatum")
+            except ValueError: pass
+        zn.setdefault(k, nr); zn.setdefault((k, feld), nr)
+        if len(fehler) > vor: continue
+        if z["alt"] == "(neu)":
+            if k in K.by: F(nr, "alt", "L04", f"{k} schon in der Kernliste (Korrektur mit altem Wert statt «(neu)»)"); continue
+            e = neu.setdefault(k, dict({c: None for c in KOPF_KL}, markt=k[0], anbieter_id=k[1]))
+            e[feld] = z["neu"]; e["herkunft"], e["register_id"], e["quelle"] = z["herkunft"], z["register_id"], z["quelle"]
+        else:
+            if k not in K.by: F(nr, "anbieter_id", "L04", f"{k} nicht in der Kernliste (neuer Eintrag: alt «(neu)»)"); continue
+            e = aend.setdefault(k, dict(K.by[k]))
+            if e[feld] != z["alt"]: F(nr, "alt", "L04", f"{k}.{feld} ist «{e[feld]}», Datei erwartet «{z['alt']}»"); continue
+            e[feld] = z["neu"]; e["herkunft"], e["register_id"], e["quelle"] = z["herkunft"], z["register_id"], z["quelle"]
+        proto.append([k[0], k[1], feld, z["alt"], z["neu"], z["herkunft"], z["register_id"], z["quelle"]])
+    for k, e in neu.items():
+        for c in ("typ", "bezug", "status"):
+            if e[c] is None: F(zn[k], c, "L04", f"{k}: neuer Eintrag ohne Zeile {c}")
+        for c, v in VORGABE_L.items():
+            if e[c] is None: e[c] = v
+    for k, e in list(neu.items()) + list(aend.items()):
+        if any(e[c] is None for c in ("typ", "bezug", "status")): continue
+        for c, regel, grund in kernliste_zeile_fehler(e): F(zn.get((k, c), zn.get(k, "-")), c, regel, f"{k}: {grund}")
+    if fehler: raise Abbruch(fehler)
+    K.rows = [aend.get((z["markt"], z["anbieter_id"]), z) for z in K.rows] + list(neu.values())
+    K.by = {(z["markt"], z["anbieter_id"]): z for z in K.rows}; K.proto.extend(proto)
+    for (k, f), nr in [(x, v) for x, v in zn.items() if isinstance(x[0], tuple)]: M.quellen[(("KL",) + k, f)] = (n, nr, f)
+    return len(zeilen)
+
+
+def kernliste_abdeckung(M, wo):
+    """L07 nach jeder Laufnummer: ERFASST nur, wenn im Master ein nicht gesperrtes Angebot dieser Kennung mit
+    release_markt = markt steht (HOLD und Dubletten zählen nicht)."""
+    ix = M.ix; da = set()
+    for r in M.rows:
+        if r[ix["publikationsstatus"]] != "HOLD" and not r[ix["dedupe_status"]].startswith("DUBLETTE"):
+            da.add((r[ix["release_markt"]], r[ix["anbieter_id"]]))
+    fehler = []
+    for z in M.kernliste.rows:
+        k = (z["markt"], z["anbieter_id"])
+        if z["abdeckung"] == "ERFASST" and k not in da:
+            n, nr, _ = M.quellen.get((("KL",) + k, "abdeckung"), (wo, "-", ""))
+            fehler.append(f"{n}:{nr}:abdeckung: L07 {k}: ERFASST, aber kein nicht gesperrtes Angebot mit release_markt {k[0]} im Master")
+    if fehler: raise Abbruch(fehler)
+
+
+def abdeckung_messung(K):
+    """Messung A (E258) je Markt und Bezug: (ERFASST + KEIN_PASSENDES_ANGEBOT) / AUFGENOMMEN."""
+    out = {}
+    for z in K.rows:
+        if z["status"] != "AUFGENOMMEN": continue
+        for key in ((z["markt"], "ALLE"), (z["markt"], z["bezug"])):
+            d = out.setdefault(key, [0, 0]); d[1] += 1
+            if z["abdeckung"] != "OFFEN": d[0] += 1
+    return out
