@@ -1,6 +1,6 @@
 # BERICHT Monatsbuild 24.11.2026 (erster Monatsbuild nach E177/E258)
 
-Grundlage: GESAMTWISSENSSTAND §9 (E281 und Dawan im nächsten Monatsbuild, danach Monatsbuild und Release nur mit Freigabe); Owner-Entscheide E289–E292, E294 (Release-Freigabe), E295 (Test Q12), E296 (Paket optimiert), E297 (VSM-003 nur für Mitglieder), E298 (SFJ-Meetup Resilienz), E299 (keine Offenlegung); Befund E293.
+Nachtrag 30.11.: §1f (E310). Grundlage: GESAMTWISSENSSTAND §9 (E281 und Dawan im nächsten Monatsbuild, danach Monatsbuild und Release nur mit Freigabe); Owner-Entscheide E289–E292, E294 (Release-Freigabe), E295 (Test Q12), E296 (Paket optimiert), E297 (VSM-003 nur für Mitglieder), E298 (SFJ-Meetup Resilienz), E299 (keine Offenlegung); Befund E293.
 Arbeitszweig `claude/datenharmonisierung`, gepusht. Kein Upload, kein Merge.
 Beleg: [GEPRÜFT] von Claude gemessen oder getestet.
 
@@ -84,6 +84,17 @@ Beleg: [GEPRÜFT] von Claude gemessen oder getestet.
 - **Stand:** Master 3'823 Zeilen, Protokoll 13'979. Sichtbar am 24.11. 1'063 → 1'052 (CH 969, AT 79, LI 4), am 03.12. 998 → 996: 7 archivierte fallen weg, 5 bleiben dank neuem Termin sichtbar. [GEPRÜFT]
 - **Tests** [GEPRÜFT]: Eingang 24 Dateien ohne Fehler, P24 14/14, Nachträge 14/14, P30 34/34. Kein neues Release gebaut.
 
+## 1f. Routine-Eingang (Lauf 043, E310) und Release-Kandidat 30.11.
+
+- **Lauf 043** (356 Zellen, Herkunft ANBIETERSEITE_P30, Entwurf `paket30/scripts/eingang_vorschlag.py`, ergänzt mit `paket30/scripts/lauf_043_routine.py`):
+  - 152 fällige Angebote mit bestätigten Werten im Vollauf: `geprueft_am` 24.11., bei 151 `pruefen_ab` nach E292 (Register-ID E292).
+  - 47 Kurslinks nach Weiterleitung, Titel am Ziel gefunden (E262).
+  - Von den 30 belegten Zweifelsfällen sind 3 fällig (OFFER-CFJM-015, AT-PROD-OFFER-023, -034): `geprueft_am` und `pruefen_ab` wie oben. Die übrigen 27 haben ein `pruefen_ab` in der Zukunft und bleiben unverändert.
+  - Prüfliste für einen Build am 28.12.: fällig 362 → 245. [GEPRÜFT]
+- **Nicht im Lauf:** 125 GEAENDERT und 116 WERT_FEHLT der Routine. Neue Termine oder Preise trägt Claude erst nach Sichtung der Seite ein; die Kurstexte des Vollaufs sind ohne den privaten Schlüssel der Vorsitzung nicht mehr lesbar. Sie kommen mit dem nächsten Vollauf. Ebenso die 133 CHROME-Fälle.
+- **Release-Kandidat** `mediaskills_monatsbuild_20261130.zip` (Stichtag 30.11.2026): 1'016 Angebote (CH 936, AT 76, LI 4), 15 Dateien in website/, 2,23 MB, optimiert nach E296, `SHA256SUMS.txt` neben website/, `.htaccess` bleibt unverändert. Bauprotokoll `paket29/out/release_20261130/`. Sichtbar am 24.11. 1'051, am 30.11. 1'016 (35 abgelaufen).
+- **Tests** [GEPRÜFT]: Eingang 26 Dateien ohne Fehler, P24 14/14, Nachträge 14/14, P30 34/34, `test_paket29.py` 9/1 (P12 +3'977 Byte, Art wie E253), Anzeige P01, P03, P05, P06, P08 PASS, P04 PASS mit nachgemessener Sollliste 30.11. (627 Zeilen; der erste Lauf war FAIL, weil ich die 40'112 Wortproben der Messung mit angehängt hatte), Stufe 1 35/0/4 an 30.11. und 09.12., Unterseiten pixelgleich.
+
 ## 2. Tests [GEPRÜFT]
 
 | Test | Ergebnis |
@@ -107,7 +118,7 @@ Beleg: [GEPRÜFT] von Claude gemessen oder getestet.
 2. erledigt: Testanpassung Q12 (E295), `test_paket30.py` 34/34.
 3. erledigt: Zweifelsfälle 95 (E291) verkleinert und entschieden (E302–E306, Lauf 041), §1e.
 4. erledigt: OFFER-SPC-011 archiviert (E309, Lauf 042; Eintrag passte zu keinem Kurs der Seite), sichtbar am 24.11. jetzt 1'051; V05 für v4 bestätigt (E307); UNIGE-V22-03, -004, -005, -009, -010 in Chrome belegt, keine Änderung (E308).
-5. Nächster Schritt: Routine-Eingang des Monats (geprueft_am, pruefen_ab nach E292) für die Routinefälle des Vollaufs und der 30 belegten Zweifelsfälle; danach Release mit Freigabe.
+5. erledigt: Routine-Eingang Lauf 043 (E310), Release-Kandidat 30.11. gebaut und getestet (§1f). Offen: Release-Freigabe; Wortlaut Methodik Prüfabruf und KI-Offenlegung (E188).
 
 ## 5. Nicht Teil dieses Monatsbuilds
 

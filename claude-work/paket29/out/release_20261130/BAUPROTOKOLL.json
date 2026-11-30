@@ -1,0 +1,188 @@
+{
+ "stichtag": "2026-11-30",
+ "generator_angebote": 1357,
+ "sichtbar_ausgeliefert": 1016,
+ "dateien": {
+  "404.html": {
+   "byte": 1773,
+   "gzip": 810,
+   "sha256": "236b2168513ba2fe2901f374102ee462833a78b44b68351c3d2c2ce7442a2c7d"
+  },
+  "app-v44.js": {
+   "byte": 96705,
+   "gzip": 27670,
+   "sha256": "a417dff1c571c3081e77b9268c0407f3a06aaba741230c151fbdeffaec226519"
+  },
+  "daten-a5f42c3f4ffb.js": {
+   "byte": 5139,
+   "gzip": 1989,
+   "sha256": "a5f42c3f4ffb30882aa59b31b8ebf22e366788a040655919a78156d0369be415",
+   "markt": "LI",
+   "angebote": 4
+  },
+  "daten-d9f378d7e77b.js": {
+   "byte": 1096847,
+   "gzip": 153479,
+   "sha256": "d9f378d7e77bbf01b60c2e907cb2b5f847f798619b97b6316b0b4a2252959fe4",
+   "markt": "CH",
+   "angebote": 936
+  },
+  "daten-da0c78e74c3d.js": {
+   "byte": 71374,
+   "gzip": 11336,
+   "sha256": "da0c78e74c3d4384ba10e2f0c63bbd53bc0d297079e25702d0c06f0cd5a5cdf4",
+   "markt": "AT",
+   "angebote": 76
+  },
+  "datenschutz.html": {
+   "byte": 9102,
+   "gzip": 3319,
+   "sha256": "4c2482e4bb710b92a4eaf51d2c362ba767a2148ee907ac969662149968e3b06d"
+  },
+  "impressum.html": {
+   "byte": 4482,
+   "gzip": 1749,
+   "sha256": "595fe7e87a43f60fcac8a02b62f9b7749dcd39b2c8a707136b3bd42ae01efb8c"
+  },
+  "index.html": {
+   "byte": 302237,
+   "gzip": 47524,
+   "sha256": "4f953665c1a6542ab1a33c6c43ddf94adbf5d422b9418ed263e4697bee50affd"
+  },
+  "methodik.html": {
+   "byte": 9857,
+   "gzip": 3777,
+   "sha256": "4fb97b26b8735864e772c91015b3426009ec5b566dfd7ff0156363f07d9fd763"
+  },
+  "robots.txt": {
+   "byte": 631,
+   "gzip": 322,
+   "sha256": "4d5160c370c864f9493561f0ab02f0149d8e07e589b12b8c29b20eda95aaa396"
+  },
+  "sitemap.xml": {
+   "byte": 277,
+   "gzip": 185,
+   "sha256": "674b9e9112ef930f6387115e8df44f7a5dd3cc73f635eaec84a538d6db7ea04e"
+  },
+  "styles-v22.css": {
+   "byte": 22451,
+   "gzip": 5339,
+   "sha256": "a64f96337d2d411561719efbb5911c7e57bb3e873d5a4af4ca6c77cd708c5c52"
+  },
+  "styles-v24.css": {
+   "byte": 23210,
+   "gzip": 5568,
+   "sha256": "a957516ccc2d22ba2a343cb37b58d855e0c0a9b85ac6dbd59b7f6dea709e8308"
+  },
+  "suche-4907f335566e.js": {
+   "byte": 555724,
+   "gzip": 19385,
+   "sha256": "4907f335566e65e54d29684f4d08b44b1449344eb5aa6ee7a062adce597cb93a",
+   "markt": "CH",
+   "angebote": 936
+  },
+  "suche-dcd56c1b6216.js": {
+   "byte": 2199,
+   "gzip": 748,
+   "sha256": "dcd56c1b6216e763beb7ae81ba6a9a8d4dba5794a7072996f9fa84b546ea09c9",
+   "markt": "LI",
+   "angebote": 4
+  },
+  "suche-f14556b7059b.js": {
+   "byte": 45756,
+   "gzip": 2562,
+   "sha256": "f14556b7059b750a95c4480a6499ecdadab2bd820e71496096932e9fa864555b",
+   "markt": "AT",
+   "angebote": 76
+  }
+ },
+ "htaccess.txt": {
+  "byte": 1285,
+  "sha256": "a4ed18a2dbf912604d874ee13ce81bee07cd7629de78620f29c39bd78e9e9392",
+  "gleich_p28": true
+ },
+ "maerkte": {
+  "CH": {
+   "angebote": 936,
+   "daten": "daten-d9f378d7e77b.js",
+   "suche": "suche-4907f335566e.js"
+  },
+  "AT": {
+   "angebote": 76,
+   "daten": "daten-da0c78e74c3d.js",
+   "suche": "suche-f14556b7059b.js"
+  },
+  "LI": {
+   "angebote": 4,
+   "daten": "daten-a5f42c3f4ffb.js",
+   "suche": "suche-dcd56c1b6216.js"
+  }
+ },
+ "ladereihenfolge": [
+  "daten-d9f378d7e77b.js",
+  "daten-da0c78e74c3d.js",
+  "daten-a5f42c3f4ffb.js",
+  "suche-4907f335566e.js",
+  "suche-f14556b7059b.js",
+  "suche-dcd56c1b6216.js",
+  "app-v44.js"
+ ],
+ "soll": {
+  "CH": 936,
+  "AT": 76,
+  "LI": 4
+ },
+ "vergleich_eine_datei_p28": {
+  "daten": {
+   "byte": 1172468,
+   "gzip": 165243,
+   "sha256": "cdaf4d210e4431a55fce183b17986c8a4b9650ec81c984f7bd2c0951be7de31b"
+  },
+  "suche": {
+   "byte": 602220,
+   "gzip": 21100,
+   "sha256": "141a9c9a6a2388796a550a51435c488cc97dfa28f36f5d15f085c6f1084b7708"
+  }
+ },
+ "erstbesuch_gzip": {
+  "daten_und_suche_p29": 189499,
+  "daten_und_suche_eine_datei": 186343,
+  "app_v44": 27670
+ },
+ "p07_laender_ohne_deutschen_namen": [],
+ "felder_weg": [
+  "country",
+  "reviewAfter",
+  "release_origin",
+  "publicationReason",
+  "laender.markt"
+ ],
+ "smart_teilfelder_weg": {
+  "delivery.channels": 653,
+  "delivery.scheduleSummary": 653,
+  "delivery.sourceText": 916,
+  "delivery.structure": 12,
+  "delivery.temporalSummary": 654,
+  "delivery.variants": 654,
+  "priceOptions (leer)": 47,
+  "priceOptions.billingCount": 1217,
+  "priceOptions.components": 1204,
+  "priceOptions.currency": 152,
+  "priceOptions.eligibilityValue": 1095,
+  "priceOptions.maxAmount": 1193,
+  "priceOptions.minAmount": 1170,
+  "priceOptions.tariffLabel": 555,
+  "priceOptions.taxRate": 1192,
+  "priceOptions.validFrom": 1217,
+  "priceOptions.validThrough": 1213
+ },
+ "testoptionen": {},
+ "website_byte": 2249082,
+ "liste": {
+  "index_bytes": 302062,
+  "lastmod": {
+   "/": "2026-11-30",
+   "/methodik.html": "2026-11-17"
+  }
+ }
+}
