@@ -1,4 +1,4 @@
-# P33 Probe 01.12.2026 (SPEZIFIKATION_PAKET33 §3 Schritt 3): drei Referenzanbieter, nur Zusatzadressen
+# P33 Lauf 046 01.12.2026 (SPEZIFIKATION_PAKET33 §3 Schritt 6): Bestand Kernliste DE (117) und Kandidaten W0, W1, W8, Listen E327; nur Zusatzadressen
 stichtag=2026-12-01
 ids=
 nur_ids=ja

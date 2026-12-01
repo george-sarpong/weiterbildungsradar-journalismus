@@ -12,7 +12,7 @@ import csv, json, pathlib, re, sys, unicodedata
 sys.dont_write_bytecode = True
 R = pathlib.Path(__file__).resolve().parents[2]
 A = R / "paket33/arbeit"
-OUT = re.compile(r"OUT|Sitz (AT|CH|NL)|nur Bachelor")
+OUT = re.compile(r"OUT_VORPRUEFUNG|OUT: Sitz|Sitz (AT|CH|NL)")
 
 
 def urls(text):

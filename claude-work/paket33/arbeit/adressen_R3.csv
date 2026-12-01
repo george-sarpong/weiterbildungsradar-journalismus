@@ -1,0 +1,34 @@
+kid,adresse,startseite,vermerk
+K:N:albert ludwigs universität freiburg im breisgau,https://uni-freiburg.de/studium/studienangebot/studiengang/247/,https://www.fz.uni-freiburg.de/,"Studiengangsseite unsicher: ID 247 nur aus Trefferliste (site:fz), Inhalt nicht geprüft; DFJ-Dokumente unter fz.uni-freiburg.de"
+K:N:bauer journalistenschule bauer media group,,https://bauermedia.com/,"nicht gefunden: keine eigene Seite der Journalistenschule, nur Konzern-Startseite"
+K:N:bildungsinstitut gros big,,,nicht gefunden (nur Portale)
+K:N:cimdata bildungsakademie,,,"nicht gefunden (nur Portale, auch mit site:cimdata.de)"
+K:N:dci digital career institute,https://digitalcareerinstitute.org/,https://digitalcareerinstitute.org/,nur Startseite; Kursübersicht nur als PDF 2024 (wp-content/uploads/2024/02/DCI_AV_Kursubersicht.pdf)
+K:N:djv bremen,,,nicht gefunden (site:djv-bremen.de ohne Treffer)
+K:N:djv sachsen,,,nicht gefunden (site:djv-sachsen.de ohne Treffer)
+K:N:ebam akademie wirtschaft management,,,nicht gefunden (nur Portale)
+K:N:forward education,,,nicht gefunden (nur Portale)
+K:N:gfn,https://www.gfn.de/en/online-marketing/,https://www.gfn.de/,Bereichsseite Online-Marketing (EN); Kurs Online-Redakteur nicht direkt gefunden
+K:N:hochschule angewandte wissenschaften kiel,https://fh-kiel.de/en/fachbereiche/medien-bauwesen/medien/degree-courses/journalism-and-media-economics-master,https://www.fh-kiel.de/,Studiengangsseite (EN); Angewandte Kommunikationswissenschaft nicht gesucht
+K:N:hochschule darmstadt,https://h-da.de/studium/studienangebot/studiengaenge/architektur-medien-und-design/media-technology-and-society-msc,https://h-da.de/,Studiengangsseite MTS; International Media Cultural Work nicht gesucht
+K:N:hochschule medien stuttgart,https://hdm-stuttgart.de/en/study-offer/master/medienmanagement/,https://hdm-stuttgart.de/,Studiengangsseite (EN)
+K:N:hochschule musik karlsruhe,,,"nicht gefunden (nur Portale, auch mit site:hfm-karlsruhe.de)"
+K:N:hochschule musik theater münchen,https://theaterakademie.de/en/studium/studiengaenge/kulturjournalismus,https://hmtm.de/,Studiengangsseite (EN) bei Theaterakademie August Everding; Digitale Kommunikation Musik/Entertainment nicht gesucht
+K:N:ifmera academy,,,nicht gefunden (nur Portale)
+K:N:itera campus,,,nicht gefunden
+K:N:journalistenzentrum deutschland,,,nicht gefunden; Abgrenzung zu Haus Busch offen
+K:N:katholische universität eichstätt ingolstadt,https://www.ku.de/en/study-offer/journalism-studies-with-focus-on-innovation-and-management-master,https://www.ku.de/,Studiengangsseite (EN)
+K:N:lfx akademie,,,nicht gefunden
+K:N:martinsfeld,,,nicht gefunden (nur Portale)
+K:N:new horizons dortmund computer learning center,,,nicht gefunden (nur Portale)
+K:N:otto friedrich universität bamberg,https://www.uni-bamberg.de/studiengaenge/strategische-kommunikation-journalismus-master/,https://www.uni-bamberg.de/,Studiengangsseite
+K:N:süddeutsche zeitung,,,"nicht gefunden: keine SZ-eigene Ausbildungsseite, nur turi2-Meldung"
+K:N:technische hochschule würzburg schweinfurt,https://www.thws.de/en/studies-at-thws/application-enrolment-exams-internship/degree-programmes/trade-journalism-and-corporate-communications/,https://www.thws.de/,Studiengangsseite (EN); Marken- und Medienmanagement nicht gesucht
+K:N:technische universität dresden,https://tu-dresden.de/gsw/phil/ifk/studium/studiengaenge/master,https://tu-dresden.de/,Studiengangsseite
+K:N:textakademie gesellschaft textdesign direktmarketing,,,"nicht gefunden (nur fernstudi.net, zfu.de)"
+K:N:universität bundeswehr münchen,,https://www.unibw.de/,nicht gefunden: nur Modulhandbücher/Studienpläne unter unibw.de/bw/dokumente
+K:N:universität hohenheim,https://www.uni-hohenheim.de/en/communication-management-masters-studies,https://www.uni-hohenheim.de/,Studiengangsseite (EN)
+K:N:universität potsdam,https://www.uni-potsdam.de/de/studium/studienangebot/master/european-film-business-and-law-llm,https://www.uni-potsdam.de/,Studiengangsseite LL.M; MBA: uni-potsdam.de/en/studium/what-to-study/master/european-film-business-and-law-mba
+K:N:vfm,,,nicht gefunden
+K:N:volkshochschule weil am rhein,,,nicht gefunden (nur Portale)
+K:N:zevedi tu darmstadt stiftung mercator,https://zevedi.de/en/activities/mercator-journalists-in-residence/,https://zevedi.de/,Programmseite Journalist in Residence (EN)
