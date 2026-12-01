@@ -1,0 +1,23 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,curl,https://www.hochschulkompass.de/studium/studiengangsuche/erweiterte-studiengangsuche/search/1/studtyp/3.html?fach=Journalismus,0,"0 (Proxy 403, kein Abruf)"
+2026-12-01,curl,https://www.hochschulkompass.de/studium/studiengangsuche/erweiterte-studiengangsuche/search/1/studtyp/3.html?fach=Journalismus (Wiederholung mit CA-Bundle),0,0 (Proxy 403)
+2026-12-01,WebFetch,https://www.hochschulkompass.de/studium/studiengangsuche/erweiterte-studiengangsuche/search/1/studtyp/3.html?fach=Journalismus,0,0 (ROBOTS_UNREACHABLE)
+2026-12-01,WebFetch,https://www.hochschulkompass.de/studium/studiengangsuche/erweiterte-studiengangsuche.html,0,0 (ROBOTS_UNREACHABLE)
+2026-12-01,WebFetch,https://hochschulkompass.de/... fach=Journalismus (ohne www),0,0 (ROBOTS_UNREACHABLE)
+2026-12-01,WebSearch,site:hochschulkompass.de Journalismus Master,0 hochschulkompass.de-Treffer (19 fremde),0
+2026-12-01,WebSearch,site:hochschulkompass.de Journalistik Master,0 hochschulkompass.de-Treffer (19 fremde),0
+2026-12-01,WebSearch,hochschulkompass.de studiengang Medienmanagement Master weiterbildend,0 hochschulkompass.de-Treffer (19 fremde),0
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalismus,59 gesamt (S. 1/3),11
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalismus&hec-p=2,59 gesamt (S. 2/3),5
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalismus&hec-p=3,59 gesamt (S. 3/3),6
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalistik,234 gesamt (S. 1/12),5
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalistik&hec-p=2,234 gesamt (S. 2/12),2
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalistik&hec-p=3,234 gesamt (S. 3/12),2
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Journalistik&hec-p=4,234 gesamt (S. 4/12),4
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medieninnovation,2 gesamt (S. 1/1),1
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Wissenschaftskommunikation,7 gesamt (S. 1/1),4
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medienmanagement,150 gesamt (S. 1/8),4
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medienmanagement&hec-p=2,150 gesamt (S. 2/8),4
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medienmanagement&hec-p=3,150 gesamt (S. 3/8),7
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medienmanagement&hec-p=4,150 gesamt (S. 4/8),6
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/?q=Medienmanagement&hec-p=5,150 gesamt (S. 5/8),4

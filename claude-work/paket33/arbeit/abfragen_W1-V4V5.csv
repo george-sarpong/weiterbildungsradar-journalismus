@@ -1,0 +1,33 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,Bash curl,V4 https://www.zfu.de/ (Startseite),FEHLER_VERBINDUNG,0
+2026-12-01,Bash curl,V4 https://www.zfu.de/ (Wiederholung),FEHLER_VERBINDUNG,0
+2026-12-01,WebFetch,V4 https://www.zfu.de/ (Link zur Lehrgangssuche),0,0
+2026-12-01,WebFetch,V4 https://zfu.de/lehrgangssuche (Formular),0,0
+2026-12-01,WebFetch,V4 Journalismus: https://zfu.de/lehrgangssuche?search=Journalismus,NICHT_FILTERBAR (ungefilterte Gesamtliste),0
+2026-12-01,WebSearch,V4 Journalismus: site:zfu.de Journalismus Fernlehrgang,12,4
+2026-12-01,WebFetch,V4 Journalismus: https://zfu.de/lehrgangssuche?query=Journalismus,NICHT_FILTERBAR (ungefilterte Gesamtliste),0
+2026-12-01,WebSearch,V4 Redaktion: site:zfu.de Redaktion Fernlehrgang,2,1
+2026-12-01,WebSearch,V4 Texten: site:zfu.de Texten Fernlehrgang,2,2
+2026-12-01,WebSearch,V4 Lektorat: site:zfu.de Lektorat Fernlehrgang,0,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7211210,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7410422,"0 (veraltet, leitet auf Liste)",0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7492925,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7493125,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7345719,"0 (veraltet, leitet auf Liste)",0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7410422c,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7345519,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7141604,"0 (veraltet, leitet auf Liste)",0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/1158823,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/1115021c,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7419422c,"1 (PR, nur zusätzlicher Lehrgang DFJV)",0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/1174124,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7243112,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7311716,1,0
+2026-12-01,WebFetch,V4 ZFU-Lehrgangsblatt https://zfu.de/download-pdf/lehrgangssuche-uebersicht/7213210,1,0
+2026-12-01,WebSearch,V5 Journalismus: site:mein-now.de Journalismus,0 (keine mein-now.de-Treffer),0
+2026-12-01,WebSearch,V5 Redakteur: site:mein-now.de Redakteur,0 (keine mein-now.de-Treffer),0
+2026-12-01,WebSearch,V5 Medienfachwirt: site:mein-now.de Medienfachwirt,0 (keine mein-now.de-Treffer),0
+2026-12-01,WebFetch,V5 https://mein-now.de/ (Link zur Weiterbildungssuche),0,0
+2026-12-01,WebFetch,V5 Journalismus: https://mein-now.de/weiterbildungssuche/?seite=0&sw=Journalismus&ziel=erweitern,NICHT_LESBAR,0
+2026-12-01,WebFetch,V5 Redakteur: https://mein-now.de/weiterbildungssuche/?seite=0&sw=Redakteur&ziel=erweitern,NICHT_LESBAR,0
+2026-12-01,WebFetch,V5 Medienfachwirt: https://mein-now.de/weiterbildungssuche/?seite=0&sw=Medienfachwirt&ziel=erweitern,NICHT_LESBAR,0

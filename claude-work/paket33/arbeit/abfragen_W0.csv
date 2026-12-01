@@ -1,0 +1,19 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,Drive get_file_metadata,1H5N_7TrHlQmz1pxHnjf51trrgUdC2hr5,1,0
+2026-12-01,Drive get_file_metadata,1vykTiPWvP7_-XK-AQUEqrJtFQqBs_eyY,1,0
+2026-12-01,Drive get_file_metadata,144u3sSMXMRMXGybJUBydRU-o52vctsxx,1,0
+2026-12-01,Drive get_file_metadata,13HmEf-wb7S6Hk9byQR7GNxwYDSImMAKa,1,0
+2026-12-01,Drive read_file_content,1H5N_7TrHlQmz1pxHnjf51trrgUdC2hr5 (MEDIASKILLS_DE_OWNER_DATA_FREEZE_2026-09-04.xlsx),8,4
+2026-12-01,Drive read_file_content,1vykTiPWvP7_-XK-AQUEqrJtFQqBs_eyY (SFJ_DE_Audit20_30_ResearchBaseline_Absorption_v55_2026-08-24.xlsx),43,34
+2026-12-01,Drive read_file_content,144u3sSMXMRMXGybJUBydRU-o52vctsxx (04a_coverage_CH_DE.csv; nur Deutschschweiz),0,0
+2026-12-01,Drive read_file_content,13HmEf-wb7S6Hk9byQR7GNxwYDSImMAKa (SFJ_DE_FX_P_Closure_Report; nur DE_BASELINE gelesen),0,0
+2026-12-01,WebFetch,https://www.allensbach-hochschule.de/,1,0
+2026-12-01,WebFetch,https://www.alfatraining.de/,1,0
+2026-12-01,WebFetch,https://www.epi.media/,1,0
+2026-12-01,WebFetch,https://www.vfm-online.de/ (Fehler robots.txt),0,0
+2026-12-01,WebFetch,https://www.cimdata.de/,1,0
+2026-12-01,WebFetch,https://www.ebam.de/,1,0
+2026-12-01,WebFetch,https://www.lvq.de/,1,0
+2026-12-01,WebFetch,https://www.akademie-ueberlingen.de/,1,0
+2026-12-01,WebFetch,https://www.journalistinnen.de/,1,0
+2026-12-01,WebFetch,https://www.sportjournalist.de/,1,0

@@ -1,0 +1,40 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,Hochschule Macromedia Master Journalismus Medienmanagement 2026,16,0
+2026-12-01,WebSearch,SAE Institute Deutschland Kurse Weiterbildung Audio Video Podcast 2026,19,0
+2026-12-01,WebSearch,Hochschule Fresenius Master Journalismus Medien 2026,20,0
+2026-12-01,WebSearch,IU Internationale Hochschule Master Journalismus Medienmanagement Fernstudium,19,0
+2026-12-01,WebFetch,daad.de Macromedia Media and Communication Management w51038,1,0
+2026-12-01,WebFetch,sae.edu/deu/event/audio-workshop-podcast-production-22-juli-2025,1,0
+2026-12-01,WebFetch,aubi-plus.de Fresenius Medien- und Kommunikationsmanagement M.A.,1,1
+2026-12-01,WebFetch,macromedia-fachhochschule.de/master/medien-und-kommunikationsmanagement-ma.html,1,1
+2026-12-01,WebFetch,SAE Pressemitteilung KI-Kurse 050226 (PDF),1,1
+2026-12-01,WebSearch,AMD Akademie Mode & Design Master Fashion Journalism Weiterbildung Zertifikat,19,0
+2026-12-01,WebSearch,IU Akademie Weiterbildung Online-Journalismus Zertifikatskurs,15,0
+2026-12-01,WebFetch,genaumeinkurs.de IU Akademie Digital Content Management (Fehler),0,0
+2026-12-01,WebFetch,iu.de/fernstudium/wissenswertes/online-journalismus-studium/,1,0
+2026-12-01,WebFetch,IU Modulhandbuch Weiterbildung Digital Media Expert (PDF),1,1
+2026-12-01,WebSearch,"iu.de weiterbildung ""Digital Media Expert"" Journalismus",18,0
+2026-12-01,WebFetch,iu.de/weiterbildung/,1,0
+2026-12-01,WebSearch,design akademie berlin Weiterbildung Master Kommunikation Medien 2026,17,0
+2026-12-01,WebSearch,ifs internationale filmschule köln Weiterbildung Seminare 2026,17,0
+2026-12-01,WebSearch,Deutsche POP Weiterbildung Kurs Social Media Video Podcast,18,0
+2026-12-01,WebSearch,Texterschmiede Hamburg Kurs Texter Weiterbildung 2026,14,0
+2026-12-01,WebFetch,filmschule.de/en/professional-training,1,1
+2026-12-01,WebFetch,"storyblok community social media management flyer 2026 (BTA, nicht Deutsche POP)",1,0
+2026-12-01,WebSearch,"""Texterschmiede"" Hamburg Werbetexter Ausbildung Kurs",19,0
+2026-12-01,WebSearch,"""design akademie berlin"" SRH Hochschule für Kommunikation und Design Weiterbildung",18,0
+2026-12-01,WebFetch,filmschule.de KI. Medien Weiterbildungsreihe (News),1,0
+2026-12-01,WebFetch,srh-berlin.de Berlin School of Design and Communication,1,1
+2026-12-01,WebSearch,"""Deutsche POP"" Akademie Medien Ausbildung Weiterbildung",18,0
+2026-12-01,WebFetch,wuv.de aus Texterschmiede wird Hamburg School of Ideas,1,1
+2026-12-01,WebSearch,VHS Lörrach Kurs Fotografie Social Media InDesign 2026,18,0
+2026-12-01,WebSearch,VHS Freiburg Kurs Schreiben Podcast Video Social Media 2026,18,0
+2026-12-01,WebFetch,mystipendium.de/hochschulen/deutsche-pop,1,1
+2026-12-01,WebFetch,visit.freiburg.de social media video selbst drehen vhespresso,1,1
+2026-12-01,WebSearch,Volkshochschule Lörrach vhs-loerrach.de Kurs Fotografie Smartphone Bildbearbeitung,19,0
+2026-12-01,WebSearch,"""vhs Lörrach"" Programm Medien Kurs",20,0
+2026-12-01,WebSearch,Volkshochschule Weil am Rhein Kurs Fotografie Video Social Media 2026,19,1
+2026-12-01,WebFetch,vhs-loerrach.de (robots.txt nicht lesbar),0,1
+2026-12-01,WebSearch,VHS Hochrhein Waldshut-Tiengen Kurs Fotografie Social Media Schreiben 2026,19,1
+2026-12-01,WebSearch,vhs Bodenseekreis Friedrichshafen Kurs Fotografie Video Social Media 2026,17,0
+2026-12-01,WebFetch,vhs-fn.de 26-1 Programmheft (PDF),1,1
