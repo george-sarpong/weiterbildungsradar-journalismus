@@ -1,7 +1,7 @@
 """Paket 33 Tests (SPEZIFIKATION_PAKET33_20261130.md §6): K01 Master und Protokoll bytegleich mit c161845,
 K03 neue Codes KAMMER und KEIN_CH_ZUGANG angenommen, unbekannte abgelehnt. Nutzt den Prüfstand aus paket32/tests
 (Eingang in temporärem Ordner, Repo bleibt unverändert). Aufruf (aus claude-work/): python3 -I paket33/tests/test_paket33.py"""
-import hashlib, pathlib, sys
+import hashlib, pathlib, shutil, subprocess, sys, tempfile
 sys.dont_write_bytecode = True
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(R / "paket32/tests"))
@@ -12,6 +12,15 @@ SOLL_C161845 = {   # SHA-256 auf Commit c161845 (Vorprüfung P33 §1)
     "paket3/out/master_nachtraege_protokoll.csv": "d5e603fcbecbf694f756a0ac59a934b00f1000ebe8fe5bdde220a856ba9c5f3f",
 }
 F1, F2, OK = T.FREI1, T.FREI2, T.OK
+TESTDATEI = "999_20261231_kernliste.csv"   # Datum nach dem jüngsten Lauf (K01 Laufnummern aufsteigend)
+
+
+def lauf(zeilen):
+    with tempfile.TemporaryDirectory() as t:
+        e = pathlib.Path(t) / "eingang"; shutil.copytree(R / "eingang", e)
+        (e / TESTDATEI).write_text("\n".join([T.KOPF] + zeilen) + "\n", encoding="utf-8")
+        return subprocess.run([sys.executable, "-I", str(R / "scripts/eingang_pruefen.py"), "--eingang", str(e), "--kernliste", str(R / "daten/kernliste.csv")],
+                              capture_output=True, text=True, cwd=R)
 NEU_K = lambda a, typ="KAMMER", status="AUFGENOMMEN", extra=(): [OK("DE", a, "typ", "(neu)", typ), OK("DE", a, "bezug", "(neu)", "ALLGEMEIN"),
                                                                  OK("DE", a, "status", "(neu)", status)] + list(extra)
 FAELLE = [
@@ -30,8 +39,8 @@ def main():
         n += 1; ist = hashlib.sha256((R / pfad).read_bytes()).hexdigest(); gut = ist == soll; ok += gut
         print(("PASS" if gut else "FAIL") + f" K01 {pfad} bytegleich mit c161845" + ("" if gut else f" (ist {ist[:12]}…)"))
     for name, zeilen, regel in FAELLE:
-        n += 1; p = T.lauf(zeilen); out = p.stdout
-        gut = p.returncode == 0 if regel is None else (p.returncode == 1 and f" {regel} " in out and "999_20261130_kernliste.csv" in out)
+        n += 1; p = lauf(zeilen); out = p.stdout
+        gut = p.returncode == 0 if regel is None else (p.returncode == 1 and f" {regel} " in out and TESTDATEI in out)
         ok += gut; print(("PASS " if gut else "FAIL ") + name + ("" if gut else "\n" + out[-600:]))
     print(f"{ok}/{n}")
     sys.exit(0 if ok == n else 1)

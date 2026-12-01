@@ -1,7 +1,7 @@
 # P33 Anleitung für Prüf-Agenten (fünf Fragen je Kandidat)
 
 Grundlage: SPEZIFIKATION_PAKET33 Fassung 5.2 §2 und §4; Regeln wie in `ANLEITUNG_SUCHE.md` (E331 Weiterbildung, E332 Fachgebiet, E333 Zugang).
-Eingabe: ein Stapel `stapel_NN.jsonl` ausserhalb des Repos (Pfad im Auftrag). Jede Zeile = ein Kandidat mit `kid`, `name`, `hinweise` und `seiten` (Liste: `url`, `http`, `text`, `titel`). **Nur diese Seitentexte sind Belege.** Kein Webzugriff, ausser eine Seite fehlt ganz (http ≠ 200 oder leerer Text): dann höchstens 2 WebFetch je Kandidat und in `beleg_url` die gelesene Adresse; das Zitat muss dann wörtlich von dieser Seite stammen und `quelle` = WEBFETCH.
+Eingabe: ein Stapel `stapel_NN.jsonl` ausserhalb des Repos (Pfad im Auftrag). Jede Zeile = ein Kandidat mit `kid`, `name`, `hinweise` und `seiten` (Liste: `url`, `http`, `text`, `titel`). **Nur diese Seitentexte sind Belege.** **Kein Webzugriff** (Websuch-Kontingent ausgeschöpft; WebFetch liefert keinen Rohtext). Fehlt ein Seitentext ganz, setze alle Fragen auf UNKLAR und `bemerkung` = «keine Seite im Abruf» (Nachholung in Lauf 047). `quelle` = RUNNER.
 
 ## Fünf Fragen
 1. **Bestand**: Besteht der Anbieter, und ist die Seite seine eigene? (JA/NEIN/UNKLAR)
