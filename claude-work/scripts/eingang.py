@@ -31,10 +31,11 @@ KOPF_L = ["markt", "anbieter_id", "feld", "alt", "neu", "herkunft", "register_id
 KOPF_KL = ["markt", "anbieter_id", "typ", "bezug", "status", "status_grund", "abdeckung", "abdeckung_am", "kursuebersicht",
            "herkunft", "register_id", "quelle"]
 CODES_L = {"typ": {"JOURNALISTENSCHULE", "MEDIENAKADEMIE", "VERBAND", "STIFTUNG", "BILDUNGSWERK", "HOCHSCHULE", "FERNSCHULE",
-                   "VOLKSHOCHSCHULE", "PRIVAT", "TRAINER", "MEDIENHAUS"},
+                   "VOLKSHOCHSCHULE", "PRIVAT", "TRAINER", "MEDIENHAUS", "KAMMER"},   # P33 §5: KAMMER (E329, E335)
            "bezug": {"MEDIENSPEZIFISCH", "ALLGEMEIN"},
            "status": {"AUFGENOMMEN", "NICHT_AUFGENOMMEN", "PRUEFEN"},
-           "status_grund": {"", "NUR_AUSBILDUNG", "NUR_INTERN", "AUSSERHALB_SCOPE", "KEIN_PASSENDER_KURS", "ERLOSCHEN", "OWNER"},
+           "status_grund": {"", "NUR_AUSBILDUNG", "NUR_INTERN", "AUSSERHALB_SCOPE", "KEIN_PASSENDER_KURS", "ERLOSCHEN", "OWNER",
+                            "KEIN_CH_ZUGANG"},   # P33 §5 (E333)
            "abdeckung": {"OFFEN", "ERFASST", "KEIN_PASSENDES_ANGEBOT"}}
 FELDER_L = ["typ", "bezug", "status", "status_grund", "abdeckung", "abdeckung_am", "kursuebersicht"]
 VORGABE_L = {"status_grund": "", "abdeckung": "OFFEN", "abdeckung_am": "", "kursuebersicht": NE}
