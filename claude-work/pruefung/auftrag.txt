@@ -1,5 +1,5 @@
-# Zweifelsfälle 24.11. (E291), zweiter Abruf: Kandidatenseiten für Nachfolger toter Links (nur Zusatzadressen)
-stichtag=2026-11-24
+# P33 Probe 01.12.2026 (SPEZIFIKATION_PAKET33 §3 Schritt 3): drei Referenzanbieter, nur Zusatzadressen
+stichtag=2026-12-01
 ids=
 nur_ids=ja
 volltext=ja

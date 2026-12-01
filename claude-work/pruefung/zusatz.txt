@@ -1,13 +1,4 @@
-# Zweifelsfälle 24.11. (E291), zweiter Abruf: Kandidaten für Nachfolgeseiten
-OFFER-SFGB-001	https://www.sfgbasel.ch/oeffentliche-weiterbildungskurse/uebersicht/video--animation/video-filmen-und-schneiden-2741
-OFFER-SFGB-001	https://www.sfgbasel.ch/oeffentliche-weiterbildungskurse/uebersicht/video--animation
-OFFER-KLUB-MIDUCA-006	https://www.klubschule.ch/kreativitaet/fotografie-und-film/fotografie/
-OFFER-KLUB-MIDUCA-010	https://www.klubschule.ch/kreativitaet/fotografie-und-film/fotografie/
-OFFER-KLUBPRO-005	https://www.klubschule-pro.ch/it-multimedia/grafikdesign/adobe-indesign/
-OFFER-KLUBPRO-003	https://www.klubschule-pro.ch/it-multimedia/grafikdesign/adobe-photoshop/
-OFFER-KLUBPRO-054	https://www.klubschule-pro.ch/it-multimedia/fotografie-film/
-OFFER-FHNW-016	https://www.fhnw.ch/de/informatik/weiterbildung/angebot/weiterbildungen
-AT-PROD-OFFER-201	https://oema.at/seminare/
-OFFER-CORSO-002	https://www.corsodigiornalismo.ch/
-LI-REG-001	https://medienakademie.li/
-OFFER-UNIBE-003	https://www.unibe.ch/continuing_education_programs/cas_natural_language_processing/index_ger.html
+# P33 Probe 01.12.2026
+ANB-0174	https://www.hamburgmediaschool.com/weiterbildung
+ANB-0175	https://www.media-lab.de/de/angebote/media-leadership-masterclass/
+ANB-1302	http://www.fernsehakademie.de
