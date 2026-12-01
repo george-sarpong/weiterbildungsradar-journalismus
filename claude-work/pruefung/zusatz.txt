@@ -1,380 +1,534 @@
-# P33 Lauf 047 Runde 1: Kandidaten W2–W7, K08, offene Fälle aus Lauf 046 und Nachprüfungen (SPEZIFIKATION_PAKET33 §3 Schritt 8)
-B:ANB-1372	https://www.holtzbrinck-schule.de/
-B:ANB-1401	https://kreativ.mfg.de/files/Publikationen/PDFs/Akademieprogramm/MFG-Akademie-Jan-Jun_2026.pdf
-B:ANB-1373	https://www.journalistenschule-ruhr.de/
-B:ANB-1364	https://onlinejournalismus.de/
-B:ANB-1375	https://www.pnp.de/
-B:ANB-1360	https://www.textwerkstatt.r46.de/
-B:ANB-1376	https://www.journalistenausbildung.com/
-B:ANB-1342	https://www.sgd.de/kursseite/journalistin-sgd.html
-B:ANB-1342	https://www.sgd.de/kursseite/online-redakteurin-online-texterin.html
-B:ANB-1342	https://www.sgd.de/
-K:ANB-0124	https://www.sae.edu/deu/
-K:ANB-0124	https://www.sae.edu/deu/kompass-foerderung
-K:ANB-0124	https://s3-eu-central-1.amazonaws.com/sae-edu-gsa-wp-2022/wp-media-folder-sae-germany/wp-content/uploads/sites/2/2026/02/Pressemitteilung_SAE-Institute_KI-Kurse_050226.pdf
-K:ANB-0156	https://pc-college.de/
-K:ANB-0156	https://pc-college.de/pdf-ausgabe/adobe-premiere-pro-aufbaukurs-prf.pdf
-K:D:baysem.de	http://www.baysem.de
-K:D:baysem.de	https://www.journalistenakademie.de/social-media/
-K:D:berlin.de	https://www.berlin.de/vhs/volkshochschulen/friedrichshain-kreuzberg/
-K:D:berlin.de	https://www.berlin.de/vhs/volkshochschulen/mitte/
-K:D:berlin.de	https://www.berlin.de/vhs-tempelhof-schoeneberg/
-K:D:berlin.de	https://www.berlin.de/vhs/volkshochschulen/friedrichshain-kreuzberg/kurse/kultur-gestalten/artikel.613781.php
-K:D:berlinoschule.com	https://en.berlinoschule.com/
-K:D:berlinoschule.com	https://en.berlinoschule.com/?p=3419
-K:D:bimm-university.de	https://www.bimm-university.de/
-K:D:bimm-university.de	https://www.bimm-institute.de/courses/eight-week-documentary-filmmaking
-K:D:bjv.de	https://www.bjv.de/
-K:D:bjv.de	https://www.bjv.de/seminare/
-K:D:blm.de	https://www.blm.de/
-K:D:blm.de	https://www.blm.de
-K:D:blm.de	https://www.blm.de/files/pdf2/teilnahmebedingungen-innovationsfoerderung-2026.pdf
-K:D:blog.google	https://blog.google/intl/de-de/unternehmen/engagement/google-news-lab-fellowship/
-K:D:br-online.de	http://www.br-online.de
-K:D:br-online.de	https://www.abp.de/
-K:D:calumet.de	https://www.calumet.de/workshops
-K:D:calumet.de	https://www.calumet.de/workshop-grundlagen-des-filmens
-K:D:cleanenergywire.org	https://www.cleanenergywire.org/
-K:D:cleanenergywire.org	https://cleanenergywire.org/academys/summer-academy-climate-journalism-and-energy-transition
-K:D:dbbakademie.de	https://www.dbbakademie.de
-K:D:dbbakademie.de	https://www.dbbakademie.de/seminarprogramme/2026/B148.pdf
-K:D:depak.de	https://www.depak.de
-K:D:depak.de	https://cdn.products.quadriga.eu/app/uploads/2018/12/depak-Zertifikats-Lehrgang-Kommunikationsmanagement-juli_2026-1.pdf
-K:D:deutschlandfunk.de	http://www.deutschlandfunk.de/
-K:D:deutschlandfunk.de	https://www.grimme-akademie.de/h/termine/d/seminar-medienjournalismus
-K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de/
-K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de
-K:D:dgb-bildungswerk.de	https://dgb-bildungswerk.de/sites/default/files/media/seminar/files/DOK_2024_BU.pdf
-K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de/hubfs/04_Themen-%20und%20Programmpl%C3%A4ne/ONG_2026_BU_Onlineredaktion.pdf
-K:D:dgvn.de	https://dgvn.de/meldung/jugend-medienworkshop-zur-cop31-in-antalya
-K:D:dgvn.de	https://netzwerkrecherche.org/blog/newsletter-257/
-K:D:djv-mv.de	https://www.djv-mv.de/
-K:D:djv-mv.de	https://www.djv-mv.de/events/
-K:D:djv-rlp.de	https://www.djv-rlp.de/
-K:D:djv-rlp.de	https://www.djv-rlp.de/events/
-K:D:djv-saar.de	https://www.djv-saar.de/
-K:D:djv-saar.de	https://www.djv-saar.de/events/
-K:D:djv-thueringen.de	https://www.djv-thueringen.de/
-K:D:djv-thueringen.de	https://www.djv-thueringen.de/aktuell/termine/
-K:D:dokfest-muenchen.de	https://www.dokfest-muenchen.de/
-K:D:dokfest-muenchen.de	https://www.dokfest-muenchen.de/Dokumentarfilm-Workshops-2026?lang=en
-K:D:dortmund.de	https://vhs.dortmund.de/
-K:D:dortmund.de	https://vhs.dortmund.de
-K:D:dortmund.de	https://vhs.dortmund.de/fileadmin//user_upload/bildungsurlaube_2024/FB24/24-24223D_Bildungsurlaub_Podcasting_leicht_gemacht_-_online.pdf
-K:D:dpa.com	https://www.dpa.com/akademie
-K:D:dpa.com	https://www.dpa.com/en/drive
-K:D:dpa.com	https://www.presseportal.de/st/Seminare
-K:D:embis.de	https://www.embis.de/
-K:D:embis.de	https://www.embis.de/seminare/Seminarbeschreibung-videos-mit-dem-smartphone-produzieren-eMBIS-Akademie.pdf
-K:D:ems-babelsberg.de	https://ems-babelsberg.de/
-K:D:ems-babelsberg.de	https://ems-babelsberg.de/wp-content/uploads/ems-Volo-to-go-2023-2025.pdf
-K:D:epi.media	https://www.epi.media/
-K:D:erzbistum-koeln.de	https://bildung.erzbistum-koeln.de/
-K:D:erzbistum-koeln.de	https://bildung.erzbistum-koeln.de/export/sites/bildungseinrichtungen/bw-bonn/.galleries/medienwerkstatt/Medienwerkstatt_2_24_final.pdf
-K:D:euro-fh.de	https://www.euro-fh.de/
-K:D:ffhacademy.de	https://www.ffhacademy.de/
-K:D:ffhacademy.de	https://www.djv-hessen.de/service/seminare-und-weiterbildung/externe-weiterbildungsangebote/
-K:D:fhochdrei.org	https://fhochdrei.org/
-K:D:fhochdrei.org	https://fhochdrei.org/en/?p=8374
-K:D:fortbildung-bw.de	https://www.fortbildung-bw.de/informationen-downloads/netzwerk-fortbildung/
-K:D:fortbildung-bw.de	https://jab-bw.de/aktuelles/
-K:D:foto-erhardt.de	https://www.foto-erhardt.de/workshops.html
-K:D:foto-erhardt.de	https://www.foto-erhardt.de/workshops/menschen,-momente,-geschichten-portraits-und-reportagen-mit-natuerlichem-licht_628.html
-K:D:frauen-computer-schulen.de	http://www.frauen-computer-schulen.de/fcs-m
-K:D:frauen-computer-schulen.de	https://www.journalistenakademie.de/social-media/
-K:D:freelens.com	https://www.freelens.com/
-K:D:freelens.com	https://www.gerdludwig.com/news/2008/09/freelens-reportage-workshop-in-hamburg
-K:D:gbz-koblenz.de	https://www.gbz-koblenz.de
-K:D:gbz-koblenz.de	https://wisum.hwk-koblenz.de/bildung/pdf/weiterbildung/Kursinhalt.pdf
-K:D:haufe-akademie.de	https://www.haufe-akademie.de/hierarchy/pr-texten-und-storytelling
-K:D:haufe-akademie.de	https://www.haufe-akademie.de/
-K:D:haufe-akademie.de	https://www.haufe-akademie.de
-K:D:haufe-akademie.de	https://www.haufe-akademie.de/5460
-K:D:heinz-kuehn-stiftung.de	https://heinz-kuehn-stiftung.de/en/foundation
-K:D:heinz-kuehn-stiftung.de	https://heinz-kuehn-stiftung.de/en/scholarships/domestic-applicants
-K:D:hmkw.de	https://www.hmkw.de
-K:D:hostwriter.org	http://blog.hostwriter.org/
-K:D:hostwriter.org	https://freischreiber.de/der-freischreiber-newsletter-34/
-K:D:hsjp.de	https://www.hsjp.de/
-K:D:hsjp.de	https://netzwerkrecherche.org/blog/newsletter-257/
-K:D:htw-berlin.de	https://www.htw-berlin.de
-K:D:htw-berlin.de	https://www.fes.de/journalistenakademie/trainer-innen
-K:D:htwk-leipzig.de	http://fim.htwk-leipzig.de
-K:D:htwk-leipzig.de	https://www.journalistenakademie.de/social-media/
-K:D:hwk-do.de	https://www.hwk-do.de
-K:D:hwk-do.de	https://www.hwk-do.de/wp-content/uploads/2023/04/Infomappe-Fotografen.pdf
-K:D:ioer.de	https://www.ioer.de/en/press/news/call-journalist-in-residence-at-ioer
-K:D:ist.de	https://www.ist.de/
-K:D:ist.de	https://www.ist.de/download/studienbeschreibungen/studienbeschreibung-podcast-konzeption-und-produktion.pdf
-K:D:klimafakten.de	https://www.klimafakten.de
-K:D:klimafakten.de	https://www.klimafakten.de/sites/default/files/2025-09/Info%20Weiterbildung%20M%C3%A4rz%202026.pdf
-K:D:laif.de	https://laif.de/en/services/workshops/
-K:D:leica-camera.com	https://leica-camera.com/de-DE/akademie
-K:D:leica-camera.com	https://leica-camera.com/de-DE/akademie/event/reportage-fotografie-berlin-stadt-der-mauern
-K:D:lpb-bw.de	https://www.lpb-bw.de
-K:D:lpb-bw.de	https://www.lpb-bw.de/
-K:D:lpb-bw.de	https://www.lpb-bw.de/fileadmin/lpb_hauptportal/veranstaltungsprogramme_lancloud/pdf/seminar_21-41-26_id_379.pdf
-K:D:lpb-bw.de	https://www.lpb-bw.de/einzelansicht-aktuell/stories-furs-ohr-89f6a3bee0b34d2eb337aa9bd7150249
-K:D:mabb.de	https://www.mabb.de/
-K:D:mabb.de	https://www.mabb.de
-K:D:mabb.de	https://www.mabb.de/files/content/document/FOERDERUNG/Lokaljournalismus/F%C3%B6rderprogramm%20Berlin%202026/Ausschreibung_F%C3%B6rderung-B3_final.pdf
-K:D:madsack-stiftung.org	https://madsack-stiftung.org/
-K:D:madsack-stiftung.org	https://netzwerkrecherche.org/blog/newsletter-257/
-K:D:media-workshop.de	https://www.media-workshop.de/
-K:D:media-workshop.de	https://media-workshop.de
-K:D:media-workshop.de	https://www.pressebox.com/events/mw-media-workshop-gmbh/moderation-von-podcasts/eventid/39661.pdf
-K:D:media-workshop.de	https://www.pressebox.com/events/mw-media-workshop-gmbh/moderne-mitarbeitermagazine-entwickeln5/eventid/39662.pdf
-K:D:mediaforwardfund.org	https://mediaforwardfund.org/
-K:D:mpg.de	https://www.mpiwg-berlin.mpg.de/
-K:D:mpg.de	https://mpiwg-berlin.mpg.de/job-position/guest-residencies-journalists-focus-history-philosophy-and-sociology-science-2025
-K:D:netzstrategen.com	https://netzstrategen.com
-K:D:netzstrategen.com	https://netzstrategen.com/wp-content/uploads/2023/04/Workshop-KI-in-der-Redaktion.pdf
-K:D:netzwerk-medienethik.de	http://www.netzwerk-medienethik.de/
-K:D:netzwerk-medienethik.de	https://www.akademie-fuer-publizistik.de/seminars/leadership-4-neue-geschaeftsmodelle-fuer-medienhaeuser-7/
-K:D:newsaktuell.de	https://www.newsaktuell.de
-K:D:newsaktuell.de	https://pdf.newsaktuell.de/pdf/journalistisches-schreiben-lernen_2026.pdf
-K:D:nuernberg.de	http://www.bildungszentrum.nuernberg.de
-K:D:nuernberg.de	https://www.journalistenakademie.de/social-media/
-K:D:ostkreuzschule.de	https://www.ostkreuzschule.de/
-K:D:ostkreuzschule.de	https://www.ostkreuzschule.de/index.php/oks_studium/seminare/?lang=en
-K:D:otto-brenner-stiftung.de	https://www.otto-brenner-stiftung.de/otto-brenner-preis/
-K:D:otto-brenner-stiftung.de	https://netzwerkrecherche.org/blog/newsletter-257/
-K:D:phoenix-medienakademie.com	http://www.phoenix-medienakademie.com
-K:D:phoenix-medienakademie.com	https://www.journalistenakademie.de/social-media/
-K:D:presseportal.de	https://www.presseportal.de/st/Seminare
-K:D:prokoda.de	https://prokoda.de
-K:D:prokoda.de	https://prokoda.de/en/seminarbeschreibung/adobe-indesign-basics
-K:D:rudolf-augstein-stiftung.de	https://rudolf-augstein-stiftung.de/en/journalism/
-K:D:safe-frankfurt.de	https://safe-frankfurt.de/press/journalist-in-residence.html
-K:D:schoepflin-stiftung.de	https://www.schoepflin-stiftung.de/
-K:D:schoepflin-stiftung.de	https://www.schoepflin-stiftung.de/en/news-2/newsroom/detail/stipendien-fuer-gemeinwohlorientierten-journalismus-vergeben/
-K:D:sciencemediacenter.de	https://www.sciencemediacenter.de/
-K:D:sciencemediacenter.de	https://netzwerkrecherche.org/wir-vernetzen/scicar/
-K:D:socialmediaakademie.de	https://www.socialmediaakademie.de/
-K:D:socialmediaakademie.de	https://www.weka.de/pressemitteilung/digital-content-creator-neuer-onlinelehrgang-der-social-media-akademie/
-K:D:sonntagsblatt.de	https://www.sonntagsblatt.de/stimm-sprechtraining
-K:D:sonntagsblatt.de	https://www.sonntagsblatt.de
-K:D:sonntagsblatt.de	https://www.sonntagsblatt.de/tiktok-Workshop-JungeErwachsene
-K:D:srh-berlin.de	https://www.srh-berlin.de/
-K:D:srh-berlin.de	https://www.srh-berlin.de/en/schools/berlin-school-of-design-and-communication-bsdc/
-K:D:st-michaelsbund.de	http://www.st-michaelsbund.de
-K:D:st-michaelsbund.de	https://journalistenschule-ifp.de/sites/default/files/2026-09/T%C3%A4tigkeitsbericht%202025_web.pdf
-K:D:tla.de	https://www.tla.de
-K:D:uni-bamberg.de	https://www.uni-bamberg.de/geo1/news/artikel/residence-stipendien/
-K:D:uni-bremen.de	https://www.uni-bremen.de/data-science-center/trainings-services/trainings-workshops
-K:D:uni-bremen.de	https://www.uni-bremen.de/data-science-center/trainings-services/trainings-workshops/dsc-2025-29-data-driven-journalism-and-science-communication
-K:D:uni-erfurt.de	https://www.uni-erfurt.de/institute-for-planetary-health-behaviour/wissenschaftskommunikation/journalists-in-residence/fellowship-programm
-K:D:uni-konstanz.de	https://exc.uni-konstanz.de/en/inequality/about-us/persons/guests-and-fellows/journalists-in-residence
-K:D:uni-tuebingen.de	https://uni-tuebingen.de/
-K:D:uni-tuebingen.de	https://uni-tuebingen.de/en/university/news-and-publications/news/journalist-in-residence-program-2024/
-K:D:unker.com	https://www.unker.com/
-K:D:unker.com	https://presseportal.de/pm/160978/6057791
-K:D:urheberrecht.org	https://www.urheberrecht.org
-K:D:urheberrecht.org	https://lausen.com/ium-symposium-medienrecht-aktuelle-entwicklungen-des-aeusserungs-und-bildrechts/
-K:D:vfll.de	https://www.vfll.de
-K:D:vfll.de	https://www.vfll.de/documents/618/Fortbildung_aktuell_1_2026.pdf
-K:D:vfll.de	https://vfll.de/documents/483/Fortbildung_aktuell_1-2025.pdf
-K:D:vhs-fn.de	https://www.vhs-fn.de/
-K:D:vhs-fn.de	https://www.vhs-fn.de/programm/kultur-und-gestalten/kurs/Workshop-Portraetfotografie/NB4302
-K:D:vhs-fn.de	https://www.vhs-fn.de/programm/beruf-und-digitales/kurs/Canva-Grafikdesign-fuer-Einsteiger/OA3714
-K:D:vhs-fn.de	https://www.vhs-fn.de/programm/kultur-und-gestalten/kategorie/Fotografie/52
-K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/kurse/kultur-gestalten/fotografie/kurs/Professionelle-Produktfotografie-mit-dem-Smartphone/262211466
-K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/kurse/kultur-gestalten/fotografie/kurs/Menschen-fotografieren/262211411
-K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/kurse/kultur-gestalten/fotografie/kurs/Kreatives-Fotografieren-mit-dem-Smartphone/262501492
-K:D:vhs-loerrach.de	https://www.vhs-loerrach.de/
-K:D:volkswagenstiftung.de	https://www.volkswagenstiftung.de/de
-K:D:volkswagenstiftung.de	https://netzwerkrecherche.org/wir-vernetzen/scicar/
-K:D:vszv.de	https://vszv.de/
-K:D:vszv.de	https://jab-bw.de/jetzt-bewerben-workshop-eu-und-journalismus/
-K:D:wan-ifra.org	https://wan-ifra.org/
-K:D:wan-ifra.org	https://wan-ifra.org/insight/navigating-sustained-newsroom-transformation-report-on-the-latest-round-of-table-stakes-europe/
-K:D:wb-fernstudium.de	https://www.wb-fernstudium.de/
-K:D:wb-fernstudium.de	https://studieren-studium.com/studieren/media-production-lehrgang-fernstudium-wilhelm-buechner-hochschule-124081
-K:D:werkleitz.de	https://werkleitz.de/
-K:D:werkleitz.de	https://werkleitz.de/en/inszenierung-dokumentarfilm
-K:MEHRDEUTIG:ANB-0177,ANB-1314	http://dju.verdi.de
-K:N:ai for media network	https://journalistenschule-ifp.de/sites/default/files/2026-09/T%C3%A4tigkeitsbericht%202025_web.pdf
-K:N:akademie des deutschen mittelstandes	https://www.add-akademie.de/
-K:N:akademie management kommunikation redenschreiben amakor	https://www.amakor.de/
-K:N:akdmm	https://www.akdmm.de/
-K:N:alfatraining bildungszentrum	https://en.alfatraining.de/kurse/weiterbildung-online-redakteur
-K:N:alfatraining bildungszentrum	https://en.alfatraining.de/
-K:N:alice salomon hochschule berlin	https://www.ash-berlin.eu/
-K:N:berlin university for professional studies	https://www.eqar.eu/qa-results/search/by-report/report/?id=138058
-K:N:bildung first	https://www.bildungfirst.de/
-K:N:bildung morgen	https://www.bildung-fuer-morgen.de/
-K:N:bildungsinstitut gros big	https://www.big-gros.de/
-K:N:brain box academy ug haftungsbeschränkt	https://www.brainbox-academy.de/
-K:N:cbs university applied sciences	https://www.cbs.de/
-K:N:center for media and information literacy cemil fu berlin	https://www.polsoz.fu-berlin.de/en/kommwiss/institut/ejf/index.html
-K:N:center for media and information literacy cemil fu berlin	https://www.polsoz.fu-berlin.de/kommwiss/arbeitsstellen/wissenskommunikation/news/Call-for-Applications--European-Journalism-Fellowship.html
-K:N:center for media and information literacy cemil fu berlin	https://www.fu-berlin.de/
-K:N:cimdata bildungsakademie	https://www.cimdata.de/
-K:N:codeerfolg	https://www.codeerfolg.de/
-K:N:cpi consulting training	https://www.cpi-consulting.de/
-K:N:deister weserzeitung	https://www.dewezet.de/
-K:N:delst deutsches elearning studieninstitut	https://www.delst.de/
-K:N:deutsche fachpresse	https://mvfp-akademie.de/
-K:N:deutscher landwirtschaftsverlag	https://www.dlv.de/
-K:N:dfjv bildungsgesellschaft	https://www.dfjv.de/
-K:N:dfw akademie	https://www.dfw-akademie.de/
-K:N:diesbachmedien	https://www.diesbachmedien.de/
-K:N:distart education	https://www.distart.de/
-K:N:djv bremen	https://www.djv-bremen.de/
-K:N:djv hessen	https://www.djv-hessen.de/
-K:N:djv niedersachsen	https://www.djv-niedersachsen.de/termine/
-K:N:djv niedersachsen	https://www.djv-niedersachsen.de/
-K:N:djv rheinland pfalz	https://www.djv-rlp.de/
-K:N:djv sachsen	https://www.djv-sachsen.de/
-K:N:dumont mediengruppe	https://www.dumont.de/
-K:N:ebam akademie wirtschaft management	https://www.ebam.de/
-K:N:ecomex	https://www.ecomex.de/
-K:N:education partners	https://www.education-partners.de/
-K:N:fachhochschule des mittelstands fhm	https://www.fh-mittelstand.de/
-K:N:fmn akademie	https://mvfp-akademie.de/
-K:N:forward education	https://www.forward-education.de/
-K:N:freie presse mediengruppe	https://www.freiepresse.de/
-K:N:fränkische nachrichten haas mediengruppe	https://www.fnweb.de/
-K:N:funk content netzwerk von ard zdf	https://netzwerkrecherche.org/wir-vernetzen/fachkonferenzen/
-K:N:future training consulting	https://www.future-training.de/
-K:N:gesellschaft katholischer publizistinnen publizisten gkp	https://journalistenschule-ifp.de/sites/default/files/2026-09/T%C3%A4tigkeitsbericht%202025_web.pdf
-K:N:handwerkskammer des saarlandes	https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-saarland/social-media-grundkurs-fuer-handwerker
-K:N:hawk hildesheim holzminden göttingen	https://www.hawk.de/
-K:N:hecker consulting	https://www.hecker-consulting.de/
-K:N:hochschule angewandte wissenschaften ansbach	https://www.hs-ansbach.de/
-K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/en/master-digital-communication/
-K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/studienangebot/studiengaenge-detail/course/courses/show/digitale-transformation-der-informations-und-medienwirtschaft/
-K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/
-K:N:hochschule angewandtes management	https://www.fham.de/
-K:N:hochschule bonn rhein sieg university applied sciences	https://www.h-brs.de/en/node/108535
-K:N:hochschule bonn rhein sieg university applied sciences	https://www.h-brs.de/
-K:N:hochschule darmstadt	https://mediencampus.h-da.de/en/studying/study-programmes/masters/media-technology-and-society/profiles
-K:N:hochschule darmstadt	https://imc.mediencampus.h-da.de/program/
-K:N:hochschule darmstadt	https://mediencampus.h-da.de/en/studying/study-programmes/all-study-programmes
-K:N:hochschule darmstadt	https://h-da.de/
-K:N:hochschule esslingen	https://www.hs-esslingen.de/
-K:N:hochschule fresenius	https://www.hs-fresenius.de/
-K:N:hochschule furtwangen	https://www.hs-furtwangen.de/
-K:N:hochschule hannover	https://f3.hs-hannover.de/studium/master-studiengaenge/fernsehjournalismus-mtv
-K:N:hochschule hannover	https://f3.hs-hannover.de/studium/master-studiengaenge
-K:N:hochschule hannover	https://www.hs-hannover.de/
-K:N:hochschule merseburg	https://www.hs-merseburg.de/
-K:N:hochschule musik franz liszt weimar	https://www.hfm-weimar.de/
-K:N:hochschule musik karlsruhe	https://www.hfm-karlsruhe.de/
-K:N:hochschule musik theater hamburg	https://www.hfmt-hamburg.de/en/kultur-und-medienmanagement/studiengaenge/fernshystudium-master
-K:N:hochschule musik theater hamburg	https://www.hfmt-hamburg.de/
-K:N:hochschule musik theater medien hannover	https://www.hmtm-hannover.de/
-K:N:hochschule musik theater münchen	https://theaterakademie.de/
-K:N:hochschule rheinmain	https://www.hs-rm.de/
-K:N:hochschule technik wirtschaft kultur leipzig	https://www.htwk-leipzig.de/studieren/studiengaenge/masterstudiengaenge/medienmanagement-1
-K:N:hochschule technik wirtschaft kultur leipzig	https://www.htwk-leipzig.de/
-K:N:ifmera academy	https://www.ifmera.de/
-K:N:ihk akademie schwaben	https://www.ihk-akademie-schwaben.de/
-K:N:ihk darmstadt service	https://www.ihk.de/darmstadt/
-K:N:ihk darmstadt service	https://www.ihk.de/darmstadt/system/veranstaltungssuche/vstdetail-antrago/5137470/73777?terminId=73777
-K:N:ihk elbe weser	https://www.ihk.de/elbeweser/
-K:N:ihk elbe weser	https://www.ihk.de/elbeweser/aus-und-weiterbildung/weiterbildung/aufstieg/fwm-6167374
-K:N:ihk mittleres ruhrgebiet	https://www.ihk.de/bochum/
-K:N:ihk mittleres ruhrgebiet	https://www.ihk.de/bochum/hauptnavigation/bildung/weiterbildung/marketing/social-media-manager-in-ihk--5610230
-K:N:ihk nord westfalen	https://www.ihk.de/nordwestfalen/
-K:N:ihk nord westfalen	https://www.ihk.de/nordwestfalen/system/veranstaltungssuche/vstdetail-tibros/5869968/0?terminId=15243
-K:N:ihk osnabrück emsland grafschaft bentheim	https://www.ihk.de/osnabrueck/
-K:N:ihk osnabrück emsland grafschaft bentheim	https://www.ihk.de/osnabrueck/system/veranstaltungssuche/vstdetail-karat/5787774/7930?terminId=7930
-K:N:ihk rhein neckar	https://www.ihk.de/rhein-neckar/
-K:N:ihk rhein neckar	https://www.ihk.de/rhein-neckar/ausbildung-weiterbildung/weiterbildung-channel/pruefungen/gepruefte-medienfachwirte-949052
-K:N:ihk südlicher oberrhein ihk akademie	https://www.ihk.de/freiburg/akademie/
-K:N:ihk südlicher oberrhein ihk akademie	https://www.ihk.de/freiburg/akademie/content-creator-in-ihk--7146354
-K:N:impaqt education group	https://www.impaqt.de/
-K:N:indisoft	https://www.indisoft.de/
-K:N:industrie handelskammer aachen	https://www.ihk.de/aachen/
-K:N:industrie handelskammer aachen	https://www.ihk.de/aachen/system/veranstaltungssuche/vstdetail-antrago/5374550/19561?terminId=19561
-K:N:industrie handelskammer erfurt	https://www.ihk.de/erfurt/
-K:N:industrie handelskammer erfurt	https://www.ihk.de/erfurt/system/veranstaltungssuche/vstdetail-antrago/5252522/71003?terminId=71003
-K:N:industrie handelskammer zu köln	https://www.ihk.de/koeln/
-K:N:industrie handelskammer zu köln	https://www.ihk.de/koeln/hauptnavigation/weiterbildung/zertifikatslehrgaenge/zertifikatslehrgang-content-manager-4992616
-K:N:ippen digital id academy	https://ippen-digital.onlyfy.jobs/candidate/job/print/9bxgptufq5fp8e7gtihfg582b4eoq1v?mode=print
-K:N:ist hochschule management	https://www.ist-hochschule.de/
-K:N:istlokal de netzwerk lokaljournalismus	https://freischreiber.de/der-freischreiber-newsletter-34/
-K:N:itera campus	https://www.itera-campus.de/
-K:N:iu akademie iu internationale hochschule	https://www.iu-akademie.de/weiterbildungen/online-und-ressort-journalismus/
-K:N:iu akademie iu internationale hochschule	https://www.iu-akademie.de/
-K:N:iu internationale hochschule	https://www.iu.de/
-K:N:jade hochschule wilhelmshaven oldenburg elsfleth	https://www.jade-hs.de/
-K:N:johann wolfgang goethe universität frankfurt am main	https://www.uni-frankfurt.de/
-K:N:journalistenzentrum deutschland	https://www.journalistenzentrum.de/
-K:N:karl gerold stiftung	https://www.karl-gerold-stiftung.de/
-K:N:karriere tutor	https://www.karrieretutor.de/
-K:N:katholische universität eichstätt ingolstadt	https://www.ku.de/studienangebot/journalistik-ma
-K:N:katholische universität eichstätt ingolstadt	https://www.ku.de/en/study-offer/journalism-studies-with-focus-on-innovation-and-management-master
-K:N:katholische universität eichstätt ingolstadt	https://www.ku.de/en/
-K:N:keepblue	https://www.keepblue.de/
-K:N:kisa akademie	https://www.kisa-akademie.de/
-K:N:kommunikationswerk nordkirche	https://www.evangelische-medienakademie.de/
-K:N:learning digital academy	https://www.learning-digital-academy.de/
-K:N:learnix	https://www.learnix.de/
-K:N:lfk landesanstalt kommunikation baden württemberg	https://jab-bw.de/aktuelles/
-K:N:lfx akademie	https://www.lfx-akademie.de/
-K:N:lutz grub academy	https://www.lutzundgrub.de/
-K:N:macromedia university applied sciences	https://www.macromedia-fachhochschule.de/
-K:N:martinsfeld	https://www.martinsfeld.de/
-K:N:mediadesign hochschule design informatik	https://www.mediadesign.de/
-K:N:mediencampus bayern	https://www.abp.de/
-K:N:medienlöwen	https://www.medienloewen.de/
-K:N:mekom	https://www.mekom.de/
-K:N:mentify learn	https://www.mentify.de/
-K:N:morgenpost sachsen	https://www.mopo.de/
-K:N:msit master school institute technology	https://www.msit.de/
-K:N:mu media university applied sciences	https://media-university.de/en/study/masters-degree-program/digital-journalism
-K:N:mu media university applied sciences	https://media-university.de/
-K:N:n ost	https://netzwerkrecherche.org/blog/newsletter-257/
-K:N:new horizons dortmund computer learning center	https://www.newhorizons-dortmund.de/
-K:N:next media accelerator	https://www.nma.vc/
-K:N:next media accelerator	https://gust.com/accelerators/next-media-accelerator-gmbh
-K:N:noz mh n medien	https://www.noz-mhn.de/
-K:N:oldenburgische industrie handelskammer	https://www.ihk.de/oldenburg/
-K:N:oldenburgische industrie handelskammer	https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/weiterbildung/welche-weiterbildung-wofuer-/lehrgaenge-fuer-berufliche-spezialisierungen/social-media-manager-3303098
-K:N:omr education	https://omr.com/de/education/
-K:N:ostbayerische technische hochschule amberg weiden	https://www.oth-aw.de/
-K:N:otto friedrich universität bamberg	https://www.uni-bamberg.de/studiengaenge/strategische-kommunikation-journalismus-master/
-K:N:otto friedrich universität bamberg	https://www.uni-bamberg.de/
-K:N:presse fachverlag hamburg	https://www.presse-fachverlag.de/
-K:N:presseclub münchen njp	https://www.presseclub-muenchen.de/
-K:N:rundfunk berlin brandenburg rbb	https://netzwerkrecherche.org/wir-vernetzen/fachkonferenzen/
-K:N:sae institute	https://www.sae.edu/deu/
-K:N:smd performance media	https://www.smd-performance-media.de/
-K:N:srh fernhochschule mobile university	https://www.mobile-university.de/
-K:N:swr x lab südwestrundfunk	https://journalistenschule-ifp.de/sites/default/files/2026-09/T%C3%A4tigkeitsbericht%202025_web.pdf
-K:N:talentspring academy group	https://www.talentspring.de/
-K:N:technische universität braunschweig	https://www.tu-braunschweig.de/studienangebot/digitale-kommunikation-und-medientechnologien-master
-K:N:technische universität braunschweig	https://www.tu-braunschweig.de/
-K:N:technische universität hamburg	https://www.tuhh.de/
-K:N:textakademie gesellschaft textdesign direktmarketing	https://www.textakademie.de/
-K:N:texterclub k	https://www.texterclub.de/
-K:N:texterschmiede hamburg	https://www.hsoi.de/
-K:N:texterschmiede hamburg	https://wuv.de/agenturen/aus_texterschmiede_wird_hamburg_school_of_ideas
-K:N:university europe for applied sciences	https://www.ue-germany.com/
-K:N:universität bundeswehr münchen	https://www.unibw.de/
-K:N:universität leipzig	https://www.uni-leipzig.de/
-K:N:universität regensburg	https://www.uni-regensburg.de/studieren/wege-ins-studium/studiengangsfinder/master/literatur-wissen-medien-ma
-K:N:universität regensburg	https://www.uni-regensburg.de/sprache-literatur-kultur/fakultaet/ags/medienwissenschaft/studium/ma-allgemeine-und-vergleichende-medienwissenschaft
-K:N:universität regensburg	https://www.uni-regensburg.de/
-K:N:vdp nur logo	https://mvfp-akademie.de/
-K:N:velptec	https://www.velptec.de/
-K:N:verband bayerischer zeitungsverleger vbzv	https://www.abp.de/
-K:N:verein deutsche gesellschaft	https://netzwerkrecherche.org/blog/newsletter-257/
-K:N:vereinigung medizin wissenschaftsjournalisten vmwj	https://www.vmwj.de/
-K:N:verlag nürnberger presse	https://www.vnp.de/
-K:N:vfm	https://vfm-online.de/cms/processwire/de/fortbildung/
-K:N:vfm	https://vfm-online.de/cms/processwire/de/fortbildung/fortbildungen-2026/faktencheck-vertiefung-202610/
-K:N:vfm	https://vfm-online.de/
-K:N:volkshochschule freiburg	https://www.vhs-freiburg.de/
-K:N:volkshochschule freiburg	https://visit.freiburg.de/en/social-media-video-selbst-drehen-vhespresso-intensivworkshop
-K:N:volkshochschule waldshut tiengen vhs hochrhein	https://www.vhs-hochrhein.de/
-K:N:volkshochschule weil am rhein	https://www.vhs-weil-am-rhein.de/
-K:N:webgalaxie	https://www.webgalaxie.de/
-K:N:webmasters akademie nürnberg	https://www.webmasters-akademie.de/
-K:N:westfälische hochschule gelsenkirchen bocholt recklinghausen	https://www.w-hs.de/fileadmin/Oeffentlich/Dateipool/Studiengangsflyer/Master/Digitaler_Qualitaetsjournalismus_GE_Master.pdf
-K:N:westfälische hochschule gelsenkirchen bocholt recklinghausen	https://www.w-hs.de/
-K:N:wildner akademie digitale wirtschaft management	https://www.wildner-akademie.de/
-K:N:xdi experience design institut	https://www.xdi.de/
-K:N:zentrum pop akademie pop pro support	https://www.popakademie.de/
+# P33 Lauf 047 Runde 2: Unterseiten aus Runde 1 und nachgelieferte Kandidaten (SPEZIFIKATION_PAKET33 §3 Schritt 8)
+B:ANB-1364	https://www.onlinejournalismus.de/feed/
+B:ANB-1364	https://www.onlinejournalismus.de/
+B:ANB-1364	https://onlinejournalismus.de/ueber/
+B:ANB-1375	https://www.pnp.de/kontakt/redaktion
+B:ANB-1375	https://www.pnp.de/kontakt/redaktion/altbayerische-heimatpost
+B:ANB-1375	https://www.pnp.de/kontakt/redaktion/mantelredaktionen
+K:ANB-0124	https://www.sae.edu/deu/unsere-kurse/?studylevel[]=Professional%20Certificate
+K:ANB-0124	https://www.sae.edu/deu/visual-effects-vfx-3d-animation-ausbildung-studium/
+K:ANB-0124	https://www.sae.edu/deu/audio-engineering-ausbildung-studium/
+K:ANB-0156	https://www.pc-college.de/merkzettel
+K:ANB-0156	https://www.pc-college.de/seminare-schulungen
+K:ANB-0156	https://www.pc-college.de/firmen-schulungen-und-inhouse-seminare
+K:D:baysem.de	https://www.baysem.de/programm
+K:D:baysem.de	https://www.baysem.de/programm/gesamtuebersicht
+K:D:baysem.de	https://www.baysem.de/programm/arbeit-wirtschaft-und-soziales
+K:D:berlin.de	https://www.berlin.de/vhs/kurse/
+K:D:berlin.de	https://www.berlin.de/vhs/kurse/sprachen/
+K:D:berlin.de	https://www.berlin.de/vhs/kurse/sprachen/englisch/
+K:D:berlinoschule.com	https://en.berlinoschule.com/workshops/
+K:D:berlinoschule.com	https://en.berlinoschule.com/corso/photojournalism-workshop/
+K:D:berlinoschule.com	https://de.berlinoschule.com/corso/fotojournalismus-labor/
+K:D:bimm-university.de	https://www.bimm-university.de/course-finder/?location=metfilm-school&courselevel=masters
+K:D:bimm-university.de	https://www.bimm-university.de/masterclasses/
+K:D:bimm-university.de	https://www.bimm-university.de/gigs-screenings-and-projects/
+K:D:bjv.de	https://www.bjv.de/der-bjv/stellenangebote/
+K:D:bjv.de	https://www.bjv.de/bsw/
+K:D:bjv.de	https://www.bjv.de/bildjournalismus/
+K:D:blm.de	https://www.blm.de/de/wir-fuer-sie/blm-events.cfm
+K:D:blm.de	https://www.blm.de/de/wer-wir-sind/stellenangebote-blm.cfm
+K:D:blm.de	https://www.blm.de/de/wir-regulieren/journ_sorgfaltspflicht.cfm
+K:D:br-online.de	https://www.abp.de/seminar/
+K:D:br-online.de	https://www.abp.de/seminar/journalismus/
+K:D:br-online.de	https://www.abp.de/seminar/pr-kommunikation/
+K:D:calumet.de	https://www.calumet.de/events/black-week
+K:D:calumet.de	https://www.calumet.de/workshops/grundlagen-der-fotografie
+K:D:calumet.de	https://www.calumet.de/workshops/grundlagen-des-filmens
+K:D:cleanenergywire.org	https://www.cleanenergywire.org/training
+K:D:cleanenergywire.org	https://www.cleanenergywire.org/masterclasses
+K:D:cleanenergywire.org	https://www.cleanenergywire.org/events-opportunities
+K:D:dbbakademie.de	https://www.dbbakademie.de/
+K:D:dbbakademie.de	https://www.dbbakademie.de/seminare/
+K:D:dbbakademie.de	https://www.dbbakademie.de/seminare-2027-highlights/
+K:D:depak.de	https://www.depak.de/ki-pr-ki-in-der-kommunikation-weiterbildung/
+K:D:depak.de	https://www.depak.de/public-relations-weiterbildung/
+K:D:depak.de	https://www.depak.de/kommunikationsstrategie-weiterbildung/
+K:D:deutschlandfunk.de	https://www.deutschlandfunk.de/bildung-108.html
+K:D:deutschlandfunk.de	https://www.deutschlandfunk.de/programm
+K:D:deutschlandfunk.de	https://www.deutschlandfunk.de/dlf-programmreform-100.html
+K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de/betriebsrat
+K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de/betriebsrat/seminare
+K:D:dgb-bildungswerk.de	https://www.dgb-bildungswerk.de/stark-im-betriebsrat
+K:D:dgvn.de	https://dgvn.de/aktivitaeten/veranstaltungen
+K:D:dgvn.de	https://dgvn.de/aktivitaeten/anmeldung/jugend-medienworkshop-2026
+K:D:dgvn.de	https://dgvn.de/meldung/einladung-zum-bildungsseminar-the-missing-peace-in-peacekeeping
+K:D:djv-mv.de	https://www.djv-mv.de/events?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:D:djv-rlp.de	https://www.djv-rlp.de/blog-detail/redaktionen-muessen-weiterhin-sorgfaeltig-abwaegen/
+K:D:djv-rlp.de	https://www.djv-rlp.de/events?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:D:djv-saar.de	https://www.djv-saar.de/events?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:D:djv-saar.de	https://www.djv-saar.de/der-sjv/ueber-den-djv/grundsatzprogramm/
+K:D:djv-saar.de	https://www.djv-saar.de/sjv-projekte/journalismus-macht-schule/
+K:D:djv-thueringen.de	https://www.djv-thueringen.de/aktuell/termine?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:D:dokfest-muenchen.de	https://www.dokfest-muenchen.de/Programm
+K:D:dokfest-muenchen.de	https://www.dokfest-muenchen.de/Rahmenprogramm
+K:D:dokfest-muenchen.de	https://www.dokfest-muenchen.de/events/7196
+K:D:dortmund.de	https://vhs.dortmund.de/programm/kategorie/0
+K:D:dortmund.de	https://vhs.dortmund.de/programm
+K:D:dortmund.de	https://vhs.dortmund.de/programm/alphabetisierung-grundbildung
+K:D:dpa.com	https://www.presseportal.de/t/wissen-bildung
+K:D:dpa.com	https://www.presseportal.de/rss/st/Seminare.rss2?langid=1
+K:D:dpa.com	https://www.presseportal.de/st/Seminare/bild
+K:D:embis.de	https://www.embis.de/campus/veranstaltungen/
+K:D:embis.de	https://www.embis.de/seminare/customer-journey/
+K:D:embis.de	https://www.embis.de/seminare/google-analytics/
+K:D:ems-babelsberg.de	https://ems-babelsberg.de/volontariat/
+K:D:ems-babelsberg.de	https://ems-babelsberg.de/volontariat/voloconnect/
+K:D:ems-babelsberg.de	https://ems-babelsberg.de/angebote
+K:D:epi.media	https://www.epi.media/events
+K:D:epi.media	https://www.epi.media/finanzierung
+K:D:epi.media	https://www.epi.media/master
+K:D:erzbistum-koeln.de	https://www.erzbistum-koeln.de/kultur_und_bildung/koeb/kontakt
+K:D:euro-fh.de	https://www.euro-fh.de/bachelor-fernstudium/bildungs-und-erziehungswissenschaft/
+K:D:euro-fh.de	https://www.euro-fh.de/bachelor-fernstudium/
+K:D:euro-fh.de	https://www.euro-fh.de/master-fernstudium/data-science-ki/
+K:D:ffhacademy.de	https://www.djv-hessen.de/service/seminare-und-weiterbildung/externe-weiterbildungsangebote?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:D:ffhacademy.de	https://www.djv-hessen.de/chronik/geschichte-des-hessischen-journalistenverband/
+K:D:ffhacademy.de	https://www.djv-hessen.de/grundsatzprogramm/
+K:D:fhochdrei.org	https://fhochdrei.org/veranstaltungen/
+K:D:fhochdrei.org	https://fhochdrei.org/training
+K:D:fhochdrei.org	https://fhochdrei.org/workshop/f%c2%b3-masterclass-dokumentarfotografie/
+K:D:fortbildung-bw.de	https://www.fortbildung-bw.de/startseite/
+K:D:fortbildung-bw.de	https://www.fortbildung-bw.de/leichte-sprache/
+K:D:fortbildung-bw.de	https://www.fortbildung-bw.de/gebaerdensprache/
+K:D:foto-erhardt.de	https://www.foto-erhardt.de/akademie.html
+K:D:foto-erhardt.de	https://www.foto-erhardt.de/workshops/termine.html
+K:D:foto-erhardt.de	https://www.foto-erhardt.de/workshops/referenten.html
+K:D:frauen-computer-schulen.de	https://www.journalistenakademie.de/buecher/
+K:D:frauen-computer-schulen.de	https://www.journalistenakademie.de/journal-digital/
+K:D:frauen-computer-schulen.de	https://www.journalistenakademie.de/presse-2/
+K:D:freelens.com	https://freelens.com/neues/termine
+K:D:freelens.com	https://freelens.com/neues/termine/nikita-teryoshin-game-of-chairs
+K:D:freelens.com	https://freelens.com/@/page/nRwjWQIqgrQPkUC9
+K:D:gbz-koblenz.de	https://gbz-koblenz.de/das-gbz/jobangebote/
+K:D:gbz-koblenz.de	https://gbz-koblenz.de/bildungsangebot/
+K:D:gbz-koblenz.de	https://gbz-koblenz.de/bildungsangebot/seminare-und-lehrgaenge/
+K:D:haufe-akademie.de	https://lernumgebung.haufe-akademie.de/
+K:D:haufe-akademie.de	https://www.haufe-akademie.de/hierarchy/Login?ssoCheck=true
+K:D:haufe-akademie.de	https://www.haufe-akademie.de/persoenliche-weiterbildung
+K:D:heinz-kuehn-stiftung.de	https://heinz-kuehn-stiftung.de/stipendien/bewerbung-aus-nordrhein-westfalen
+K:D:hostwriter.org	https://blog.hostwriter.org/hostwriter-and-unbias-in-2025-above-and-beyond-for-collaborative-journalism-and-inclusive-reporting/
+K:D:hostwriter.org	https://blog.hostwriter.org/utn-multimedia-story-on-misused-roma-integration-funds-wins-voices-award-for-digital-journalism/
+K:D:hostwriter.org	https://blog.hostwriter.org/celebrating-innovative-journalism-the-hostwriter-creators-prize-winners/
+K:D:hsjp.de	https://netzwerkrecherche.org/nr-termine-archive/
+K:D:hsjp.de	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:D:hsjp.de	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:D:htw-berlin.de	https://events.htw-berlin.de/studium/studieninfotage
+K:D:htw-berlin.de	https://www.htw-berlin.de/hochschule/aktuelles
+K:D:htw-berlin.de	https://events.htw-berlin.de/studium/match-deinen-master-online-qa-session
+K:D:htwk-leipzig.de	https://www.journalistenakademie.de/buecher/
+K:D:htwk-leipzig.de	https://www.journalistenakademie.de/journal-digital/
+K:D:htwk-leipzig.de	https://www.journalistenakademie.de/presse-2/
+K:D:hwk-do.de	https://www.hwk-do.de/stellenangebote-handwerkskammer-dortmund/
+K:D:hwk-do.de	https://www.hwk-do.de/lust-auf-eine-ausbildung-bei-der-handwerkskammer/
+K:D:hwk-do.de	https://www.hwk-do.de/ausbildung/
+K:D:ioer.de	https://www.ioer.de/en/research/research-programme
+K:D:ioer.de	https://www.ioer.de/en/events
+K:D:ioer.de	https://www.ioer.de/en/career/ioer-fellowship
+K:D:ist.de	https://www.ist.de/infoveranstaltungen
+K:D:ist.de	https://www.ist.de/tagungs-und-seminarraeume
+K:D:ist.de	https://www.ist.de/seminar-und-pruefungsstandorte
+K:D:klimafakten.de	https://www.klimafakten.de/akademie
+K:D:klimafakten.de	https://www.klimafakten.de/akademie/workshops
+K:D:klimafakten.de	https://www.klimafakten.de/akademie/bildungsmodule
+K:D:laif.de	https://laif.de/service/academy/
+K:D:leica-camera.com	https://leica-camera.com/de-DE/fotografie/kameras/sofortbildkameras
+K:D:leica-camera.com	https://leica-camera.com/de-DE/sport-optics/hunting/hunting-binoculars-and-rangemaster/leica-rangemaster-crf
+K:D:leica-camera.com	https://leica-camera.com/de-DE/leica-galleries-program
+K:D:lpb-bw.de	https://www.lpb-bw.de/themen/demokratie-und-wahlen/bildung
+K:D:lpb-bw.de	https://www.lpb-bw.de/themen/politische-bildung
+K:D:lpb-bw.de	https://www.lpb-bw.de/themen/politische-bildung/politische-medienbildung
+K:D:mabb.de	https://www.mabb.de/regulierung/aufsicht/programmanforderung
+K:D:mabb.de	https://www.mabb.de/foerderung/medienkompetenz/angebote-und-materialien
+K:D:mabb.de	https://www.mabb.de/foerderung/lokaljournalismus
+K:D:madsack-stiftung.org	https://netzwerkrecherche.org/nr-termine-archive/
+K:D:madsack-stiftung.org	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:D:madsack-stiftung.org	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:D:media-workshop.de	https://www.media-workshop.de/seminare/
+K:D:media-workshop.de	https://www.media-workshop.de/seminar/pr-einsteiger/
+K:D:media-workshop.de	https://www.media-workshop.de/seminar/public-relations/
+K:D:mediaforwardfund.org	https://www.mediaforwardfund.org/events
+K:D:mpg.de	https://www.mpiwg-berlin.mpg.de/people/journalists-in-residence
+K:D:mpg.de	https://www.mpiwg-berlin.mpg.de/news-events
+K:D:mpg.de	https://www.mpiwg-berlin.mpg.de/news-events/events
+K:D:netzwerk-medienethik.de	https://www.netzwerk-medienethik.de/jahrestagung/tagung2022/programm-tag-1-17-2/
+K:D:netzwerk-medienethik.de	https://www.netzwerk-medienethik.de/jahrestagung/tagung2022/programm-tag-2-18-2/
+K:D:netzwerk-medienethik.de	https://www.netzwerk-medienethik.de/jahrestagung/tagung2020/programm-tag-1-nme20/
+K:D:newsaktuell.de	https://www.newsaktuell.de/academy/
+K:D:newsaktuell.de	https://www.newsaktuell.de/events/
+K:D:nuernberg.de	https://bz.nuernberg.de/programm
+K:D:nuernberg.de	https://bz.nuernberg.de/programm/ding
+K:D:nuernberg.de	https://bz.nuernberg.de/programm/sprachen
+K:D:otto-brenner-stiftung.de	https://netzwerkrecherche.org/nr-termine-archive/
+K:D:otto-brenner-stiftung.de	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:D:otto-brenner-stiftung.de	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:D:phoenix-medienakademie.com	https://www.journalistenakademie.de/buecher/
+K:D:phoenix-medienakademie.com	https://www.journalistenakademie.de/journal-digital/
+K:D:phoenix-medienakademie.com	https://www.journalistenakademie.de/presse-2/
+K:D:presseportal.de	https://www.presseportal.de/t/wissen-bildung
+K:D:presseportal.de	https://www.presseportal.de/rss/st/Seminare.rss2?langid=1
+K:D:presseportal.de	https://www.presseportal.de/st/Seminare/bild
+K:D:prokoda.de	https://prokoda.de/seminare/seminare-suchen?merkliste=ja&submit=gesendet
+K:D:prokoda.de	https://prokoda.de/de/seminare
+K:D:prokoda.de	https://prokoda.de/de/seminare/seminarkatalog
+K:D:rudolf-augstein-stiftung.de	https://rudolf-augstein-stiftung.de/foerderbereich-journalismus/
+K:D:rudolf-augstein-stiftung.de	https://rudolf-augstein-stiftung.de/antrag-stellen/journalistisches-stipendium/
+K:D:rudolf-augstein-stiftung.de	https://rudolf-augstein-stiftung.de/en/funding-area-journalism/medie-forward-fund/
+K:D:schoepflin-stiftung.de	https://www.schoepflin-stiftung.de/foerdern/programmbereiche/
+K:D:schoepflin-stiftung.de	https://www.schoepflin-stiftung.de/foerdern/journalismusfoerderung/
+K:D:schoepflin-stiftung.de	https://www.schoepflin-stiftung.de/aktuelles/veranstaltungen/
+K:D:sciencemediacenter.de	https://www.sciencemediacenter.de/angebote/reparatur-gealterter-eizellen-moegliche-ansaetze-aus-der-forschung-26287
+K:D:sciencemediacenter.de	https://www.sciencemediacenter.de/angebote/neue-hormontherapie-verhindert-mehr-brustkrebs-rueckfaelle-26291
+K:D:sciencemediacenter.de	https://www.sciencemediacenter.de/angebote/tech-souveraenitaet-eu-entwurf-fuer-quantum-act-26283
+K:D:socialmediaakademie.de	https://www.socialmediaakademie.de/online-marketing-weiterbildung/
+K:D:socialmediaakademie.de	https://www.socialmediaakademie.de/social-media-manager/
+K:D:socialmediaakademie.de	https://www.socialmediaakademie.de/content-creator-weiterbildung/
+K:D:sonntagsblatt.de	https://www.sonntagsblatt.de/tiktok
+K:D:sonntagsblatt.de	https://www.sonntagsblatt.de/redaktion
+K:D:sonntagsblatt.de	https://www.sonntagsblatt.de/stellenangebote
+K:D:tla.de	https://www.tla.de/kurse
+K:D:tla.de	https://www.tla.de/kurse/medienfachwirt
+K:D:tla.de	https://www.tla.de/kurse/online-profi
+K:D:uni-bamberg.de	https://www.uni-bamberg.de/geo1/projekte-und-transfer/projekte/einzelhandel-und-events/
+K:D:uni-bamberg.de	https://www.uni-bamberg.de/studienangebot/
+K:D:uni-bamberg.de	https://www.uni-bamberg.de/zertifikate/
+K:D:uni-bremen.de	https://www.uni-bremen.de/en/data-science-center/trainings-services/trainings-workshops
+K:D:uni-bremen.de	https://www.uni-bremen.de/data-science-center/trainings-services/beratungsangebote
+K:D:uni-bremen.de	https://www.uni-bremen.de/data-science-center/trainings-services/lunch-and-learn-data-snacks
+K:D:uni-erfurt.de	https://www.uni-erfurt.de/en/institute-for-planetary-health-behaviour/science-communication/journalists-in-residence/fellowship-programm
+K:D:uni-erfurt.de	https://www.uni-erfurt.de/institute-for-planetary-health-behaviour/ueber-das-institut/mitglieder/bildungsforschung
+K:D:uni-erfurt.de	https://www.uni-erfurt.de/institute-for-planetary-health-behaviour/lehre/lehrveranstaltungen/planetary-health-behaviour-in-der-lehre
+K:D:uni-tuebingen.de	https://uni-tuebingen.de/weiterbildung/
+K:D:uni-tuebingen.de	https://uni-tuebingen.de/universitaet/equity/foerderprogramme/
+K:D:uni-tuebingen.de	https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/
+K:D:unker.com	https://www.unker.com/de/de/lektorenseminare
+K:D:unker.com	https://www.unker.com/de/de/gutschein
+K:D:unker.com	https://www.unker.com/de/de/ausbildung-lektor-erfahrungen
+K:D:urheberrecht.org	https://www.urheberrecht.org/events/
+K:D:urheberrecht.org	https://www.urheberrecht.org/events/symposien/
+K:D:urheberrecht.org	https://www.urheberrecht.org/fachanwalt/
+K:D:vfll.de	https://vfll.de/mitglied-werden/guenstige-fortbildungen/
+K:D:vfll.de	https://vfll.de/fortbildung/
+K:D:vfll.de	https://vfll.de/fortbildung/angebot/
+K:D:vhs-fn.de	https://www.vhs-fn.de/programm
+K:D:vhs-fn.de	https://www.vhs-fn.de/programm/programm-highlights-vhs-kompakt
+K:D:vhs-fn.de	https://www.vhs-fn.de/programm/kurssuche
+K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/kurssuche
+K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/programm
+K:D:vhs-freiburg.de	https://www.vhs-freiburg.de/kurse/grundbildung
+K:D:volkswagenstiftung.de	https://www.volkswagenstiftung.de/de/live-webinar-zum-foerderangebot
+K:D:volkswagenstiftung.de	https://www.volkswagenstiftung.de/de/veranstaltungen
+K:D:volkswagenstiftung.de	https://www.volkswagenstiftung.de/de/veranstaltungen/trotz-aller-verluste-gemeinsam-voran-wie-wir-fortschritt-neu-denken-koennten
+K:D:vszv.de	https://vszv.de/veranstaltungen/
+K:D:vszv.de	https://vszv.de/2026/09/24/interview-wie-geht-es-dem-journalismus/
+K:D:vszv.de	https://jab-bw.de/journalismus-fuer-die-hosentasche/
+K:D:wan-ifra.org	https://wan-ifra.org/event_categories/conferences/
+K:D:wan-ifra.org	https://wan-ifra.org/events/san-francisco-ai-forum/
+K:D:wan-ifra.org	https://wan-ifra.org/events/virtual-workshop-measuring-newsletter-success-what-should-publishers-measure-now/
+K:D:wb-fernstudium.de	https://studieren-studium.com/bachelor-fernstudium
+K:D:wb-fernstudium.de	https://studieren-studium.com/studium/bildungsanbieter
+K:D:wb-fernstudium.de	https://studieren-studium.com/master
+K:D:werkleitz.de	https://werkleitz.de/veranstaltungen
+K:D:werkleitz.de	https://werkleitz.de/stipendien/european-media-art-platform-european-media-artists-in-residence-exchange
+K:D:werkleitz.de	https://werkleitz.de/stipendien/a38-stipendium
+K:MEHRDEUTIG:ANB-0177,ANB-1314	https://www.verdi.de/service-angebote/frauen-gruppen-jugend
+K:MEHRDEUTIG:ANB-0177,ANB-1314	https://www.verdi.de/service-angebote
+K:MEHRDEUTIG:ANB-0177,ANB-1314	https://www.verdi.de/arbeit-recht/deine-ausbildung-musst-du-wissen
+K:N:alfatraining bildungszentrum	https://en.alfatraining.de/kontakt
+K:N:alfatraining bildungszentrum	https://en.alfatraining.de/standorte
+K:N:alfatraining bildungszentrum	https://en.alfatraining.de/merkzettel
+K:N:alice salomon hochschule berlin	https://www.ash-berlin.eu/studium/studiengaenge/
+K:N:alice salomon hochschule berlin	https://www.ash-berlin.eu/weiterbildung/
+K:N:alice salomon hochschule berlin	https://www.ash-berlin.eu/weiterbildung/weiterbildende-masterstudiengaenge/
+K:N:bildung morgen	https://www.bildung-fuer-morgen.de/weiterbildungen
+K:N:bildung morgen	https://www.bildung-fuer-morgen.de/weiterbildungen/digital-und-it
+K:N:bildung morgen	https://www.bildung-fuer-morgen.de/weiterbildungen/digital-und-it?thema=coding
+K:N:cbs university applied sciences	https://www.cbs.de//bachelor/physician-assistant-ohne-vorausbildung
+K:N:cbs university applied sciences	https://www.cbs.de/ueber-uns/new-era-master-studium
+K:N:cbs university applied sciences	https://www.cbs.de/master
+K:N:center for media and information literacy cemil fu berlin	https://www.polsoz.fu-berlin.de/kommwiss/institut/ejf/termine/index.html
+K:N:center for media and information literacy cemil fu berlin	https://www.fu-berlin.de/redaktion/kontakt/index.html
+K:N:center for media and information literacy cemil fu berlin	https://www.fu-berlin.de/redaktion/impressum/index.html
+K:N:cimdata bildungsakademie	https://www.cimdata.de/weiterbildung
+K:N:cimdata bildungsakademie	https://cimdata.de/weiterbildung-film-video-audioproduktion
+K:N:cimdata bildungsakademie	https://cimdata.de/weiterbildung-medien-design
+K:N:deister weserzeitung	https://www.dewezet.de/kontakt/hinweise/
+K:N:deister weserzeitung	https://www.dewezet.de/beruf-und-bildung/
+K:N:deister weserzeitung	https://www.dewezet.de/beruf-und-bildung/regional/
+K:N:delst deutsches elearning studieninstitut	https://www.delst.de/de/bildungscoach/
+K:N:delst deutsches elearning studieninstitut	https://www.delst.de/de/stellenangebote/
+K:N:delst deutsches elearning studieninstitut	https://www.delst.de/de/ihk-weiterbildung/
+K:N:deutsche fachpresse	https://mvfp-akademie.de/account/
+K:N:deutsche fachpresse	https://mvfp-akademie.de/newsletter/
+K:N:deutsche fachpresse	https://mvfp-akademie.de/akademie/ansprechpartner/
+K:N:deutscher landwirtschaftsverlag	https://www.dlv.de/de/unsere-medien/events
+K:N:dfjv bildungsgesellschaft	https://www.dfjv.de/leistungen/weiterbildung
+K:N:dfjv bildungsgesellschaft	https://www.dfjv.de/leistungen/weiterbildung/fachkurse
+K:N:dfjv bildungsgesellschaft	https://www.dfjv.de/leistungen/weiterbildung/dfjv-webinare
+K:N:dfw akademie	https://www.dfw-akademie.de/anmeldung
+K:N:dfw akademie	https://www.dfw-akademie.de/kurse
+K:N:dfw akademie	https://www.dfw-akademie.de/leitbild
+K:N:diesbachmedien	https://diesbachmedien.de/jobs/duales-journalismus-volontariat/
+K:N:distart education	https://distart.de/schulungen/dozent-fuer-erwachsenenbildung
+K:N:distart education	https://distart.de/foerderung/bildungsgutschein
+K:N:distart education	https://distart.de/fuer-wen/bildungsfreistellung
+K:N:djv hessen	https://www.djv-hessen.de/chronik/geschichte-des-hessischen-journalistenverband/
+K:N:djv hessen	https://www.djv-hessen.de/grundsatzprogramm/
+K:N:djv hessen	https://www.djv-hessen.de/blickpunkt-journalismus-in-hessen-medienmagazin/
+K:N:djv niedersachsen	https://www.djv-niedersachsen.de/termine?tx_intcheckout_cart%5Baction%5D=showCartSmall&amp;tx_intcheckout_cart%5Bcontroller%5D=Checkout&amp;type=1602947246
+K:N:djv niedersachsen	https://www.djv-niedersachsen.de/djv-niedersachsen/gremien-des-djv-niedersachsen/fachgruppen/junge-journalistinnen/
+K:N:djv niedersachsen	https://www.djv-niedersachsen.de/djv-niedersachsen/gremien-des-djv-niedersachsen/fachgruppen/freie-journalisten/
+K:N:djv rheinland pfalz	https://www.djv-rlp.de/events/
+K:N:djv rheinland pfalz	https://www.djv-rlp.de/blog-detail/redaktionen-muessen-weiterhin-sorgfaeltig-abwaegen/
+K:N:djv sachsen	https://www.djv-sachsen.de/events/
+K:N:ebam akademie wirtschaft management	https://www.ebam.de/kostenlose-web-seminare.html
+K:N:ebam akademie wirtschaft management	https://www.ebam.de/gefoerderte-weiterbildungen/
+K:N:ebam akademie wirtschaft management	https://www.ebam.de/gefoerderte-weiterbildungen/weiterbildung-content-specialist.html
+K:N:ecomex	https://www.ecomex.de/weiterbildung/
+K:N:ecomex	https://www.ecomex.de/weiterbildung/kuenstliche-intelligenz/
+K:N:ecomex	https://www.ecomex.de/product/ki-manager-weiterbildung/
+K:N:fachhochschule des mittelstands fhm	https://www.fh-mittelstand.de/dein-studium/infotermine/
+K:N:fachhochschule des mittelstands fhm	https://www.fh-mittelstand.de/studiengang/management-im-handwerk/fernstudium/
+K:N:fachhochschule des mittelstands fhm	https://www.fh-mittelstand.de/studiengang/betriebswirtschaft/
+K:N:fmn akademie	https://mvfp-akademie.de/account/
+K:N:fmn akademie	https://mvfp-akademie.de/newsletter/
+K:N:fmn akademie	https://mvfp-akademie.de/akademie/ansprechpartner/
+K:N:forward education	https://forward-education.de/kurse/kuenstliche-intelligenz
+K:N:forward education	https://forward-education.de/kurse/it-sales
+K:N:forward education	https://forward-education.de/kurse/projektmanagement
+K:N:freie presse mediengruppe	https://abo.freiepresse.de/abo-angebote/AKTION-3MON-GEP/?k=VLW_NO3MON_806_7840
+K:N:freie presse mediengruppe	https://abo.freiepresse.de
+K:N:freie presse mediengruppe	https://www.freiepresse.de/zwickau/zwickau/zwickau-chanukka-mit-musik-und-mitmachprogramm-artikel14499517
+K:N:funk content netzwerk von ard zdf	https://netzwerkrecherche.org/nr-termine-archive/
+K:N:funk content netzwerk von ard zdf	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:N:funk content netzwerk von ard zdf	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:N:future training consulting	https://www.future-training.de/Kompetenz
+K:N:future training consulting	https://www.future-training.de/Fortschritt
+K:N:future training consulting	https://www.future-training.de/Effizienz
+K:N:handwerkskammer des saarlandes	https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-saarland/seminar-effektive-ki-nutzung-im-handwerk
+K:N:handwerkskammer des saarlandes	https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-trier/naechster-karriereschritt-im-handwerk-meisterkurse-starten-im-januar
+K:N:handwerkskammer des saarlandes	https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-saarland/sicher-auftreten-ueberzeugend-kommunizieren
+K:N:hawk hildesheim holzminden göttingen	https://www.hawk.de/de/hochschule/organisation-und-personen/zentrale-einrichtungen/it-service/schnellzugriff
+K:N:hawk hildesheim holzminden göttingen	https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote
+K:N:hawk hildesheim holzminden göttingen	https://www.hawk.de/de/newsportal/pressemeldungen/151-deutschlandstipendien-fuer-hawk-studierende
+K:N:hochschule angewandte wissenschaften ansbach	https://www.hs-ansbach.de/bachelor/multimedia-und-kommunikation/tv-journalismus
+K:N:hochschule angewandte wissenschaften ansbach	https://www.hs-ansbach.de/bachelor/ressortjournalismus
+K:N:hochschule angewandte wissenschaften ansbach	https://www.hs-ansbach.de/bachelor/ressortjournalismus/kultur-und-lifestyle
+K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/master-digitale-kommunikation/
+K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/en/study/cooperative-degree-programmes/
+K:N:hochschule angewandte wissenschaften hamburg	https://www.haw-hamburg.de/en/research/workshops-and-events/
+K:N:hochschule angewandtes management	https://www.fham.de/studiengangssuche/
+K:N:hochschule angewandtes management	https://www.fham.de/veranstaltungen/virtueller-infotag-05-09-2024/
+K:N:hochschule angewandtes management	https://www.fham.de/veranstaltungen/erlebnisinfotag-outdoor-studies-bachelor-1108/
+K:N:hochschule bonn rhein sieg university applied sciences	https://www.h-brs.de/en/node/103671
+K:N:hochschule bonn rhein sieg university applied sciences	https://www.h-brs.de/en/study-programme-responsibility
+K:N:hochschule bonn rhein sieg university applied sciences	https://www.h-brs.de/en/d2/stellenangebote
+K:N:hochschule darmstadt	https://mediencampus.h-da.de/studieren/studienangebot/master/media-technology-and-society/profile
+K:N:hochschule darmstadt	https://mediencampus.h-da.de/en/find-out-more/about-us/faculty-marketing-and-events
+K:N:hochschule darmstadt	https://mediencampus.h-da.de/en/studying/applications/dual-study-programme
+K:N:hochschule esslingen	https://www.hs-esslingen.de/studium/studienangebot/bachelor-studiengaenge
+K:N:hochschule esslingen	https://www.hs-esslingen.de/studium/studienangebot/master-studiengaenge
+K:N:hochschule esslingen	https://www.hs-esslingen.de/studium/studienangebot/studium-plus-modelle
+K:N:hochschule fresenius	https://www.hs-fresenius.de/master/
+K:N:hochschule fresenius	https://www.hs-fresenius.de/master/psychologie/
+K:N:hochschule fresenius	https://www.hs-fresenius.de/master/wirtschaftspsychologie/
+K:N:hochschule furtwangen	https://www.hs-furtwangen.de/studium/studiengaenge
+K:N:hochschule furtwangen	https://www.hs-furtwangen.de/studium/weiterbildung
+K:N:hochschule furtwangen	https://www.hs-furtwangen.de/veranstaltungen
+K:N:hochschule hannover	https://f3.hs-hannover.de/en/courses/master-studiengaenge/tv-journalism-mtv
+K:N:hochschule hannover	https://f3.hs-hannover.de/studium/bachelor-studiengaenge
+K:N:hochschule hannover	https://f3.hs-hannover.de/studium/bachelor-studiengaenge/informationsmanagement-bim
+K:N:hochschule merseburg	https://www.hs-merseburg.de/studium/studiengaenge/
+K:N:hochschule merseburg	http://www.hs-merseburg.de/studium/studiengaenge/Bachelor/
+K:N:hochschule merseburg	http://www.hs-merseburg.de/studium/studiengaenge/Master
+K:N:hochschule musik franz liszt weimar	https://www.hfm-weimar.de/besuchen/veranstaltungen/veranstaltungskalender
+K:N:hochschule musik franz liszt weimar	https://www.hfm-weimar.de/hochschule/termine-und-fristen
+K:N:hochschule musik franz liszt weimar	https://www.hfm-weimar.de/hochschule/gleichstellung-und-diversitaet/foerderprogramme
+K:N:hochschule musik karlsruhe	https://hfm-karlsruhe.de/studieren/studienangebote
+K:N:hochschule musik karlsruhe	https://hfm-karlsruhe.de/studieren/stipendien-foerdermoeglichkeiten
+K:N:hochschule musik karlsruhe	https://hfm-karlsruhe.de/studieren/internationale-studienangebote
+K:N:hochschule musik theater hamburg	https://www.hfmt-hamburg.de/kultur-und-medienmanagement/studiengaenge/fernshystudium-master
+K:N:hochschule musik theater hamburg	https://www.hfmt-hamburg.de/en/musik/studiengaenge/chorleitung
+K:N:hochschule musik theater hamburg	https://www.hfmt-hamburg.de/en/musik/studiengaenge/jazz
+K:N:hochschule musik theater münchen	https://theaterakademie.de/de
+K:N:hochschule musik theater münchen	https://theaterakademie.de/de/theater/programm
+K:N:hochschule musik theater münchen	https://theaterakademie.de/de/theater/programm/spielzeit-2026-2027
+K:N:hochschule rheinmain	https://www.hs-rm.de/studium/vor-dem-studium/studienangebot
+K:N:hochschule rheinmain	https://www.hs-rm.de/studium/im-studium/stipendien
+K:N:hochschule rheinmain	https://www.hs-rm.de/kooperationen/zusammenarbeit-mit-studierenden/praktika-jobangebote-messen
+K:N:hochschule technik wirtschaft kultur leipzig	https://www.htwk-leipzig.de/hochschule/stellenangebote
+K:N:hochschule technik wirtschaft kultur leipzig	https://www.htwk-leipzig.de/studieren/studiengaenge
+K:N:hochschule technik wirtschaft kultur leipzig	https://www.htwk-leipzig.de/forschen/foerderprogramme
+K:N:ihk akademie schwaben	https://www.ihk-akademie-schwaben.de/weiterbildung/login/
+K:N:ihk akademie schwaben	https://www.ihk-akademie-schwaben.de/leichte-sprache/
+K:N:ihk akademie schwaben	https://www.ihk-akademie-schwaben.de/weiterbildung/warenkorb/
+K:N:ihk darmstadt service	https://www.ihk.de/darmstadt/system/veranstaltungssuche/veranstaltungen-weiterbildungen/6579898
+K:N:ihk darmstadt service	https://www.ihk.de/darmstadt/produktmarken/aus-und-weiterbildung-channel
+K:N:ihk darmstadt service	https://www.ihk.de/darmstadt/produktmarken/weiterbildung
+K:N:ihk elbe weser	https://www.ihk.de/elbeweser/servicemarken/veranstaltungen
+K:N:ihk elbe weser	https://www.ihk.de/elbeweser/aus-und-weiterbildung
+K:N:ihk elbe weser	https://www.ihk.de/elbeweser/aus-und-weiterbildung?param=weiterbildung
+K:N:ihk mittleres ruhrgebiet	https://www.ihk.de/bochum/hauptnavigation/bildung
+K:N:ihk mittleres ruhrgebiet	https://www.ihk.de/bochum/hauptnavigation/kurs-zukunft20222026
+K:N:ihk mittleres ruhrgebiet	https://www.ihk.de/bochum/system/suche-sweap/5771254
+K:N:ihk nord westfalen	https://www.ihk.de/nordwestfalen/system/veranstaltungssuche/mischmodul/6006760
+K:N:ihk nord westfalen	https://www.ihk.de/nordwestfalen/bildung/ausbildung/ausbildungsberufe-a-z
+K:N:ihk nord westfalen	https://www.ihk.de/nordwestfalen/bildung/pruefungen/pruefungstermine-3557538
+K:N:ihk osnabrück emsland grafschaft bentheim	https://www.ihk.de/osnabrueck/system/veranstaltungssuche/suche-karat/5787776
+K:N:ihk osnabrück emsland grafschaft bentheim	https://www.ihk.de/osnabrueck/aus-und-weiterbildung
+K:N:ihk osnabrück emsland grafschaft bentheim	https://www.ihk.de/osnabrueck/servicemarken/aktuell/pressemeldungen/pressemeldungen-2026-ihk/november-2026-presse/uebernachtungszahlen-bleiben-auf-wachstumskurs-7245648
+K:N:ihk rhein neckar	https://www.ihk.de/rhein-neckar/veranstaltungen
+K:N:ihk rhein neckar	https://www.ihk.de/rhein-neckar/ausbildung-weiterbildung/weiterbildung-channel/weiterbildung-angebot
+K:N:ihk rhein neckar	https://www.ihk.de/rhein-neckar/innovation/umweltberatung/umwelt-news/nachhaltigkeit-angebote-unternehmen-5598982
+K:N:ihk südlicher oberrhein ihk akademie	https://www.ihk.de/freiburg/akademie/abschluesse-6980362
+K:N:ihk südlicher oberrhein ihk akademie	https://www.ihk.de/freiburg/akademie/ihk-zertifikatslehrgaenge-7145870
+K:N:ihk südlicher oberrhein ihk akademie	https://www.ihk.de/freiburg/akademie/seminare-start-7146584
+K:N:industrie handelskammer aachen	https://www.ihk.de/aachen/produktmarken/weiterbildung
+K:N:industrie handelskammer aachen	https://www.ihk.de/aachen/bildung
+K:N:industrie handelskammer aachen	https://www.ihk.de/aachen/bildung/ausbildung/engagement-fuer-ausbildung-ihk-ehrt-prueferinnen-und-pruefer-6290020
+K:N:industrie handelskammer erfurt	https://www.ihk.de/erfurt/veranstaltungen
+K:N:industrie handelskammer erfurt	https://www.ihk.de/erfurt/bildung
+K:N:industrie handelskammer erfurt	https://www.ihk.de/erfurt/bildung/pruefungen/ausbildungspruefungen/service-fuer-auszubildende
+K:N:industrie handelskammer zu köln	https://www.ihk.de/koeln/hauptnavigation/beratung-und-services/newsletter-anmeldung
+K:N:industrie handelskammer zu köln	https://www.ihk.de/koeln/hauptnavigation/ausbildung
+K:N:industrie handelskammer zu köln	https://www.ihk.de/koeln/hauptnavigation/weiterbildung
+K:N:ist hochschule management	https://www.ist-hochschule.de/infoveranstaltungen
+K:N:ist hochschule management	https://www.ist-hochschule.de/mentoring-programm
+K:N:ist hochschule management	https://www.ist-hochschule.de/master-sportbusiness-management
+K:N:istlokal de netzwerk lokaljournalismus	https://freischreiber.de/wir/dein-team/redaktion/
+K:N:istlokal de netzwerk lokaljournalismus	https://freischreiber.de/das-bieten-wir/fuer-gruenderinnen/stipendien-foerderungen/
+K:N:istlokal de netzwerk lokaljournalismus	https://freischreiber.de/alle-termine/
+K:N:iu akademie iu internationale hochschule	https://www.iu-akademie.de/weiterbildungen/
+K:N:iu akademie iu internationale hochschule	https://www.iu-akademie.de/weiterbildungen/hr-generalist/
+K:N:iu akademie iu internationale hochschule	https://www.iu-akademie.de/weiterbildungen/online-marketing-manager-und-artificial-intelligence-2/
+K:N:iu internationale hochschule	https://www.iu.de/bachelor/erwachsenenbildung-beratung-und-personalentwicklung/
+K:N:iu internationale hochschule	https://www.iu.de/master/
+K:N:iu internationale hochschule	https://www.iu.de/master/wirtschaft-und-management/
+K:N:jade hochschule wilhelmshaven oldenburg elsfleth	https://www.jade-hs.de/studieren-weiterbilden/studiengaenge/
+K:N:jade hochschule wilhelmshaven oldenburg elsfleth	https://www.jade-hs.de/studieren-weiterbilden/studieren/
+K:N:jade hochschule wilhelmshaven oldenburg elsfleth	https://www.jade-hs.de/studieren-weiterbilden/studieren/kennenlernangebote/
+K:N:johann wolfgang goethe universität frankfurt am main	https://www.uni-frankfurt.de/de/studium/studiengaenge
+K:N:johann wolfgang goethe universität frankfurt am main	https://www.uni-frankfurt.de/de/events
+K:N:johann wolfgang goethe universität frankfurt am main	https://www.uni-frankfurt.de/de/home/events/fachkraeftesicherung-im-oeffentlichen-gesundheitsdienst
+K:N:karl gerold stiftung	https://karl-gerold-stiftung.de/ausbildungsfoerderung/
+K:N:karl gerold stiftung	https://karl-gerold-stiftung.de/bewerbung-ausbildung/
+K:N:karl gerold stiftung	https://karl-gerold-stiftung.de/reisestipendium/
+K:N:karriere tutor	https://www.karrieretutor.de/weiterbildungen/
+K:N:karriere tutor	https://www.karrieretutor.de/weiterbildungen/management-finanzen/
+K:N:karriere tutor	https://www.karrieretutor.de/weiterbildungen/marketing-vertrieb/
+K:N:katholische universität eichstätt ingolstadt	https://www.ku.de/studienangebot
+K:N:katholische universität eichstätt ingolstadt	https://campus.ku.de/studienangebot/
+K:N:katholische universität eichstätt ingolstadt	https://www.ku.de/slf/studiengaenge/masterstudiengaenge/ma-journalistik
+K:N:keepblue	https://keepblue.de/academy/ki-manager-in
+K:N:keepblue	https://keepblue.de/academy/ki-spezialist-in
+K:N:keepblue	https://keepblue.de/academy/ki-spezialist-in-vollzeit
+K:N:kisa akademie	https://www.kisa-akademie.de
+K:N:kisa akademie	https://www.kisa-akademie.de/kursangebote
+K:N:kisa akademie	https://www.kisa-akademie.de/fitness-health-kurse
+K:N:kommunikationswerk nordkirche	https://www.evangelische-medienakademie.de/kursprogramm/kurskalender/
+K:N:kommunikationswerk nordkirche	https://www.evangelische-medienakademie.de/kursprogramm/dozierende/
+K:N:kommunikationswerk nordkirche	https://www.evangelische-medienakademie.de/kursprogramm/foerdermoeglichkeiten/
+K:N:lfk landesanstalt kommunikation baden württemberg	https://jab-bw.de/journalismus-fuer-die-hosentasche/
+K:N:lfk landesanstalt kommunikation baden württemberg	https://jab-bw.de/volontaerseminare-alle/
+K:N:lfk landesanstalt kommunikation baden württemberg	https://jab-bw.de/fachseminare/
+K:N:lfx akademie	https://www.lfx-akademie.de/weiterbildung/
+K:N:lfx akademie	https://www.lfx-akademie.de/weiterbildung/betriebswirt/
+K:N:lfx akademie	https://www.lfx-akademie.de/weiterbildung/wirtschaftsfachwirt/
+K:N:lutz grub academy	https://www.lutzundgrub.de/angebot
+K:N:lutz grub academy	https://www.lutzundgrub.de/angebot/projektmanagerdigitalcollaboration
+K:N:lutz grub academy	https://www.lutzundgrub.de/angebot/projektmanagerdigitaltransformation
+K:N:macromedia university applied sciences	https://www.macromedia-fachhochschule.de/de/bachelor/cluster-medien-journalismus/
+K:N:macromedia university applied sciences	https://www.macromedia-fachhochschule.de/de/master/
+K:N:macromedia university applied sciences	https://www.macromedia-fachhochschule.de/de/master/cluster-business/
+K:N:martinsfeld	https://www.martinsfeld.de/leistungen/seminare-workshops/
+K:N:martinsfeld	https://www.martinsfeld.de/themen/
+K:N:martinsfeld	https://www.martinsfeld.de/datenschutz-management-beratung-coaching-seminare-support/
+K:N:mediadesign hochschule design informatik	https://www.mediadesign.de/de/t-kurs-w-kurs-programm-foundation
+K:N:mediadesign hochschule design informatik	https://www.mediadesign.de/de/master
+K:N:mediadesign hochschule design informatik	https://www.mediadesign.de/de/master/design-ma
+K:N:mediencampus bayern	https://www.abp.de/seminar/
+K:N:mediencampus bayern	https://www.abp.de/seminar/journalismus/
+K:N:mediencampus bayern	https://www.abp.de/seminar/pr-kommunikation/
+K:N:mentify learn	https://www.mentify.de/kurse
+K:N:mentify learn	https://www.mentify.de/kurse?kurstyp_equal=Hauptmodul
+K:N:mentify learn	https://www.mentify.de/kurse?kategorie%2C+kategorie2_equal=E-Commerce
+K:N:morgenpost sachsen	https://www.mopo.de/sport/hsv/fliegt-der-hsv-ins-trainingslager-so-sehen-die-winter-planungen-aus/5112950
+K:N:mu media university applied sciences	https://www.media-university.de/en/university/profile/events/events-mu/
+K:N:mu media university applied sciences	https://www.media-university.de/en/university/profile/events/open-day/
+K:N:mu media university applied sciences	https://www.media-university.de/en/university/profile/events/trial-lectures/
+K:N:n ost	https://netzwerkrecherche.org/nr-termine-archive/
+K:N:n ost	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:N:n ost	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:N:noz mh n medien	https://noz-mhn.de/medien-journalistische-produkte-noz-mhn-medien/
+K:N:oldenburgische industrie handelskammer	https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildungsvertraege-und-formulare-3344368?view=
+K:N:oldenburgische industrie handelskammer	https://www.ihk.de/oldenburg/system/suche-sweap/5812070
+K:N:oldenburgische industrie handelskammer	https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/weiterbildung/seminare-und-lehrgaenge?
+K:N:ostbayerische technische hochschule amberg weiden	https://www.oth-aw.de/studium/studienangebote/
+K:N:ostbayerische technische hochschule amberg weiden	https://www.oth-aw.de/studium/studienangebote/studiengaenge/
+K:N:ostbayerische technische hochschule amberg weiden	https://www.oth-aw.de/studium/studienangebote/vollzeit-teilzeit-dual-berufsbegleitend/
+K:N:otto friedrich universität bamberg	https://www.uni-bamberg.de/studienangebot/
+K:N:otto friedrich universität bamberg	https://www.uni-bamberg.de/studienangebot/finde-deinen-studiengang/
+K:N:otto friedrich universität bamberg	https://www.uni-bamberg.de/studienangebot/nach-faechergruppen/
+K:N:presseclub münchen njp	https://www.presseclub-muenchen.de/vorschau-gesamt.html
+K:N:presseclub münchen njp	https://www.presseclub-muenchen.de/veranstaltungen-archiv-gesamt.html
+K:N:presseclub münchen njp	https://www.presseclub-muenchen.de/veranstaltungsort.html
+K:N:rundfunk berlin brandenburg rbb	https://netzwerkrecherche.org/nr-termine-archive/
+K:N:rundfunk berlin brandenburg rbb	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:N:rundfunk berlin brandenburg rbb	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:N:sae institute	https://www.sae.edu/deu/unsere-kurse/?studylevel[]=Professional%20Certificate
+K:N:sae institute	https://www.sae.edu/deu/visual-effects-vfx-3d-animation-ausbildung-studium/
+K:N:sae institute	https://www.sae.edu/deu/audio-engineering-ausbildung-studium/
+K:N:srh fernhochschule mobile university	https://www.mobile-university.de/master-fernstudium/
+K:N:srh fernhochschule mobile university	https://www.mobile-university.de/zertifikate/
+K:N:srh fernhochschule mobile university	https://www.mobile-university.de/beratung/studiengebuehren/
+K:N:talentspring academy group	https://www.talentspring.de/content-hub?blog=E-Mail+Kurse
+K:N:technische universität braunschweig	https://www.tu-braunschweig.de/studienangebot/
+K:N:technische universität braunschweig	https://www.tu-braunschweig.de/imstudium/semestertermine/
+K:N:technische universität braunschweig	https://www.tu-braunschweig.de/studium-lehre/im-studium/lehrveranstaltungen/
+K:N:technische universität hamburg	https://www.tuhh.de/tuhh/tu-hamburg/newsroom/veranstaltungen
+K:N:technische universität hamburg	https://www.tuhh.de/tuhh/tu-hamburg/arbeiten-an-der-tu-hamburg/berufsausbildung-und-praktika
+K:N:technische universität hamburg	https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot
+K:N:texterclub k	https://www.texterclub.de/studiengaenge/
+K:N:texterclub k	https://www.texterclub.de/studiengaenge/creative-copywriter/
+K:N:texterclub k	https://www.texterclub.de/das-fernseminar-texten/
+K:N:university europe for applied sciences	https://www.ue-germany.com/programmes/dual/cooperation-partner
+K:N:university europe for applied sciences	https://www.ue-germany.com/programmes
+K:N:university europe for applied sciences	https://www.ue-germany.com/programmes/art-and-design
+K:N:universität bundeswehr münchen	https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge
+K:N:universität bundeswehr münchen	https://www.unibw.de/casc/
+K:N:universität bundeswehr münchen	https://www.unibw.de/campusleben/beratungsangebote
+K:N:universität regensburg	https://www.uni-regensburg.de/universitaet/aktuelles/kalender
+K:N:universität regensburg	https://www.uni-regensburg.de/universitaet/aktuelles/zentrale-veranstaltungen
+K:N:universität regensburg	https://www.uni-regensburg.de/universitaet/jobs-und-karriere/stellenangebote
+K:N:vdp nur logo	https://mvfp-akademie.de/account/
+K:N:vdp nur logo	https://mvfp-akademie.de/newsletter/
+K:N:vdp nur logo	https://mvfp-akademie.de/akademie/ansprechpartner/
+K:N:velptec	https://www.velptec.de/weiterbildungsangebote
+K:N:velptec	https://www.velptec.de/landingpages/infoveranstaltung
+K:N:velptec	https://www.velptec.de/weiterbildungsangebote/business-essentials
+K:N:verband bayerischer zeitungsverleger vbzv	https://www.abp.de/seminar/
+K:N:verband bayerischer zeitungsverleger vbzv	https://www.abp.de/seminar/journalismus/
+K:N:verband bayerischer zeitungsverleger vbzv	https://www.abp.de/seminar/pr-kommunikation/
+K:N:verein deutsche gesellschaft	https://netzwerkrecherche.org/nr-termine-archive/
+K:N:verein deutsche gesellschaft	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/wie-macht-ihr-das-eigentlich/
+K:N:verein deutsche gesellschaft	https://netzwerkrecherche.org/wir-staerken/lokaljournalismus/
+K:N:vereinigung medizin wissenschaftsjournalisten vmwj	https://www.vmwj.de/der-vmwj/stipendium
+K:N:verlag nürnberger presse	https://vnp.de/abo-angebote/
+K:N:verlag nürnberger presse	https://vnp.de/news/neues-livestream-format-unserer-redaktion/
+K:N:verlag nürnberger presse	https://vnp.de/news/im-video-olaf-scholz-besucht-vnp-redaktion-und-stellt-sich-den-fragen-der-nn-de-user/
+K:N:vfm	https://vfm-online.de/cms/processwire/de/der-vfm/organe/ag-fortbildung/
+K:N:vfm	https://vfm-online.de/cms/processwire/de/der-vfm/organe/redaktion-info7/
+K:N:vfm	https://vfm-online.de/cms/processwire/de/fortbildung/fortbildung/
+K:N:volkshochschule freiburg	https://www.vhs-freiburg.de/kurssuche
+K:N:volkshochschule freiburg	https://www.vhs-freiburg.de/programm
+K:N:volkshochschule freiburg	https://www.vhs-freiburg.de/kurse/grundbildung
+K:N:volkshochschule weil am rhein	https://www.vhs-weil-am-rhein.de/ueber-uns/stellenangebote
+K:N:volkshochschule weil am rhein	https://www.vhs-weil-am-rhein.de/fachbereich//qualifikationen-fuer-das-arbeitsleben-it/it-und-mediengrundlagen?
+K:N:volkshochschule weil am rhein	https://www.vhs-weil-am-rhein.de/kurs/gesundheit/praevention-krankheit-gesundheit/augenglueck-statt-augenstress-ganzheitliches-sehtraining-fuer-entspannte-und-gestaerkte-augen/262-30301
+K:N:webgalaxie	https://www.webgalaxie.de/webseiten-services/programmierung-leipzig/
+K:N:westfälische hochschule gelsenkirchen bocholt recklinghausen	https://splan.w-hs.de/
+K:N:westfälische hochschule gelsenkirchen bocholt recklinghausen	https://www.w-hs.de/studium/studiengaenge/
+K:N:westfälische hochschule gelsenkirchen bocholt recklinghausen	https://www.w-hs.de/studium/studienergaenzende-kurs-workshopangebote/
+K:N:zentrum pop akademie pop pro support	https://www.popakademie.de/de/datenschutz/?showds=y
+K:N:zentrum pop akademie pop pro support	https://www.popakademie.de/de/impressum/?showds=y
+K:N:zentrum pop akademie pop pro support	https://www.popakademie.de/de/

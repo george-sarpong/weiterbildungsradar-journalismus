@@ -1,4 +1,4 @@
-# P33 Lauf 047 01.12.2026 (SPEZIFIKATION_PAKET33 §3 Schritt 8): Runde 1: Kandidaten W2–W7, K08, offene Fälle aus Lauf 046 und Nachprüfungen; nur Zusatzadressen
+# P33 Lauf 047 01.12.2026 (SPEZIFIKATION_PAKET33 §3 Schritt 8): Runde 2: Unterseiten aus Runde 1 und nachgelieferte Kandidaten; nur Zusatzadressen
 stichtag=2026-12-01
 ids=
 nur_ids=ja
