@@ -21,7 +21,7 @@ def urls(text):
 
 def auftrag(lauf):
     kand = list(csv.DictReader(open(A / f"kandidaten_{lauf}.csv", encoding="utf-8")))
-    kl = [z for z in csv.DictReader(open(R / "paket3/out/kernliste_aktuell.csv", encoding="utf-8")) if z["markt"] == "DE"]
+    kl = [z for z in csv.DictReader(open(R / f"paket33/config/kernliste_vor_{lauf}.csv", encoding="utf-8")) if z["markt"] == "DE"]   # Stand vor dem Lauf
     best = {}
     for p in sorted(A.glob("bestand_B*.csv")):
         if "auftrag" in p.name: continue
@@ -49,8 +49,8 @@ def auftrag(lauf):
         if OUT.search(k["hinweise"]) and not re.search(r"PRUEFEN", k["hinweise"]): nicht.append(kid); continue
         bel = json.loads(k["belege"])
         add(kid, [u for u in gef.get(kid, []) + k["adressen"].split(" | ") + [b["quelle_url"] for b in bel] if u and not portal(u)])
-    with open(A / f"abruf_{lauf}_ohne_abruf.csv", "w", encoding="utf-8", newline="") as f:
-        f.write("kid,grund\n" + "".join(f"{x},OUT laut Suche (Hinweis mit Beleg)\n" for x in nicht))
+    with open(A / f"abruf_{lauf}_ohne_abruf.csv", "w", encoding="utf-8", newline="") as f:   # Gegenprüfung H2: kid mit Komma
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["kid", "grund"]); w.writerows([x, "OUT laut Suche (Hinweis mit Beleg)"] for x in nicht)
     (R / "pruefung/zusatz.txt").write_text(f"# P33 Lauf {lauf}: Bestand Kernliste DE und Kandidaten (SPEZIFIKATION_PAKET33 §3 Schritt 6)\n"
                                            + "".join(f"{k}\t{u}\n" for k, u in paare), encoding="utf-8")
     with open(A / f"abruf_{lauf}_adressen.csv", "w", encoding="utf-8", newline="") as f:
@@ -111,17 +111,17 @@ def zitate(lauf, abruf, extra=None):
                 tp = pathlib.Path(extra) / (re.sub(r"[^A-Za-z0-9]+", "_", z["beleg_url"])[:150] + ".txt")
                 texte = [tp.read_text(encoding="utf-8")] if tp.exists() else []
             else:
-                texte = [(nach.get(u, {}).get("volltext") or {}).get("text") or "" for u in zu.get(z["kid"], [])]
-                texte += [(nach.get(u, {}).get("volltext") or {}).get("titel") or "" for u in zu.get(z["kid"], [])]
-            alles = norm(" ".join(texte))
+                texte = None
+            seiten = [(u, norm(((nach.get(u, {}).get("volltext") or {}).get("titel") or "") + " " + ((nach.get(u, {}).get("volltext") or {}).get("text") or "")))
+                      for u in ([z["beleg_url"]] if z["beleg_url"] in zu.get(z["kid"], []) else []) + [u for u in zu.get(z["kid"], []) if u != z["beleg_url"]]]
             for feld in ("zitat_weiterbildung", "zitat_scope", "zitat_zugang", "zitat_sitz"):
                 q = norm(z.get(feld, ""))
                 if not q: continue
-                ok = q in alles or q.rstrip(" .…") in alles
-                fehler += not ok
-                aus.append({"datei": p.name, "kid": z["kid"], "feld": feld, "gefunden": "JA" if ok else "NEIN", "zitat": z[feld][:200]})
+                url = next((u for u, s in seiten if q in s or q.rstrip(" .…") in s), "")   # Gegenprüfung H3: Fundseite je Zitat
+                fehler += not url
+                aus.append({"datei": p.name, "kid": z["kid"], "feld": feld, "gefunden": "JA" if url else "NEIN", "url": url, "zitat": z[feld][:200]})
     with open(A / f"zitate_{lauf}.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["datei", "kid", "feld", "gefunden", "zitat"]); w.writeheader(); w.writerows(aus)
+        w = csv.DictWriter(f, fieldnames=["datei", "kid", "feld", "gefunden", "url", "zitat"]); w.writeheader(); w.writerows(aus)
     print(f"Zitate {len(aus)}, nicht gefunden {fehler} → paket33/arbeit/zitate_{lauf}.csv")
 
 
