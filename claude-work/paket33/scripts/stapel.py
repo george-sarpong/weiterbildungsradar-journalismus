@@ -12,6 +12,7 @@ import csv, json, pathlib, re, sys, unicodedata
 sys.dont_write_bytecode = True
 R = pathlib.Path(__file__).resolve().parents[2]
 A = R / "paket33/arbeit"
+OUT = re.compile(r"OUT|Sitz (AT|CH|NL)|nur Bachelor")
 
 
 def urls(text):
@@ -33,10 +34,23 @@ def auftrag(lauf):
     for z in kl:
         b = best.get(z["anbieter_id"], {})
         add("B:" + z["anbieter_id"], [z["kursuebersicht"], b.get("adresse", ""), b.get("quelle_url", "")] + urls(z["quelle"])[:1])
-    # Kandidaten: alle ausser bekannten Kernliste-Einträgen (die laufen schon als Bestand)
+    # Kandidaten: alle ausser bekannten Kernliste-Einträgen (die laufen schon als Bestand) und Fällen, die schon die Suche
+    # mit Beleg als OUT markiert hat (Sitz nicht DE, nur Bachelor, Vorprüfung OUT); Portal-Adressen (Verzeichnisse) nicht abrufen
+    sys.path.insert(0, str(R / "paket33/scripts")); import zusammenfuehren as Z
+    gef = {}
+    for p in sorted(A.glob("adressen_R*.csv")):
+        if "auftrag" in p.name: continue
+        for z in csv.DictReader(open(p, encoding="utf-8")): gef[z["kid"]] = [z.get("adresse", ""), z.get("startseite", "")]
+    portal = lambda u: Z.domain(u) in Z.PLATTFORM | {"daad.de", "mein-now.de", "zfu.de", "bpb.de", "studycheck.de", "studysmarter.de"}
+    nicht = []
     for k in kand:
         if k["in_kernliste_de"] == "JA": continue
-        bel = json.loads(k["belege"]); add("K:" + k["schluessel"], k["adressen"].split(" | ") + [b["quelle_url"] for b in bel])
+        kid = "K:" + k["schluessel"]
+        if OUT.search(k["hinweise"]) and not re.search(r"PRUEFEN", k["hinweise"]): nicht.append(kid); continue
+        bel = json.loads(k["belege"])
+        add(kid, [u for u in gef.get(kid, []) + k["adressen"].split(" | ") + [b["quelle_url"] for b in bel] if u and not portal(u)])
+    with open(A / f"abruf_{lauf}_ohne_abruf.csv", "w", encoding="utf-8", newline="") as f:
+        f.write("kid,grund\n" + "".join(f"{x},OUT laut Suche (Hinweis mit Beleg)\n" for x in nicht))
     (R / "pruefung/zusatz.txt").write_text(f"# P33 Lauf {lauf}: Bestand Kernliste DE und Kandidaten (SPEZIFIKATION_PAKET33 §3 Schritt 6)\n"
                                            + "".join(f"{k}\t{u}\n" for k, u in paare), encoding="utf-8")
     with open(A / f"abruf_{lauf}_adressen.csv", "w", encoding="utf-8", newline="") as f:

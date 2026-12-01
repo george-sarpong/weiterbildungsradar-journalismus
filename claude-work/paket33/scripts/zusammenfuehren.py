@@ -68,6 +68,10 @@ def main():
     wege = set(sys.argv[2].split(",")) if len(sys.argv) > 2 else None
     an, kl, nach_name, nach_dom = lade_bestand()
     funde = lies_funde(wege)
+    # Domains, unter denen mehr als 3 verschiedene Namen stehen, sind Verzeichnisse oder Portale (z. B. daad.de) → kein Abgleich über die Domain
+    namen_je_dom = {}
+    for z in funde: namen_je_dom.setdefault(domain(z["adresse"]), set()).add(norm_name(z["name"]))
+    PLATTFORM.update(d for d, ns in namen_je_dom.items() if d and len(ns) > 3)
     gruppen = {}   # Schlüssel: Anbieter-ID (bekannt) oder «D:<domain>» oder «N:<name>»
     for z in funde:
         n, d = norm_name(z["name"]), domain(z["adresse"])
