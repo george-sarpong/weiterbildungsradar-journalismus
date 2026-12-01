@@ -1,0 +1,24 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,vhs Lörrach Kurs Fotografie 2026,20,0
+2026-12-01,WebSearch,Volkshochschule Freiburg vhs-freiburg.de Kurs Fotografie Social Media 2026,17,0
+2026-12-01,WebSearch,Volkshochschule Weil am Rhein Kurs Fotografie Bildbearbeitung 2026,18,0
+2026-12-01,WebSearch,vhs Hochrhein Waldshut-Tiengen Kurs Fotografie Smartphone 2026,18,0
+2026-12-01,WebSearch,vhs-fn.de Kurs Fotografie Bildbearbeitung Friedrichshafen 2026,18,0
+2026-12-01,WebFetch,https://www.vhs-loerrach.de/ (nicht abgerufen: Freigabe nicht erteilt),0,0
+2026-12-01,WebFetch,https://www.vhs-freiburg.de/ (nicht abgerufen: Freigabe nicht erteilt),0,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/ (nicht abgerufen: Freigabe nicht erteilt),0,0
+2026-12-01,curl,https://www.vhs-loerrach.de/ (Proxy 403),0,0
+2026-12-01,curl,https://www.vhs-fn.de/ (Proxy 403),0,0
+2026-12-01,curl,https://www.vhs-freiburg.de/ (Proxy 403),0,0
+2026-12-01,WebSearch,"Fotografie Kurs Smartphone Bildbearbeitung Social Media [Domains vhs-loerrach.de, vhs-fn.de, vhs-freiburg.de, vhs-hochrhein.de]",10,0
+2026-12-01,WebFetch,https://www.vhs-freiburg.de/kurse/kultur-gestalten/fotografie,4,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/programm/beruf-und-digitales/kategorie/Digitales+alles+rund+um+PC+Internet+und+Smartphone/90?orderby=kurzbez&orderbyasc=1,23,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/programm/beruf-und-digitales/kurs/Canva-Grafikdesign-fuer-Einsteiger/OA3714 (nicht abgerufen: Freigabe nicht erteilt),0,0
+2026-12-01,WebFetch,https://www.vhs-freiburg.de/kurse/kultur-gestalten/fotografie/kurs/Professionelle-Produktfotografie-mit-dem-Smartphone/262211466,1,0
+2026-12-01,WebFetch,https://vhs-freiburg.de/kurssuche?...katid=75&katname=Grafik+Bildbearbeitung (robots_disallowed),0,0
+2026-12-01,WebSearch,"vhs Kurs Fotografie Fotokurs Bildbearbeitung Video Schreiben 2026 2027 [Domains vhs-loerrach.de, vhs-hochrhein.de, vhs-fn.de]",10,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/programm/kultur-und-gestalten/kategorie/Fotografie/52,2,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/programm/kategorie/Digitale+Fotografie+und+Bildbearbeitung/96,0,0
+2026-12-01,WebFetch,https://www.vhs-fn.de/programm/kurs/Fotoworkshop-Portraet-mit-dem-Smartphone/MA4306,1,0
+2026-12-01,WebSearch,"""Volkshochschule Weil am Rhein"" OR ""vhs Lörrach"" OR ""vhs Hochrhein"" Kurs Programm Fotografie",16,0
+2026-12-01,WebFetch,https://www.vhs-hochrhein.de/ (nicht abgerufen: Freigabe nicht erteilt),0,0

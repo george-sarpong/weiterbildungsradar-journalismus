@@ -1,0 +1,41 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Medienfachwirt gesetze-im-internet,18,0
+2026-12-01,WebSearch,Fotografenmeisterverordnung FotogrMstrV gesetze-im-internet,13,0
+2026-12-01,WebFetch,https://www.gesetze-im-internet.de/mfbapromediafprv/BJNR296500020.html (Serverfehler),0,0
+2026-12-01,WebFetch,https://www.gesetze-im-internet.de/fotografmstrv_2020/BJNR140400019.html,1,0
+2026-12-01,WebFetch,https://www.gesetze-im-internet.de/mfbapromediafprv/__1.html (Serverfehler),0,0
+2026-12-01,WebFetch,https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/medienfachwirt_2020.pdf,1,0
+2026-12-01,WebSearch,BIBB Fortbildungsordnung Medien Industriemeister Printmedien Verordnung Fachrichtung Printmedien gesetze-im-internet,14,0
+2026-12-01,WebFetch,https://www.gesetze-im-internet.de/impmedbaproprfprv/__1.html,1,0
+2026-12-01,WebSearch,"""Gestalter im Handwerk"" Fortbildungsprüfungsregelung Handwerkskammer § 42a HwO Akademie für Gestaltung Lehrgang",16,0
+2026-12-01,WebFetch,https://www.zdh.de/ueber-uns/fachbereich-gewerbefoerderung/denkmalpflege-kultur-und-gestaltung/gestaltung-formgebung-design/mit-gestaltung-im-handwerk-zum-erfolg-weiter-fortbildung,1,0
+2026-12-01,WebFetch,"http://www.gestalter-im-handwerk.de/ (blockiert, Freigabe nicht erteilt)",0,0
+2026-12-01,WebSearch,"Lehrgang Vorbereitung ""Geprüfter Medienfachwirt"" IHK berufsbegleitend Anbieter 2026",13,0
+2026-12-01,WebFetch,https://www.ihk.de/osnabrueck/system/veranstaltungssuche/vstdetail-karat/5787774/7930?terminId=7930,1,1
+2026-12-01,WebFetch,https://www.ihk-muenchen.de/ausbildung-fortbildung/fortbildung/pruefungen/medienfachwirt/,1,0
+2026-12-01,WebFetch,https://www.ihk.de/erfurt/system/veranstaltungssuche/vstdetail-antrago/5252522/71003?terminId=71003,1,1
+2026-12-01,WebSearch,Fotografenmeister Meistervorbereitung Teil I und II Lehrgang Handwerkskammer Meisterschule Fotografen,17,0
+2026-12-01,WebSearch,"""Online-Redakteur (IHK)"" Zertifikatslehrgang IHK-Akademie",18,0
+2026-12-01,WebFetch,https://www.ihk.de/nordwestfalen/system/veranstaltungssuche/vstdetail-tibros/5869968/0?terminId=15243,1,1
+2026-12-01,WebFetch,https://www.ihk.de/freiburg/akademie/content-creator-in-ihk--7146354,1,1
+2026-12-01,WebFetch,https://www.ihk.de/koeln/hauptnavigation/weiterbildung/zertifikatslehrgaenge/zertifikatslehrgang-content-manager-4992616,1,1
+2026-12-01,WebFetch,https://www.hwk-do.de/wp-content/uploads/2023/04/Infomappe-Fotografen.pdf,1,1
+2026-12-01,WebSearch,"""Meistervorbereitung"" ""Fotografen-Handwerk"" Kurs Teilzeit Handwerkskammer Bildungszentrum Fotograf Meisterkurs",15,0
+2026-12-01,WebFetch,"https://www.elbcampus.de/product-pdf/0195951e36a77076acf737c3daf1889c (Massschneider, kein Medienbezug)",1,0
+2026-12-01,WebSearch,Medienfachwirt Print Digital Vorbereitungslehrgang Verband Druck und Medien Akademie Teilzeit Kurs,12,0
+2026-12-01,WebFetch,https://zfu.de/download-pdf/lehrgangssuche-uebersicht/5134322v (nur Ergebnisliste),1,0
+2026-12-01,WebFetch,https://zfu.de/download-pdf/lehrgangssuche-uebersicht/572211,1,1
+2026-12-01,WebFetch,"https://wis.ihk.de/seminare-und-lehrgaenge.html?suchbegriff=Medienfachwirt (blockiert, Freigabe nicht erteilt)",0,0
+2026-12-01,WebSearch,"""Social Media Manager (IHK)"" OR ""Online-Redakteur (IHK)"" IHK-Akademie München OR Mittelfranken OR Region Stuttgart Zertifikatslehrgang",17,0
+2026-12-01,WebFetch,https://www.ihk.de/duesseldorf/seminare-und-lehrgaenge/zertifikatslehrgaenge/social-media-manager-ihk--3867886 (Abruf fehlgeschlagen),0,0
+2026-12-01,WebFetch,https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/weiterbildung/welche-weiterbildung-wofuer-/lehrgaenge-fuer-berufliche-spezialisierungen/social-media-manager-3303098,1,1
+2026-12-01,WebFetch,https://www.ihk.de/bochum/hauptnavigation/bildung/weiterbildung/marketing/social-media-manager-in-ihk--5610230,1,1
+2026-12-01,WebFetch,https://www.ihk.de/darmstadt/system/veranstaltungssuche/vstdetail-antrago/5137470/73777?terminId=73777,1,1
+2026-12-01,WebFetch,https://www.ihk.de/aachen/system/veranstaltungssuche/vstdetail-antrago/5374550/19561?terminId=19561,1,1
+2026-12-01,WebSearch,Handwerkskammer Bildungszentrum Seminar Social Media Content Fotos Videos Smartphone Handwerksbetrieb Kurs 2026,19,0
+2026-12-01,WebFetch,https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-saarland/social-media-grundkurs-fuer-handwerker,1,1
+2026-12-01,WebFetch,https://wisum.hwk-koblenz.de/bildung/pdf/weiterbildung/Kursinhalt.pdf,1,1
+2026-12-01,WebSearch,Meisterkurs Fotografenhandwerk Teil I II Vorbereitungslehrgang Fotografenmeister 2027 Anmeldung,18,0
+2026-12-01,WebSearch,"IHK Akademie Lehrgang ""Medienfachwirt"" Bachelor Professional in Media Beginn 2027 Teilzeit Präsenz",11,0
+2026-12-01,WebFetch,https://www.ihk.de/elbeweser/aus-und-weiterbildung/weiterbildung/aufstieg/fwm-6167374,1,1
+2026-12-01,WebFetch,https://www.ihk.de/rhein-neckar/ausbildung-weiterbildung/weiterbildung-channel/pruefungen/gepruefte-medienfachwirte-949052,1,1

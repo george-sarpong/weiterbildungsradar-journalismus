@@ -1,0 +1,24 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,Stipendium Journalisten Recherche Fellowship Stiftung Deutschland Bewerbung 2026 berufstätige Journalistinnen Workshop,15,0
+2026-12-01,WebSearch,Wissenschaftsjournalismus Fellowship Deutschland Journalist in Residence Bewerbung Journalistinnen,17,4
+2026-12-01,WebFetch,https://www.uni-erfurt.de/institute-for-planetary-health-behaviour/wissenschaftskommunikation/journalists-in-residence/fellowship-programm,1,0
+2026-12-01,WebFetch,https://exc.uni-konstanz.de/en/inequality/about-us/persons/guests-and-fellows/journalists-in-residence,1,0
+2026-12-01,WebFetch,https://mpiwg-berlin.mpg.de/job-position/guest-residencies-journalists-focus-history-philosophy-and-sociology-science-2025,1,0
+2026-12-01,WebFetch,https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/meldung/journalist-in-residence-programm-2024/,1,0
+2026-12-01,WebSearch,Heinz-Kühn-Stiftung Stipendium Journalisten Voraussetzungen,18,2
+2026-12-01,WebFetch,https://heinz-kuehn-stiftung.de/en/scholarships/domestic-applicants,1,0
+2026-12-01,WebFetch,https://uni-tuebingen.de/en/university/news-and-publications/news/journalist-in-residence-program-2024/ (offset 100000),1,0
+2026-12-01,WebSearch,Clean Energy Wire journalism grants research tour journalists apply Berlin,19,1
+2026-12-01,WebFetch,https://cleanenergywire.org/academys/summer-academy-climate-journalism-and-energy-transition,1,0
+2026-12-01,WebSearch,Lokaljournalismus Programm Stipendium Fellowship Deutschland Stiftung Journalistinnen Weiterbildung 2026 Bewerbungsschluss,17,0
+2026-12-01,WebFetch,https://journalistenpreise.de/kategorien/European-Local-Cross-Border-Journalism-Grant-Programme,6,2
+2026-12-01,WebSearch,SAFE Leibniz-Institut Journalist-in-Residence Programm Bewerbung Voraussetzungen,10,2
+2026-12-01,WebSearch,"""markt. medien. machen"" Journalisten Ausschreibung",19,0
+2026-12-01,WebFetch,https://safe-frankfurt.de/press/journalist-in-residence.html,1,0
+2026-12-01,WebFetch,https://www.ioer.de/en/press/news/call-journalist-in-residence-at-ioer,1,0
+2026-12-01,WebSearch,"Fellowship Programm Journalist:innen Deutschland Workshops Mentoring Stiftung ""Fellows"" Lokaljournalismus OR Datenjournalismus OR Klimajournalismus Bewerbung",17,0
+2026-12-01,WebFetch,https://rudolf-augstein-stiftung.de/en/journalism/,1,0
+2026-12-01,WebSearch,"Stiftung Seminar für Wissenschaftsjournalisten Weiterbildung Deutschland Klaus Tschira OR VolkswagenStiftung OR ""Science Media Center"" Journalisten Workshop",16,0
+2026-12-01,WebFetch,https://www.uni-bamberg.de/geo1/news/artikel/residence-stipendien/,1,0
+2026-12-01,WebSearch,"Recherchestipendium Journalisten Werkstatt Mentoring Stiftung Deutschland ""freie Journalistinnen"" Programm Weiterbildung Otto Brenner OR Schöpflin OR ZEIT STIFTUNG",15,1
+2026-12-01,WebFetch,https://www.schoepflin-stiftung.de/en/news-2/newsroom/detail/stipendien-fuer-gemeinwohlorientierten-journalismus-vergeben/,1,0

@@ -1,0 +1,41 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebFetch,https://www.akademie-fuer-publizistik.de/seminare/alle-seminare (blockiert: PROVENANCE_REQUIRED),0,0
+2026-12-01,WebFetch,https://bayerische-medienakademien.de/termine (blockiert: PROVENANCE_REQUIRED),0,0
+2026-12-01,WebFetch,https://jab-bw.de/gesamtprogramm/ (blockiert: PROVENANCE_REQUIRED),0,0
+2026-12-01,WebFetch,https://www.grimme-akademie.de/fortbildung/qualifizierung-kompakt/ (blockiert: PROVENANCE_REQUIRED),0,0
+2026-12-01,WebSearch,Akademie für Publizistik Hamburg Seminare Kooperationspartner,16,0
+2026-12-01,WebSearch,Bayerische Medienakademien Akademie für Neue Medien Kulmbach Akademie der Bayerischen Presse Partner Kooperation,19,0
+2026-12-01,WebSearch,JAB Journalistische Aus- und Berufsbildung Baden-Württemberg Mitglieder Partner Seminare,18,0
+2026-12-01,WebSearch,Evangelische Medienakademie Kursprogramm Kooperation mit Journalisten Seminar,18,0
+2026-12-01,WebFetch,https://www.fes.de/journalistenakademie,2,0
+2026-12-01,WebFetch,https://www.journalistenschule-ifp.de/sites/default/files/material/anhaenge/flyer_theologen_2025_26.pdf,1,0
+2026-12-01,WebSearch,"Seminare ""in Kooperation mit"" Kooperationspartner Journalisten Weiterbildung [Domains AfP, ABP, Bay. Medienakademien, JAB, Netzwerk Journalismus, Ev. Medienakademie, Grimme, ADM, ARD.ZDF, Journalistenakademie]",10,0
+2026-12-01,WebSearch,"Partner Kooperationspartner Journalismus Weiterbildung Kurse [Domains HNS, BJS, ASA, ifp, publicon, LSoM, FAM, TIDE, MVFP, ProContent, LiMA, Medienbüro HH, BJA, KLARA]",10,0
+2026-12-01,WebSearch,"Workshop Seminar Journalisten ""in Kooperation mit"" Partner [Domains dju, NR, Freischreiber, DJV und Landesverbände, NdM, Reporter-Forum, Initiative Tageszeitung, WPK, PNJ, Naumann, Böll]",10,0
+2026-12-01,WebFetch,https://www.akademie-fuer-publizistik.de/seminars/leadership-4-neue-geschaeftsmodelle-fuer-medienhaeuser-7/,4,1
+2026-12-01,WebFetch,https://www.grimme-akademie.de/h/termine/d/seminar-medienjournalismus,2,1
+2026-12-01,WebFetch,https://jab-bw.de/aktuelles/,8,2
+2026-12-01,WebFetch,https://jab-bw.de/jetzt-bewerben-workshop-eu-und-journalismus/,4,1
+2026-12-01,WebFetch,https://www.berliner-journalisten-schule.de/seminare/,2,0
+2026-12-01,WebFetch,https://journalistenschule-ifp.de/sites/default/files/2026-09/T%C3%A4tigkeitsbericht%202025_web.pdf,12,4
+2026-12-01,WebFetch,https://www.leipzigschoolofmedia.de/referenzen/,6,0
+2026-12-01,WebFetch,https://www.procontent.de/,0,0
+2026-12-01,WebFetch,https://mvfp-akademie.de/,4,3
+2026-12-01,WebFetch,https://www.djv.de/veranstaltungen/aktuelle-veranstaltungen/veranstaltung-detail/seminar-3217/,2,0
+2026-12-01,WebFetch,https://dju.verdi.de/aus-und-weiterbildung/++co++8ae23212-e54d-11e2-a183-525400438ccf (robots_disallowed),0,0
+2026-12-01,WebFetch,https://netzwerkrecherche.org/wir-vernetzen/fachkonferenzen/,11,3
+2026-12-01,WebFetch,https://freischreiber.de/der-freischreiber-newsletter-34/,5,2
+2026-12-01,WebFetch,https://netzwerkrecherche.org/blog/newsletter-257/,20,6
+2026-12-01,WebSearch,"Kooperationspartner Partner Seminare Journalisten Fortbildung [Domains HNS, ASA, ARD.ZDF, Medienbüro HH, Ev. Medienakademie, ABP, FAM, Journalistenakademie, LiMA, Hörfunkschule, publicon]",10,0
+2026-12-01,WebFetch,https://www.ard-zdf-medienakademie.de/mak/ueber-uns/unser-netzwerk.html (ROBOTS_UNREACHABLE),0,0
+2026-12-01,WebFetch,https://henri-nannen-schule.de/kursangebot/,1,0
+2026-12-01,WebFetch,https://www.axelspringeracademy.com/upskilling-journalism-start/ (client_error),0,0
+2026-12-01,WebFetch,https://www.evangelische-medienakademie.de/,1,1
+2026-12-01,WebFetch,https://www.abp.de/,7,3
+2026-12-01,WebFetch,https://www.berliner-journalisten-schule.de/recherche/biss-berlin-investigative-summer-school/,4,0
+2026-12-01,WebFetch,https://www.ard-zdf-medienakademie.de/mak/ueber-uns/die-akademie.html (ROBOTS_UNREACHABLE),0,0
+2026-12-01,WebFetch,https://www.journalistenakademie.de/social-media/,17,5
+2026-12-01,WebFetch,https://netzwerkrecherche.org/wir-vernetzen/scicar/,8,1
+2026-12-01,WebFetch,https://www.akademie-fuer-publizistik.de/seminars/fact-checking-6/ (blockiert: PROVENANCE_REQUIRED),0,0
+2026-12-01,WebFetch,https://abp.de/seminare/Pr%C3%A4senzseminare/65/,0,0
+2026-12-01,WebFetch,https://miz-babelsberg.de/veranstaltungen/kalender/details/inspiration-day-2026.html (blockiert: PROVENANCE_REQUIRED),0,0

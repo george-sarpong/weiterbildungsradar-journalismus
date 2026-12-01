@@ -1,0 +1,15 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,"""aus Deutschland, Österreich und der Schweiz"" Journalistinnen Fellowship OR Weiterbildung OR Programm Bewerbung",13,1
+2026-12-01,WebSearch,"""auch für Teilnehmende aus Österreich und der Schweiz"" Journalisten Seminar",17,0
+2026-12-01,WebFetch,https://blog.google/intl/de-de/unternehmen/engagement/google-news-lab-fellowship/,1,0
+2026-12-01,WebFetch,https://www.publix.de/en/news/bewerbungsphase-startet-das-publix-fellowship-for-media-entrepreneurs,1,0
+2026-12-01,WebFetch,https://www.fes.de/journalistenakademie,1,0
+2026-12-01,WebFetch,https://www.axelspringeracademy.com/en/upskilling-journalism-start-en/,1,0
+2026-12-01,WebSearch,"""Journalist*innen aus dem deutschsprachigen Raum"" OR ""Journalistinnen und Journalisten aus dem deutschsprachigen Raum"" Programm Bewerbung Workshop",12,0
+2026-12-01,WebSearch,DACH Journalismus Fellowship Programm 2026 Bewerbung Medienschaffende Schweiz Österreich Deutschland Innovation Workshops,16,0
+2026-12-01,WebFetch,https://taz.de/!vn6169302,1,0
+2026-12-01,WebSearch,"Journalisten Workshop Stipendium ""Schweiz"" ""Österreich"" teilnahmeberechtigt deutschsprachige Medien Stiftung Deutschland Recherche 2026",16,0
+2026-12-01,WebFetch,https://ijp.org/wp-content/uploads/2025/11/Ausschreibung_D_26.pdf,1,0
+2026-12-01,WebFetch,https://polsoz.fu-berlin.de/kommwiss/institut/ejf/bewerbung/EJF_Infoblatt_2024-2025_deutsch.pdf,1,0
+2026-12-01,WebSearch,"""Österreich und der Schweiz"" Journalisten Weiterbildung Seminar Akademie bewerben ""auch"" Teilnehmende Journalismus Deutschland",15,0
+2026-12-01,WebSearch,"Stipendium Journalisten ""deutschsprachigen Raum"" Wissenschaftsjournalismus OR Recherchestipendium Bewerbung Schweiz",18,0

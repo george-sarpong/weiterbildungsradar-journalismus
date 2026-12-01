@@ -6,7 +6,7 @@ auftrag <Lauf>                 Kandidaten (paket33/arbeit/kandidaten_<Lauf>.csv,
 stapel <Lauf> <abruf.jsonl> <Ziel> [Grösse]
                                Seitentexte je Kandidat bündeln, Stapel zu rund 25 Kandidaten (ausserhalb des Repos)
 zitate <Lauf> <abruf.jsonl> [Extra-Ordner]
-                               prüft jedes Zitat in paket33/arbeit/pruefung_*.csv wörtlich im Seitentext der Beleg-Adresse
+                               prüft jedes Zitat in paket33/arbeit/pruefung_NN.csv (Lauf 046) bzw. pruefung_<Lauf>_NN.csv wörtlich im Seitentext der Beleg-Adresse
                                (Runner-Text; bei quelle=WEBFETCH Textdatei im Extra-Ordner); schreibt paket33/arbeit/zitate_<Lauf>.csv"""
 import csv, json, pathlib, re, sys, unicodedata
 sys.dont_write_bytecode = True
@@ -105,7 +105,8 @@ def zitate(lauf, abruf, extra=None):
     zu = {}
     for z in csv.DictReader(open(A / f"abruf_{lauf}_adressen.csv", encoding="utf-8")): zu.setdefault(z["kid"], []).append(z["url"])
     aus, fehler = [], 0
-    for p in sorted(A.glob("pruefung_*.csv")):
+    muster = "pruefung_[0-9][0-9].csv" if lauf == "046" else f"pruefung_{lauf}_*.csv"   # Lauf 047: eigene Prüfdateien
+    for p in sorted(A.glob(muster)):
         for z in csv.DictReader(open(p, encoding="utf-8")):
             if z["quelle"] == "WEBFETCH" and extra:
                 tp = pathlib.Path(extra) / (re.sub(r"[^A-Za-z0-9]+", "_", z["beleg_url"])[:150] + ".txt")

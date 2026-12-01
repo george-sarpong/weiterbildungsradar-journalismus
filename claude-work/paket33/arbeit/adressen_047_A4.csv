@@ -1,0 +1,37 @@
+kid,adresse,startseite,vermerk
+B:ANB-1376,,,"nicht gefunden; bpb-Adressliste nennt nur E-Mail-Domain journalistenausbildung.com (Abruf blockiert, ungeprüft)"
+K:D:djv-mv.de,,,"nicht gefunden: Abruf djv-mv.de (Startseite, /events/, Service-Seite) blockiert bzw. gescheitert; Seminarangebot nicht belegt"
+K:D:epi.media,,,"Kandidat https://www.epi.media/programm/ (Suchtreffer «Weiterbildungangebot für Unternehmen und Privatpersonen»), Abruf gescheitert; Journalismusbezug nicht geprüft"
+K:D:srh-berlin.de,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:akademie des deutschen mittelstandes,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:alice salomon hochschule berlin,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:bildungsinstitut gros big,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:code s academy ramona sander,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:delst deutsches elearning studieninstitut,,,nicht gefunden (Suche auf delst.de ohne Treffer)
+K:N:diesbachmedien,,,nicht gesucht (Abfragegrenze erreicht); vermutlich OUT Volontariat
+K:N:djv niedersachsen,https://www.djv-niedersachsen.de/termine/,https://www.djv-niedersachsen.de/,Termine: Online-Workshop Gehaltsverhandlungen 23./26.11. und 3.12.2026; Kandidat Event «Podcast-Produktion mit KI» (Abruf gescheitert); Bremen auf Seite nicht erwähnt
+K:N:dumont mediengruppe,,,nicht erneut gesucht (Vorbefund 046: keine DuMont-Akademie)
+K:N:fachhochschule des mittelstands fhm,,,nicht gefunden (Suche auf fh-mittelstand.de ohne Treffer)
+K:N:fränkische nachrichten haas mediengruppe,,,nicht gesucht (Abfragegrenze erreicht); vermutlich OUT Volontariat
+K:N:hochschule angewandte wissenschaften ansbach,,https://www.hs-ansbach.de/,"nur PDF-Treffer Master Public Relations und Unternehmenskommunikation (Flyer 05-2026), keine HTML-Seite gefunden; vermutlich OUT PR"
+K:N:hochschule darmstadt,https://mediencampus.h-da.de/en/studying/study-programmes/masters/media-technology-and-society/profiles | https://imc.mediencampus.h-da.de/program/ | https://mediencampus.h-da.de/en/studying/study-programmes/all-study-programmes,https://h-da.de/,"Master MTS und Master IMC (engl.), kein Termin/Jahr auf Seiten; IMC ohne Journalismus; Journalismus nur Bachelor"
+K:N:hochschule hannover,https://f3.hs-hannover.de/studium/master-studiengaenge/fernsehjournalismus-mtv | https://f3.hs-hannover.de/studium/master-studiengaenge,https://www.hs-hannover.de/,"Master Fernsehjournalismus und Dokumentarfilm M.A., Bewerbung bis 30.4. (ohne Jahr), Start WiSe"
+K:N:hochschule musik theater hamburg,https://www.hfmt-hamburg.de/en/kultur-und-medienmanagement/studiengaenge/fernshystudium-master,https://www.hfmt-hamburg.de/,"Master KMM Fernstudium (engl. Seite), kein Jahr; Präsenzstudium-Seite aus 046; deutsche KMM-Seite Abruf blockiert"
+K:N:hochschule technik wirtschaft kultur leipzig,https://www.htwk-leipzig.de/studieren/studiengaenge/masterstudiengaenge/medienmanagement-1,https://www.htwk-leipzig.de/,"Master Medienmanagement M.Eng., Bewerbung 1.12.–15.1. (ohne Jahr), Start SoSe; Wahlmodul News Media Management"
+K:N:indisoft,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:iu akademie iu internationale hochschule,https://www.iu-akademie.de/weiterbildungen/online-und-ressort-journalismus/,https://www.iu-akademie.de/,"Weiterbildung Online und Ressort Journalismus (IU Akademie), Start laufend, kein Jahr"
+K:N:journalistenzentrum deutschland,,,nicht gefunden (Suche auf geratenen Domains ohne Treffer)
+K:N:keepblue,,,nicht gefunden (nur Portale)
+K:N:lfx akademie,,,nicht gesucht (Abfragegrenze erreicht)
+K:N:mediadesign hochschule design informatik,,,nicht gefunden (Suche auf mediadesign.de ohne Treffer)
+K:N:morgenpost sachsen,,,nicht gesucht (Abfragegrenze erreicht); vermutlich OUT Volontariat
+K:N:next media accelerator,,,nicht gefunden (nur gust.com: Batch 12 «Jan 10 - Jun 30» ohne Jahr)
+K:N:ostbayerische technische hochschule amberg weiden,,,nicht gefunden (Suche auf oth-aw.de ohne Treffer)
+K:N:sae institute,,,"Kandidat https://www.sae.edu/deu/ai-audio-voice-podcast-kompassfoerderung/ (Suchtreffer), Abruf gescheitert (robots.txt)"
+K:N:technische universität braunschweig,https://www.tu-braunschweig.de/studienangebot/digitale-kommunikation-und-medientechnologien-master,https://www.tu-braunschweig.de/,"Master DIKUM M.A./M.Sc., WiSe/SoSe, kein Jahr; Journalismus nur Berufsfeld, Projektmodul – PRUEFEN"
+K:N:texterschmiede hamburg,,,nicht gefunden (Suche auf hamburgschoolofideas.de ohne Treffer)
+K:N:universität regensburg,https://www.uni-regensburg.de/studieren/wege-ins-studium/studiengangsfinder/master/literatur-wissen-medien-ma | https://www.uni-regensburg.de/sprache-literatur-kultur/fakultaet/ags/medienwissenschaft/studium/ma-allgemeine-und-vergleichende-medienwissenschaft,https://www.uni-regensburg.de/,"statt Digital Business: MA Literatur-Wissen-Medien (Praktikum anrechenbar, Berufsfeld Journalismus) und MA Medienwissenschaft (StO ab WS 2026/27) – PRUEFEN Praxisteil"
+K:N:vfm,https://vfm-online.de/cms/processwire/de/fortbildung/ | https://vfm-online.de/cms/processwire/de/fortbildung/fortbildungen-2026/faktencheck-vertiefung-202610/,https://vfm-online.de/,"Verein für Medieninformation und Mediendokumentation; Fortbildungen 2026/2027 (z. B. Faktencheck 10.–16.03.2027); Startseite abgeleitet, nicht abgerufen"
+K:N:webgalaxie,,,nicht gefunden (Suche auf webgalaxie.de ohne Treffer)
+K:N:xdi experience design institut,,,"nicht gefunden (Domain unbekannt, Suche ohne Treffer)"
+B:ANB-1342,https://www.sgd.de/kursseite/journalistin-sgd.html | https://www.sgd.de/kursseite/online-redakteurin-online-texterin.html,https://www.sgd.de/,"Journalist/in (SGD), ZFU 6109025; Beginn «Jederzeit – an 365 Tagen im Jahr», kein Jahr 2025–2027 (E340)"
