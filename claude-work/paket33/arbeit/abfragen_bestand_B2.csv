@@ -1,0 +1,41 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,FEB Fernakademie für Erwachsenenbildung Lehrgänge Journalismus,15,0
+2026-12-01,WebSearch,b.itmap GmbH Seminare InDesign,17,0
+2026-12-01,WebSearch,"""Das Autorendock"" Kurse Schreiben",16,0
+2026-12-01,WebSearch,IHK-Akademie Ostwestfalen Medienfachwirt Weiterbildung,20,0
+2026-12-01,WebFetch,https://www.fernstudi.net/weiterbildung/medien/journalismus/16633,1,0
+2026-12-01,WebFetch,https://www.audiocation.de/ (Fehler robots),0,0
+2026-12-01,WebFetch,https://www.vhs-juelicher-land.de/,1,0
+2026-12-01,WebFetch,https://www.vhs-hochschwarzwald.de/,1,0
+2026-12-01,WebFetch,https://www.fernakademie-klett.de/allgemeinbildung-medien-gesundheit/kommunikation-literatur-medien/journalist/,1,0
+2026-12-01,WebFetch,https://audiocation.de/,1,0
+2026-12-01,WebFetch,https://vhs-hochschwarzwald.de/Suche,1,0
+2026-12-01,WebFetch,https://www.ihk.de/ostwestfalen/berufsbildung/weiterbildung/pruefungsangebot-von-a-z/gepruefter-medienfachwirt-print-bachelor-professional-in-media-6733858 (abgelehnt),0,0
+2026-12-01,WebFetch,https://vhs-hochschwarzwald.de/Programmbereich/cmx69b13b5419d92.html,1,0
+2026-12-01,WebSearch,"IHK-Akademie Ostwestfalen Lehrgang ""Medienfachwirt"" Bielefeld 2026",19,0
+2026-12-01,WebFetch,https://www.ihk-akademie-koblenz.de/,1,0
+2026-12-01,WebSearch,"""b.itmap"" Schulungen Adobe Seminare Berlin",16,0
+2026-12-01,WebFetch,https://www.studysmarter.de/s/weiterbildung/k/gepruefte-r-medienfachwirt-in-bachelor-professional-in-media-digit-ihk-akademie-ostwestfalen-gm/,1,0
+2026-12-01,WebFetch,https://www.bitmap.de/,1,0
+2026-12-01,WebFetch,https://ihk-akademie-koblenz.de/seminarangebot/,1,0
+2026-12-01,WebFetch,https://www.hsb-akademie.de/,1,0
+2026-12-01,WebSearch,"""b.itmap"" Akademie Weiterbildung Mediengestaltung Kurse",18,0
+2026-12-01,WebFetch,https://www.schreibwerk-berlin.de/ (Umleitung),0,0
+2026-12-01,WebFetch,https://www.schreibenundleben.com/,1,0
+2026-12-01,WebFetch,https://www.alex-berlin.de/,1,0
+2026-12-01,WebFetch,https://www.schreibwerk-berlin.com/,1,0
+2026-12-01,WebFetch,https://about.alex-berlin.de/mitmachen,1,0
+2026-12-01,WebFetch,https://akademie.dw.com/de/ (gesperrt),0,0
+2026-12-01,WebFetch,https://www.medienanstalt-nrw.de/,1,0
+2026-12-01,WebSearch,DW Akademie International Media Studies Master Bewerbung 2026 Zulassung,20,0
+2026-12-01,WebSearch,Journalismus Lab Landesanstalt für Medien NRW Fellowship Programm 2026 Bewerbung Voraussetzungen,17,0
+2026-12-01,WebSearch,Autorendock Schreibkurs Online Autorenschule,16,0
+2026-12-01,WebSearch,bitmap Akademie Schulungen Seminare Premiere After Effects GmbH Impressum b.itmap,16,0
+2026-12-01,WebFetch,https://www.nobledesktop.com/classes-near-me/schools/b-itmap-akademie,1,0
+2026-12-01,WebFetch,https://www.medienanstalt-nrw.de/fileadmin/user_upload/Foerderbekanntmachung_Qualifizierung_im_Rundfunkmarkt_in_NRW_Weiterbildungsmassnahmen_2026.pdf,1,0
+2026-12-01,WebFetch,https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4047/,1,0
+2026-12-01,WebFetch,https://www.autorendock.de/,1,0
+2026-12-01,WebSearch,"""b.itmap GmbH""",16,0
+2026-12-01,WebSearch,ihk-akademie Ostwestfalen GmbH Bielefeld Website Lehrgänge Seminare Social Media,19,0
+2026-12-01,WebFetch,https://www.alex-berlin.de/lab,1,0
+2026-12-01,WebFetch,https://www.ihk.de/ostwestfalen/share/flipping-book/7187322/flippingbook.pdf,1,0

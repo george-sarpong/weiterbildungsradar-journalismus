@@ -1,0 +1,40 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,bpb Journalistenschulen Adressen Aus- und Weiterbildung Journalismus Übersicht,15,0
+2026-12-01,WebFetch,https://www.bpb.de/veranstaltungen/reihen/lokaljournalistenprogramm/55456/adressen-zur-aus-und-weiterbildung/,59,59
+2026-12-01,WebFetch,https://www.djv.de/startseite/service/bildung (Fehler),0,0
+2026-12-01,WebSearch,djv.de Weiterbildung Seminare Landesverbände Bildungsangebote Journalisten,15,0
+2026-12-01,WebFetch,https://www.djv.de/veranstaltungen/aktuelle-veranstaltungen/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv.de/ (Fehler),0,0
+2026-12-01,WebSearch,DJV Landesverbände Übersicht Liste 16 Landesverbände Seminare Fortbildung,15,0
+2026-12-01,WebFetch,https://www.djv-bw.de/djv-bw/veranstaltungen/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.bjv.de/seminare,1,1
+2026-12-01,WebFetch,https://www.djv-berlin.de/,1,1
+2026-12-01,WebFetch,https://www.djv-berlin.de/aktuell/veranstaltungen-und-termine/,1,0
+2026-12-01,WebFetch,https://www.djv-bw.de/,2,1
+2026-12-01,WebFetch,https://www.djv-brandenburg.de/ (Fehler robots.txt),0,0
+2026-12-01,WebFetch,https://www.djv-nord.de/events/,2,1
+2026-12-01,WebFetch,https://www.djv-bremen.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-hessen.de/,1,1
+2026-12-01,WebFetch,https://www.djv-hessen.de/service/seminare-und-weiterbildung/externe-weiterbildungsangebote/,10,2
+2026-12-01,WebFetch,https://www.djv-mv.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-niedersachsen.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-niedersachsen.de/events/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-mv.de/events/,1,1
+2026-12-01,WebFetch,https://www.djv-nrw.de/weiterbildung/,4,3
+2026-12-01,WebFetch,https://www.djv-rlp.de/events/,1,1
+2026-12-01,WebFetch,https://www.djv-saar.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-sachsen.de/,1,1
+2026-12-01,WebFetch,https://www.djv-sachsen-anhalt.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv-thueringen.de/,1,1
+2026-12-01,WebFetch,https://www.djv-saar.de/events/,1,1
+2026-12-01,WebFetch,https://www.djv-sachsen-anhalt.de/events/,1,1
+2026-12-01,WebFetch,https://www.djv-bremen.de/events/ (Fehler),0,0
+2026-12-01,WebFetch,https://dju.verdi.de/aus-und-weiterbildung (Fehler robots.txt),0,0
+2026-12-01,WebSearch,dju ver.di Seminare Journalistinnen Journalisten Bildungsangebot Weiterbildung,19,0
+2026-12-01,WebSearch,DJV Webinare Seminare Bundesverband Weiterbildung Mitglieder djv.de,18,0
+2026-12-01,WebSearch,DJV Brandenburg Seminare Weiterbildung Journalisten,15,0
+2026-12-01,WebFetch,https://mmm.verdi.de/wp-content/uploads/2023/08/ver.di-Seminar-Medien-2023.pdf,1,1
+2026-12-01,WebFetch,https://de.wikipedia.org/wiki/Deutscher_Journalisten-Verband,0,0
+2026-12-01,WebFetch,https://www.djv-thueringen.de/aktuell/termine/,1,0
+2026-12-01,WebFetch,https://djv-bremen.de/ (Fehler),0,0
+2026-12-01,WebFetch,https://www.djv.de/startseite (Fehler),0,0

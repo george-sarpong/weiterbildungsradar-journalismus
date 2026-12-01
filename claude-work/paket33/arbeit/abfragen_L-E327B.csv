@@ -1,0 +1,44 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,Funke Medien Akademie Weiterbildung Journalisten Seminare,17,0
+2026-12-01,WebSearch,Madsack Journalistenschule Akademie Weiterbildung,17,0
+2026-12-01,WebSearch,DuMont Journalistenschule Akademie Weiterbildung Journalisten,18,0
+2026-12-01,WebSearch,Ippen Media Akademie Journalistenschule Weiterbildung,17,0
+2026-12-01,WebSearch,"""Journalistenschule Ruhr"" Funke Weiterbildung Seminare extern",17,1
+2026-12-01,WebSearch,"""Madsack"" Medienakademie OR ""Madsack Akademie"" OR ""RND Akademie"" Volontäre Seminare",17,1
+2026-12-01,WebSearch,"""Ippen"" Journalistenschule OR ""Ippen Akademie"" Volontariat Ausbildung",17,0
+2026-12-01,WebSearch,"""DuMont"" Volontariat Journalistenschule Köln ""Kölner Stadt-Anzeiger"" Ausbildung Akademie",16,0
+2026-12-01,WebFetch,https://www.turi2.de/aktuell/anzeige-madsack-medien-campus-sucht-volontaere-m-w-d/,1,1
+2026-12-01,WebFetch,https://www.wiwi.uni-due.de/.../FUNKE_Mediengruppe.pdf,1,1
+2026-12-01,WebFetch,https://www.madsack-medien-campus.de/ (blockiert),0,0
+2026-12-01,WebSearch,"Funke Mediengruppe Journalistenschule Volontariat ""FUNKE"" Akademie Essen",18,0
+2026-12-01,WebFetch,https://goausbildung.com/jobs/funke/online-volontariat-waz-mwd-unbekannt-f5c06f71,1,0
+2026-12-01,WebSearch,SPIEGEL Akademie Kurse Journalismus Weiterbildung spiegel.de,17,1
+2026-12-01,WebSearch,ZEIT Akademie Online-Seminare Journalismus Schreiben Kurs,17,1
+2026-12-01,WebSearch,"Süddeutsche Zeitung Akademie OR ""SZ Akademie"" OR ""SZ-Institut"" Seminare Journalismus Weiterbildung",17,1
+2026-12-01,WebFetch,https://www.mobile-university.de/.../Hochschulzertifikate_Spiegel_Akademie.pdf,1,1
+2026-12-01,WebFetch,https://www.zeitakademie.de/ (blockiert),0,0
+2026-12-01,WebFetch,https://www.turi2.de/aktuell/sueddeutsche-zeitung-schreibt-nur-noch-schwerpunkt-volontariate-aus/,1,1
+2026-12-01,WebFetch,https://akademie.spiegel.de (blockiert),0,0
+2026-12-01,WebSearch,"zeitakademie.de Kurs Journalismus OR ""Schreiben"" OR ""Rhetorik"" ZEIT Akademie Videokurs",17,0
+2026-12-01,WebFetch,https://fu-berlin.de/.../ZEIT-Akademie_Kursuebersicht.pdf,1,1
+2026-12-01,WebSearch,"Handelsblatt Journalistenschule OR ""Handelsblatt Akademie"" Seminare Wirtschaftsjournalismus Weiterbildung",18,0
+2026-12-01,WebSearch,Bauer Media Journalistenschule Hamburg Volontariat Ausbildung,17,1
+2026-12-01,WebFetch,https://www.autozeitung.de/auto-zeitung-journalistenausbildung-201893.html,1,1
+2026-12-01,WebFetch,https://www.ijp.org/,1,1
+2026-12-01,WebFetch,https://www.reporter-ohne-grenzen.de/,1,1
+2026-12-01,WebFetch,https://ijp.org/austauschprogramme/burns/,1,0
+2026-12-01,WebFetch,https://ijp.org/austauschprogramme/,1,0
+2026-12-01,WebFetch,https://www.reporter-ohne-grenzen.de/was-wir-tun/unterstuetzung-fur-journalistinnen,1,0
+2026-12-01,WebFetch,https://www.wpk.org/,1,1
+2026-12-01,WebFetch,https://www.sportjournalist.de/,1,1
+2026-12-01,WebSearch,Rosa-Luxemburg-Stiftung Journalismus Weiterbildung Seminar Journalist:innen 2026,19,1
+2026-12-01,WebSearch,Robert Bosch Stiftung Journalismus Programm Journalisten Fellowship 2026,18,0
+2026-12-01,WebFetch,https://www.rosalux.de/fileadmin/images/studienwerk/Ideelles_Begleitprogramm_2026.pdf,1,0
+2026-12-01,WebFetch,https://www.bosch-stiftung.de/en/presse/2026,1,1
+2026-12-01,WebFetch,https://www.bdzv.de/,1,1
+2026-12-01,WebSearch,bosch-stiftung.de Journalist:innen Programm Recherche Stipendium Medien Förderung,16,0
+2026-12-01,WebSearch,"""Georg von Holtzbrinck-Schule für Wirtschaftsjournalisten"" Handelsblatt Ausbildung",19,1
+2026-12-01,WebFetch,https://wpk.org/mitglied-werden/,1,0
+2026-12-01,WebSearch,"Ippen Media Volontariat Journalistenschule ""Ippen"" Ausbildung Redaktion Akademie Weiterbildung Mitarbeitende",16,0
+2026-12-01,WebFetch,https://jobjump.net/jobs/volontariat-bei-handelsblatt-and-wirtschaftswoche-adc1c177-2a28-5df8-a9c3-ca378483f0c7,1,0
+2026-12-01,WebFetch,https://ippen-digital.onlyfy.jobs/candidate/job/print/9bxgptufq5fp8e7gtihfg582b4eoq1v?mode=print,1,1

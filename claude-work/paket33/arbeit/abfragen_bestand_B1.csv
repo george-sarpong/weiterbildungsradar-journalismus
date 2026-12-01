@@ -1,0 +1,40 @@
+datum,werkzeug,abfrage,treffer_gesamt,neue_anbieter
+2026-12-01,WebSearch,RTL Journalistenschule Weiterbildung Seminare,15,0
+2026-12-01,WebSearch,Deutsche Journalistenschule DJS Weiterbildung Seminare Kurse,16,0
+2026-12-01,WebSearch,Kölner Journalistenschule Weiterbildung Seminare,16,0
+2026-12-01,WebSearch,Zeitenspiegel Reportageschule Reutlingen Seminare Weiterbildung,15,0
+2026-12-01,WebFetch,https://www.zeitenspiegel.de/en/?p=903,1,0
+2026-12-01,WebFetch,https://www.rtl-journalistenschule.de/,1,0
+2026-12-01,WebFetch,https://www.rtl-journalistenschule.de/weiterbildung,1,0
+2026-12-01,WebFetch,https://djs-online.de/,1,0
+2026-12-01,WebFetch,https://www.koelnerjournalistenschule.de/,1,0
+2026-12-01,WebFetch,https://djs-online.de/en/apply/program-tracks/,1,0
+2026-12-01,WebFetch,https://www.kas.de/de/web/journalisten-akademie (Fehler),0,0
+2026-12-01,WebFetch,https://www.h2.de/,1,0
+2026-12-01,WebFetch,https://www.h2.de/studium/master/journalismus.html (Umleitung),0,0
+2026-12-01,WebFetch,https://www.burda-journalistenschule.de/,1,0
+2026-12-01,WebFetch,https://www.holtzbrinck-schule.de/ (nicht erreichbar),0,0
+2026-12-01,WebFetch,https://www.journalistenschule-ruhr.de/ (nicht erreichbar),0,0
+2026-12-01,WebFetch,https://studieren.h2.de/studiengaenge/master/journalismus,1,0
+2026-12-01,WebFetch,https://www.onlineradio.uni-halle.de/ (nicht erreichbar),0,0
+2026-12-01,WebFetch,https://www.evangelische-journalistenschule.de/,1,0
+2026-12-01,WebFetch,https://www.journalistenausbildung-hamm.de/ (nicht erreichbar),0,0
+2026-12-01,WebFetch,https://www.henri-nannen-schule.de/,1,0
+2026-12-01,WebFetch,https://www.a-b-p.de/ (Umleitung),0,0
+2026-12-01,WebFetch,https://www.reporter-forum.de/,1,0
+2026-12-01,WebFetch,https://www.initiative-tageszeitung.de/,1,0
+2026-12-01,WebFetch,https://www.sgd.de/,1,0
+2026-12-01,WebFetch,https://www.ils.de/,1,0
+2026-12-01,WebFetch,https://www.abp.de/,1,0
+2026-12-01,WebFetch,https://www.djv-berlin.de/event-detail/medientraining-statements-und-interviews-geben/,1,0
+2026-12-01,WebFetch,https://www.medienakademie-ruhr.de/ (nicht erreichbar),0,0
+2026-12-01,WebFetch,https://www.kas.de/de/journalisten-akademie (Fehler),0,0
+2026-12-01,WebFetch,https://bildungsportal.verdi.de/,1,0
+2026-12-01,WebSearch,Georg von Holtzbrinck-Schule für Wirtschaftsjournalisten Seminare Weiterbildung,17,0
+2026-12-01,WebSearch,Journalistenschule Ruhr Funke Seminare Weiterbildung,16,0
+2026-12-01,WebSearch,Institut für Journalistenausbildung Passauer Neue Presse,13,0
+2026-12-01,WebSearch,Akademie für Journalistenausbildung Hamm Seminare,16,0
+2026-12-01,WebSearch,Universität Halle Master Online Radio berufsbegleitend,16,0
+2026-12-01,WebSearch,Konrad-Adenauer-Stiftung Journalisten-Akademie JONA Medienwerkstatt,15,0
+2026-12-01,WebFetch,https://www.kas.de/web/begabtenfoerderung-und-kultur/kas-medienwerkstatt,1,0
+2026-12-01,WebFetch,https://www.daad.de/de/in-deutschland-studieren/hochschulen/alle-studiengaenge/detail/martin-luther-universitaet-halle-wittenberg-multimedia-und-autorschaft-w9952/?hec-id=w9952,1,0
