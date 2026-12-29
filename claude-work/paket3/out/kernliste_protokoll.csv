@@ -1085,3 +1085,5 @@ AT,ANB-0028,status,PRUEFEN,NICHT_AUFGENOMMEN,OWNER_E346,E346,"Owner-Antwort 29.1
 AT,ANB-0028,status_grund,,OWNER,OWNER_E346,E346,"Owner-Antwort 29.12.2026, Chat «weiter» («Alle Fragen bestätigt mit ja»): Frauennetzwerk Medien: Nutzen vor allem im österreichischen Netzwerk (https://www.frauennetzwerk.at/mentoring/, abgerufen 2026-12-29)"
 AT,ANB-0022,status,PRUEFEN,NICHT_AUFGENOMMEN,OWNER_E346,E346,"Owner-Antwort 29.12.2026, Chat «weiter» («Alle Fragen bestätigt mit ja»): JKU Linz: laut Master auf JKU-Zielgruppe beschränkt (AT-PROD-OFFER-144)"
 AT,ANB-0022,status_grund,,OWNER,OWNER_E346,E346,"Owner-Antwort 29.12.2026, Chat «weiter» («Alle Fragen bestätigt mit ja»): JKU Linz: laut Master auf JKU-Zielgruppe beschränkt (AT-PROD-OFFER-144)"
+AT,ANB-1442,abdeckung,OFFEN,ERFASST,ANBIETERSEITE_P34,E347,"https://www.okto.tv/de/academy (Runner-Abruf 2026-12-29, Lauf 52626507548): Seite der Akademie mit einem Programm, im Master als AT-PROD-OFFER-240"
+AT,ANB-1442,abdeckung_am,,2026-12-29,ANBIETERSEITE_P34,E347,"https://www.okto.tv/de/academy (Runner-Abruf 2026-12-29, Lauf 52626507548)"

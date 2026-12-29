@@ -1,7 +1,8 @@
-"""Paket 33 Tests (SPEZIFIKATION_PAKET33_20261130.md §6): K01 Master und Protokoll bytegleich mit c161845,
+"""Paket 33 Tests (SPEZIFIKATION_PAKET33_20261130.md §6): K01 Altbestand von Master und Protokoll bytegleich mit c161845
+(E347: neue Angebote ab Lauf 048 und die gewollte Archivierung von AT-PROD-OFFER-196, E346, werden herausgerechnet; jede andere Abweichung schlägt an),
 K03 neue Codes KAMMER und KEIN_CH_ZUGANG angenommen, unbekannte abgelehnt. Nutzt den Prüfstand aus paket32/tests
 (Eingang in temporärem Ordner, Repo bleibt unverändert). Aufruf (aus claude-work/): python3 -I paket33/tests/test_paket33.py"""
-import hashlib, pathlib, shutil, subprocess, sys, tempfile
+import csv, hashlib, io, pathlib, shutil, subprocess, sys, tempfile
 sys.dont_write_bytecode = True
 R = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(R / "paket32/tests"))
@@ -11,6 +12,25 @@ SOLL_C161845 = {   # SHA-256 auf Commit c161845 (Vorprüfung P33 §1)
     "paket3/out/master_3818_aktuell.csv": "5d82d9a13ce26915bf3e07aea6f946d50db827a6ece68a4429e025e7d526f190",
     "paket3/out/master_nachtraege_protokoll.csv": "d5e603fcbecbf694f756a0ac59a934b00f1000ebe8fe5bdde220a856ba9c5f3f",
 }
+PROTOKOLL_ZEILEN = 14338   # Zeilen des Protokolls auf c161845; spätere Läufe hängen nur an
+GEWOLLT = {("AT-PROD-OFFER-196", "publikationsstatus"): "HOLD",   # E346, Lauf 050
+           ("AT-PROD-OFFER-196", "publikationsgrund"): "ARCHIV: österreichisches Recht, in der Schweiz nicht anwendbar (E345; E346)"}
+
+
+def altbestand(pfad):
+    """Bytes des Stands c161845, zurückgerechnet aus dem aktuellen Stand (E347)."""
+    roh = (R / pfad).read_bytes()
+    if "protokoll" in pfad: return b"".join(roh.splitlines(True)[:PROTOKOLL_ZEILEN])
+    z = list(csv.reader(io.StringIO(roh.decode("utf-8"), newline=""))); ix = {c.lstrip("\ufeff"): i for i, c in enumerate(z[0])}
+    neu = lambda k: k.startswith("NEU_") and k[4:].isdigit() and int(k[4:]) >= 48
+    alt = [r for r in z[1:] if not neu(r[ix["kohorte"]])]
+    for r in alt:
+        for (i, c), wert in GEWOLLT.items():
+            if r[ix["id"]] == i and r[ix[c]] == wert and r[ix["h_" + c]] == "OWNER_E346": r[ix[c]], r[ix["h_" + c]] = "nicht erfasst", "LEER"
+    f = io.StringIO(newline=""); csv.writer(f, lineterminator="\n").writerows([z[0]] + alt)
+    return f.getvalue().encode("utf-8")
+
+
 F1, F2, OK = T.FREI1, T.FREI2, T.OK
 TESTDATEI = "999_20261231_kernliste.csv"   # Datum nach dem jüngsten Lauf (K01 Laufnummern aufsteigend)
 
@@ -36,8 +56,8 @@ FAELLE = [
 def main():
     ok = n = 0
     for pfad, soll in SOLL_C161845.items():
-        n += 1; ist = hashlib.sha256((R / pfad).read_bytes()).hexdigest(); gut = ist == soll; ok += gut
-        print(("PASS" if gut else "FAIL") + f" K01 {pfad} bytegleich mit c161845" + ("" if gut else f" (ist {ist[:12]}…)"))
+        n += 1; ist = hashlib.sha256(altbestand(pfad)).hexdigest(); gut = ist == soll; ok += gut
+        print(("PASS" if gut else "FAIL") + f" K01 {pfad}: Altbestand bytegleich mit c161845" + ("" if gut else f" (ist {ist[:12]}…)"))
     for name, zeilen, regel in FAELLE:
         n += 1; p = lauf(zeilen); out = p.stdout
         gut = p.returncode == 0 if regel is None else (p.returncode == 1 and f" {regel} " in out and TESTDATEI in out)
