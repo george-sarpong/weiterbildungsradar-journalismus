@@ -28,7 +28,8 @@ for l in open(sys.argv[1], encoding="utf-8"):
     e = json.loads(l)
     if e.get("url"): S[e["url"]] = e
 D = list(csv.DictReader(open(R / "paket34/config/entscheide_at.csv", encoding="utf-8"), delimiter="|"))
-RECHT = re.compile(r"(?<!sp)recht|urheber", re.I)   # nicht «Sprechtraining»; LEKT = re.compile("lektorat", re.I)
+RECHT = re.compile(r"(?<!sp)recht|urheber", re.I)   # nicht «Sprechtraining»
+LEKT = re.compile("lektorat", re.I)
 aus = []
 for a in csv.DictReader(open(R / "paket34/arbeit/abgleich_at.csv", encoding="utf-8")):
     n = next(d["name"] for d in D if any(a["anbieter"].startswith(x) for x in d["suche"].split(";") if x))
