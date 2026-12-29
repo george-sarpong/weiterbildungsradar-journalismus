@@ -273,7 +273,8 @@ def links_von(roh, basis, n=400):
     """Absolute http(s)-Ziele mit Linktext (ohne Markup, ≤ 120 Zeichen), je Ziel einmal, höchstens n."""
     aus, gesehen = [], set()
     for m in LINK_RE.finditer(roh):
-        u = urllib.parse.urljoin(basis, m.group(1).strip())
+        try: u = urllib.parse.urljoin(basis, m.group(1).strip())
+        except ValueError: continue   # P34: ungültige Adresse auf der Seite (z. B. «http://[…»)
         if not re.match(r"https?://", u) or u in gesehen: continue
         gesehen.add(u); txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(2))).strip()
         aus.append([u, T.html.unescape(txt)[:120]])
@@ -290,7 +291,8 @@ def quell_urls(roh, basis, n=200):
     for m in QUELL_RE.finditer(roh):
         x = (m.group(1) or m.group(2) or "").replace("\\/", "/")
         if not (x.startswith(("http", "/")) or "/" in x): continue
-        u = urllib.parse.urljoin(basis, T.html.unescape(x))
+        try: u = urllib.parse.urljoin(basis, T.html.unescape(x))
+        except ValueError: continue   # P34: ungültige Adresse auf der Seite (z. B. «http://[…»)
         if re.match(r"https?://", u) and u not in aus: aus.append(u)
         if len(aus) >= n: break
     return aus

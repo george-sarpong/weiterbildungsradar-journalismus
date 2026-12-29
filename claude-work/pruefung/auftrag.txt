@@ -1,4 +1,4 @@
-# P34 AT: Belegabruf der ChatGPT-Suche; nur Zusatzadressen
+# P34 AT: Belegabruf der ChatGPT-Suche; nur Zusatzadressen (Neustart nach Fehler in links_von)
 stichtag=2026-12-29
 ids=
 nur_ids=ja
