@@ -54,3 +54,4 @@ OWNER_E319,Owner-Entscheid E319 (Weiterbildung zuerst; nur Ausbildung = nicht au
 OWNER_E325,Owner-Entscheid E325 (Kernliste DE: alle Kandidaten aufnehmen),E325,0
 RECHERCHE_P33,Recherche Kernliste DE erweitern (Verzeichnisse V1–V5, Websuche, Runner-Abruf der Anbieterseiten ab 01.12.2026; Quelle je Zeile),E336,0
 OWNER_E340,"Owner-Entscheid E340 (Prüfblatt 1 Kernliste DE, Lauf 046, umgesetzt in Lauf 047)",E340,0
+RECHERCHE_P34,"Kernliste AT (Suche ChatGPT 24.12.2026, Runner-Abruf der Anbieterseiten 29.12.2026, AT-Angebote des Masters; Quelle je Zeile)",E342,0
