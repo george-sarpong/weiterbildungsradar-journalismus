@@ -5,7 +5,7 @@ AT-S-003,Österreichische Medienakademie,Texte redigieren mit KI,https://oema.at
 AT-S-004,Österreichische Medienakademie,Lehrgang Digital Media Kompakt,https://oema.at/seminare/lehrgang-digital-media-kompakt-3/,SCHON_IM_MASTER,2027-01-26,AT-PROD-OFFER-037
 AT-S-005,Österreichische Medienakademie,Mobile Video & Mobile Reporting,https://oema.at/seminare/mobile-video-mobile-reporting-2/,SCHON_IM_MASTER,2027-01-25,AT-PROD-OFFER-189
 AT-S-006,Österreichische Medienakademie,Die ersten 3 Sekunden: Der Hook-Check für Reels und TikToks – mit KI-Support,https://oema.at/seminare/die-ersten-3-sekunden/,AUFGENOMMEN_051,2027-01-26,AT-PROD-OFFER-228
-AT-S-007,Österreichische Medienakademie,"Politik vor der Haustür: verstehen, recherchieren, nachfragen",https://oema.at/seminare/politik-vor-der-haustuer-verstehen-recherchieren-nachfragen/,OWNER_FRAGE_AT_THEMA,2027-02-08,
+AT-S-007,Österreichische Medienakademie,"Politik vor der Haustür: verstehen, recherchieren, nachfragen",https://oema.at/seminare/politik-vor-der-haustuer-verstehen-recherchieren-nachfragen/,NICHT_AUFGENOMMEN_E349,2027-02-08,
 AT-S-008,Österreichische Medienakademie,Website & Blog: Tools für eine erfolgreiche Planung sowie Umsetzung,https://oema.at/seminare/website-blog-tools-fuer-eine-erfolgreiche-planung-sowie-umsetzung-2/,SCHON_IM_MASTER,2027-01-19,AT-PROD-OFFER-194
 AT-S-009,Österreichische Medienakademie,Die große Kunst der kleinen Texte,https://oema.at/seminare/die-grosse-kunst-der-kleinen-texte_1/,SCHON_IM_MASTER,2027-01-22,AT-PROD-OFFER-192
 AT-S-010,Österreichische Medienakademie,Das österreichische Gesundheitssystem entschlüsselt,https://oema.at/seminare/das-oesterreichische-gesundheitssystem-entschluesselt/,SCHON_IM_MASTER,2027-03-02,AT-PROD-OFFER-205
@@ -50,16 +50,16 @@ AT-S-048,fjum,Crashkurs Sprechtraining: Souverän vor Mikrofon und Publikum,http
 AT-S-049,fjum,Auftritt vor der Kamera – souverän und authentisch,https://www.fjum-wien.at/workshops/auftritt-vor-der-kamera-2025-3-2-2,SCHON_IM_MASTER,2026-12-31,AT-PROD-OFFER-212
 AT-S-050,fjum,Zertifikatslehrgang Digitaljournalismus,https://www.fjum-wien.at/programm/lehrgaenge/zertifikatslehrgang-digitaljournalismus,NICHT_LESBAR_ROBOTS,2027-02-26,
 AT-S-051,fjum,Masterclass Journalistische Innovation,https://www.fjum-wien.at/programm/lehrgaenge/masterclass-journalistische-innovation,SCHON_IM_MASTER,,AT-PROD-OFFER-033
-AT-S-052,APA-Campus,Wird Wohnen je wieder leistbar?,https://www.apa-campus.at/de/c/workshops,OWNER_FRAGE_AT_THEMA,2027-01-18,
-AT-S-053,APA-Campus,"KTM, Signa & Co - Was Journalist:innen über Insolvenzen wissen müssen",https://www.apa-campus.at/de/e/ktm-signa-co-was-journalist-innen-%C3%BCber-insolvenzen-wissen-m%C3%BCssen-699,OWNER_FRAGE_AT_THEMA,2027-01-16,
+AT-S-052,APA-Campus,Wird Wohnen je wieder leistbar?,https://www.apa-campus.at/de/c/workshops,NICHT_AUFGENOMMEN_E349,2027-01-18,
+AT-S-053,APA-Campus,"KTM, Signa & Co - Was Journalist:innen über Insolvenzen wissen müssen",https://www.apa-campus.at/de/e/ktm-signa-co-was-journalist-innen-%C3%BCber-insolvenzen-wissen-m%C3%BCssen-699,NICHT_AUFGENOMMEN_E349,2027-01-16,
 AT-S-054,APA-Campus,Texte sicher Korrektur lesen,https://www.apa-campus.at/de/c/workshops,AUFGENOMMEN_051,2027-01-18,AT-PROD-OFFER-238
 AT-S-055,APA-Campus,"Inflation: die neuesten Prognosen, die wahren Ursachen, die wirksamsten Gegenmittel",https://www.apa-campus.at/de/e/inflation-die-neuesten-prognosen-die-wahren-ursachen-die-wirksamsten-gegenmittel-696,AUFGENOMMEN_051,2027-02-15,AT-PROD-OFFER-239
 AT-S-056,APA-Campus,Videoproduktion am Smartphone: Filmen & Schneiden leicht gemacht,https://www.apa-campus.at/de/e/videoproduktion-am-smartphone-filmen-schneiden-leicht-gemacht-wien-99?c=2783,OHNE_DATUM,,
-AT-S-057,APA-Campus,Budget und Steuern: Können wir uns unsere Staatsschulden noch leisten?,https://www.apa-campus.at/de/e/budget-und-steuern-k%C3%B6nnen-wir-uns-unsere-staatsschulden-noch-leisten-237,OWNER_FRAGE_AT_THEMA,2027-02-28,
+AT-S-057,APA-Campus,Budget und Steuern: Können wir uns unsere Staatsschulden noch leisten?,https://www.apa-campus.at/de/e/budget-und-steuern-k%C3%B6nnen-wir-uns-unsere-staatsschulden-noch-leisten-237,NICHT_AUFGENOMMEN_E349,2027-02-28,
 AT-S-058,APA-Campus,Moderation und Interviews professionell führen,https://www.apa-campus.at/de/e/moderation-und-interviews-professionell-f%C3%BChren-672,NACHFOLGE_IM_MONATSBUILD,2027-03-27,AT-PROD-OFFER-028
-AT-S-059,APA-Campus,Monopole und Preisabsprachen: Wie funktioniert (fairer) Wettbewerb?,https://www.apa-campus.at/de/e/monopole-und-preisabsprachen-wie-funktioniert-fairer-wettbewerb-558,OWNER_FRAGE_AT_THEMA,2027-04-10,
-AT-S-060,APA-Campus,Die Wahrheit über Asyl und Migration. Was Journalist:innen zu diesem emotionalen Thema wissen sollten.,https://www.apa-campus.at/de/c/workshops,OWNER_FRAGE_AT_THEMA,2027-01-18,
-AT-S-061,APA-Campus,"Arbeitsmarkt und Arbeitslosigkeit: Herausforderungen, Perspektiven und politische Lösungsansätze",https://www.apa-campus.at/de/e/arbeitsmarkt-und-arbeitslosigkeit-46?c=2162%22+%5Ct+%22_blank,OWNER_FRAGE_AT_THEMA,2027-06-26,
+AT-S-059,APA-Campus,Monopole und Preisabsprachen: Wie funktioniert (fairer) Wettbewerb?,https://www.apa-campus.at/de/e/monopole-und-preisabsprachen-wie-funktioniert-fairer-wettbewerb-558,NICHT_AUFGENOMMEN_E349,2027-04-10,
+AT-S-060,APA-Campus,Die Wahrheit über Asyl und Migration. Was Journalist:innen zu diesem emotionalen Thema wissen sollten.,https://www.apa-campus.at/de/c/workshops,NICHT_AUFGENOMMEN_E349,2027-01-18,
+AT-S-061,APA-Campus,"Arbeitsmarkt und Arbeitslosigkeit: Herausforderungen, Perspektiven und politische Lösungsansätze",https://www.apa-campus.at/de/e/arbeitsmarkt-und-arbeitslosigkeit-46?c=2162%22+%5Ct+%22_blank,NICHT_AUFGENOMMEN_E349,2027-06-26,
 AT-S-062,APA-Campus,Wirtschaftslehrgang,https://www.apa-campus.at/de/t/wirtschaftslehrgang,SCHON_IM_MASTER,2027-01-20,AT-PROD-OFFER-171
 AT-S-063,APA-Campus,Medien-Akademie Energie,https://www.apa-campus.at/de/t/apa-campus-energie-akademie,OHNE_DATUM,,
 AT-S-064,Medienakademie Renner-Institut,Medienakademie 2027,https://renner-institut.at/seminare/medienakademie-2027,SCHON_IM_MASTER,2027-01-31,AT-PROD-OFFER-160
@@ -110,7 +110,7 @@ AT-S-108,Volkshochschule Salzburg,Fotografieworkshop - Salzburg bei Nacht,https:
 AT-S-109,Volkshochschule Salzburg,"""Erzähl, was dich bewegt"": Autobiographisches Schreiben",https://www.volkshochschule.at/kurse/kunst-kreatives/literatur-schreiben/kurs/Erzaehl-was-dich-bewegt-Autobiographisches-Schreiben/27-1-64037?dark-mode=0,UNBELEGT,,
 AT-S-110,BFI Tirol,Fachlehrgang Grafik und Mediengestaltung - Basis 1,https://www.bfi.tirol/de/kurs/661/2/647/1684091/Fachlehrgang-Grafik-und-Mediengestaltung---Basis-1,AUFGENOMMEN_051,2027-02-24,AT-PROD-OFFER-269
 AT-S-111,WIFI Burgenland,"Fotografie, Bildgestaltung für Social Media mit dem Smartphone",https://www.bgld.wifi.at/kurs/501x-fotografie-bildgestaltung-fuer-social-media-mit-dem-smartphone,AUFGENOMMEN_051,2027-03-08,AT-PROD-OFFER-270
-AT-S-112,WIFI Burgenland,Gestaltung visueller Medien - Digital & Print,https://www.bgld.wifi.at/kurs/2590x-gestaltung-visueller-medien-digital-print,OWNER_FRAGE_SCOPE,2027-01-26,
+AT-S-112,WIFI Burgenland,Gestaltung visueller Medien - Digital & Print,https://www.bgld.wifi.at/kurs/2590x-gestaltung-visueller-medien-digital-print,NICHT_AUFGENOMMEN_E350,2027-01-26,
 AT-S-113,WIFI Burgenland,Gestaltung visueller Medien - Digital & Video,https://www.bgld.wifi.at/kurs/2591x-gestaltung-visueller-medien-digital-video,AUFGENOMMEN_051,2027-02-22,AT-PROD-OFFER-271
 AT-S-114,BFI Wien,Professionelles Texten,https://www.bfi.wien/kurs/3600/K13687/professionelles-texten,OHNE_BUCHBAREN_TERMIN,2026-12-30,
 AT-S-115,BFI Wien,Schreiben fürs Web,https://www.bfi.wien/kurs/3603/KB001667/schreiben-fuers-web,AUFGENOMMEN_051,2026-12-30,AT-PROD-OFFER-272
@@ -233,7 +233,7 @@ AT-S-231,Radiofabrik,Stimme & Sprechen (Basics),https://radiofabrik.at/workshops
 AT-S-232,Radiofabrik,Stimme & Sprechen (Aufbau),https://radiofabrik.at/workshops/moderation-stimme/stimme-sprechen-aufbau/,NUR_VERGANGENE_DATEN,,
 AT-S-233,Radiofabrik,Jingle,https://radiofabrik.at/workshops/sendungsgestaltung/jingleworkshop/,AUFGENOMMEN_051,2027-03-09,AT-PROD-OFFER-315
 AT-S-234,Radiofabrik,Podcasting für Sendungsmachende,https://radiofabrik.at/workshops/radio/podcasting-fuer-sendungsmachende/,SCHON_IM_MASTER,,AT-PROD-OFFER-053
-AT-S-235,Radiofabrik,Radio on TV,https://radiofabrik.at/workshops/technik/radio-on-tv/,OWNER_FRAGE_SCOPE,2027-04-07,
+AT-S-235,Radiofabrik,Radio on TV,https://radiofabrik.at/workshops/technik/radio-on-tv/,NICHT_AUFGENOMMEN_E350,2027-04-07,
 AT-S-236,Radiofabrik,Die Radiofabrik-Lehrredaktion 2026,https://radiofabrik.at/workshops/lehrgaenge/lehrredaktion/,SCHON_IM_MASTER,,AT-PROD-OFFER-024
 AT-S-237,Radiofabrik,Zertifikatslehrgang Radiotraining,https://radiofabrik.at/workshops/lehrgaenge/zertifikatslehrgang-radiotraining/,OHNE_DATUM,,
 AT-S-238,Radiofabrik,Lehrgang Musikjournalismus,https://radiofabrik.at/workshops/lehrgaenge/lehrgang-fuer-musikjournalismus/,OHNE_DATUM,,
@@ -318,9 +318,9 @@ AT-S-316,Wirtschaftskammer Vorarlberg,Workshop: Was ist meine Arbeit wert?,https
 AT-S-317,Die Grüne Wirtschaft,Geld stinkt nicht – Honorare gewinnbringend kalkulieren,https://www.gruenewirtschaft.at/veranstaltung/geld-stinkt-nicht-honorare-gewinnbringend-kalkulieren/,ANBIETER_NICHT_AUFGENOMMEN,2027-01-28,
 AT-S-318,Die Wiener Volkshochschulen,Workshop Urheberrecht und Datenschutz in der Fotografie,https://www.vhs.at/de/k/294766171,RECHT_E345,,
 AT-S-319,WIFI Oberösterreich,"URHEBERRECHT in der Praxis – Rechtssicherheit, Schutz & Stolperfallen",https://www.wifi-ooe.at/kurs/17548-urheberrecht-in-der-praxis-rechtssicherheit-schutz-stolperfallen,RECHT_E345,2027-03-15,
-AT-S-320,Universität für Weiterbildung Krems,Crossmediale Ausstellungsentwicklung (CP),https://www.donau-uni.ac.at/de/studium/crossmediale-ausstellungsentwicklung-cp.html,OWNER_FRAGE_SCOPE,2027-01-20,
-AT-S-321,Universität für Weiterbildung Krems,Wissenstransfer und Storytelling im Kultur- und Wissenschaftsbereich (MCP),https://www.donau-uni.ac.at/de/studium/wissenstransfer---storytelling-.html,OWNER_FRAGE_SCOPE,2027-06-10,
-AT-S-322,Universität für Weiterbildung Krems,Medienkonvergenz im digitalen Zeitalter (MCP),https://www.donau-uni.ac.at/de/studium/medienkonvergenz.html,OWNER_FRAGE_SCOPE,2027-04-03,
+AT-S-320,Universität für Weiterbildung Krems,Crossmediale Ausstellungsentwicklung (CP),https://www.donau-uni.ac.at/de/studium/crossmediale-ausstellungsentwicklung-cp.html,NICHT_AUFGENOMMEN_E350,2027-01-20,
+AT-S-321,Universität für Weiterbildung Krems,Wissenstransfer und Storytelling im Kultur- und Wissenschaftsbereich (MCP),https://www.donau-uni.ac.at/de/studium/wissenstransfer---storytelling-.html,AUFGENOMMEN_052,2027-06-10,AT-PROD-OFFER-320
+AT-S-322,Universität für Weiterbildung Krems,Medienkonvergenz im digitalen Zeitalter (MCP),https://www.donau-uni.ac.at/de/studium/medienkonvergenz.html,NICHT_AUFGENOMMEN_E350,2027-04-03,
 AT-S-323,Universität für Weiterbildung Krems,Image Forensics Lab (MCP),https://www.donau-uni.ac.at/de/studium/image-forensics-lab.html,OHNE_DATUM,,
 AT-S-324,Universität für Weiterbildung Krems,Photographic Thinking Studio (MCP),https://www.donau-uni.ac.at/de/studium/photographic-thinking-studio.html,OHNE_DATUM,,
 AT-S-325,Universität für Weiterbildung Krems,Audiovisuelles Content- und Community-Management (CP),https://www.donau-uni.ac.at/dam/jcr%3A99bc9957-d44e-46e4-b8fa-29ae3ea9abc5/Infoblatt_Contentd-Community-Management-CP_05-25.pdf,UNBELEGT,,

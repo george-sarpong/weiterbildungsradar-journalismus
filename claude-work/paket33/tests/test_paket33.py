@@ -27,6 +27,8 @@ def altbestand(pfad):
     for r in alt:
         for (i, c), wert in GEWOLLT.items():
             if r[ix["id"]] == i and r[ix[c]] == wert and r[ix["h_" + c]] == "OWNER_E346": r[ix[c]], r[ix["h_" + c]] = "nicht erfasst", "LEER"
+        if r[ix["h_ch_zugang"]] == "REGEL_E351":   # E351, Lauf 052
+            r[ix["ch_zugang"]], r[ix["h_ch_zugang"]], r[ix["ch_zugang_regel"]] = "nicht erfasst", "LEER", "nicht erfasst"
     f = io.StringIO(newline=""); csv.writer(f, lineterminator="\n").writerows([z[0]] + alt)
     return f.getvalue().encode("utf-8")
 
