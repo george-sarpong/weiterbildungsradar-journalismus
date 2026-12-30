@@ -19,7 +19,7 @@ const stand = (rel, app) => {
   if (prot.stichtag !== S) throw new Error(`${rel}: Stichtag ${prot.stichtag}`);
   return { rel, web, idx, prot, files: skr.slice(0, -1), app: read(path.join(web, app)), appName: app };
 };
-const P28 = stand(path.resolve(process.env.REL28 || ""), "app-v43.js"), P29 = stand(path.resolve(process.env.REL29 || ""), "app-v44.js");
+const P28 = stand(path.resolve(process.env.REL28 || ""), "app-v43.js"), P29 = stand(path.resolve(process.env.REL29 || ""), "app-v45.js");
 if (sha(P28.app) !== "ada38d5ed342572b2b3e0daa476d9e6b4186426841047fb9a1655a6663789020") throw new Error("app-v43.js");
 const INDEX = P28.idx.replace(/<script src="[^"]+"><\/script>/g, "");
 const HAKEN = "    evaluated.sort((a, b) => {", ENDE = "  applyUrlState();\n  render();\n})();";
@@ -44,7 +44,9 @@ function load(st, { app = st.app, ohne = null, fav = null, fehler = [] } = {}) {
 }
 const txt = n => (n ? n.textContent.replace(/\s+/g, " ").trim() : "");
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
-const karten = w => [...w.document.querySelectorAll("#cards article.card")].map(c => ({ id: c.dataset.offerId, text: txt(c),
+// E353: Wortlaut des CH-Zugangs unterscheidet sich gewollt zwischen app-v43 und app-v45; geprüft in paket34/tests/test_chzugang_v45.js
+const chNorm = t => t.replace(/CH-Zugang: ja \((?:Ort in der Schweiz|Anmeldung offen, Kurs im Ausland|online|Anmeldung offen)\)/g, "CH-Zugang: ja");
+const karten = w => [...w.document.querySelectorAll("#cards article.card")].map(c => ({ id: c.dataset.offerId, text: chNorm(txt(c)),
   links: [...c.querySelectorAll("a")].map(a => [a.getAttribute("href"), a.getAttribute("target"), a.getAttribute("rel"), a.getAttribute("aria-label"), txt(a)]) }));
 const setze = (w, sel, v, ev = ["change", "input"]) => { const e = w.document.querySelector(sel); e.value = v; for (const x of ev) e.dispatchEvent(new w.Event(x, { bubbles: true })); };
 const FILTER = ["focusFilter", "typeFilter", "priceFilter", "formatFilter", "languageFilter", "countryFilter", "levelFilter"];

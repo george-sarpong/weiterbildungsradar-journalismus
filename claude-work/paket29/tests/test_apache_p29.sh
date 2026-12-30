@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Paket 29 P10 (SPEZIFIKATION_PAKET29 §7.3): Kopie von paket28/tests/test_apache_p28.sh; geändert nur, dass die Cache-Regel für
-# jede gelieferte daten-/suche-Datei (je Markt) und app-v44.js geprüft wird (Muster gegen die gelieferten Dateinamen).
+# jede gelieferte daten-/suche-Datei (je Markt) und app-v45.js geprüft wird (Muster gegen die gelieferten Dateinamen).
 # Vorlage: Paket 28 P10 (Cache-Regel) und P11 (Sicherheit, HTTPS-Weiterleitung) auf lokalem Apache 2.4 mit mod_headers, mod_rewrite,
 # mod_ssl (wie paket20/tests/test_https.sh). Hauptordner = website/ des Releases, .htaccess = htaccess.txt des Releases.
 # Live steht die Variante «RewriteCond %{HTTP:X-Forwarded-Proto} !https» (U4): bei Infomaniak setzt der vorgelagerte Proxy
@@ -52,7 +52,7 @@ D=$(echo "$DS" | head -1)
 # P10 Cache-Regel, je Markt
 for f in $DS; do t "C01 $f lang" "$(cc $U/$f)" "$L"; done
 for f in $SS; do t "C02 $f lang" "$(cc $U/$f)" "$L"; done
-t "C03 app-v44.js lang" "$(cc $U/app-v44.js)" "$L"
+t "C03 app-v45.js lang" "$(cc $U/app-v45.js)" "$L"
 t "C04 styles-v22.css lang" "$(cc $U/styles-v22.css)" "$L"
 t "C05 styles-v24.css lang" "$(cc $U/styles-v24.css)" "$L"
 t "C06 Startseite / no-cache" "$(cc $U/)" "no-cache"
@@ -69,7 +69,7 @@ t "W2 Pfad und Suchparameter bleiben" "$(c -w '%{http_code} %{redirect_url}' 'ht
 t "W3 Datendatei über http -> https" "$(c -w '%{http_code} %{redirect_url}' http://mediaskills.ch/$D)" "301 https://mediaskills.ch/$D"
 t "W4 https Start 200, keine Weiterleitung" "$(c -w '%{http_code} %{redirect_url}' $U/)" "200 "
 t "W5 von http aus genau 1 Weiterleitung, keine Schleife" "$(c -L --max-redirs 3 -w '%{http_code} %{num_redirects}' http://mediaskills.ch/methodik.html)" "200 1"
-for f in "" "$D" "app-v44.js" "robots.txt"; do
+for f in "" "$D" "app-v45.js" "robots.txt"; do
   t "W6 Sicherheits-Header über https (3) /$f" "$(kopf $U/$f | grep -ciE '^(content-security-policy|x-content-type-options|referrer-policy):')" "3"; done
 t "W7 unbekannte Adresse über https bleibt 404" "$(c -w '%{http_code}' $U/gibt-es-nicht.html)" "404"
 t "W8 CSP-Wortlaut = Live-Datei" "$(kopf $U/ | grep -i '^content-security-policy:' | sed 's/^[^:]*: //')" "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"

@@ -1,0 +1,85 @@
+{
+ "stichtag": "2026-12-30",
+ "ergebnisse": [
+  {
+   "nr": "P02a",
+   "name": "Marktzuordnung: jede Datei nur ihr Markt, Daten = Smart je Markt, 0 doppelt, 0 fehlend gegenüber P28",
+   "status": "PASS",
+   "detail": " 1011 / P28 1011"
+  },
+  {
+   "nr": "P02b",
+   "name": "Ladereihenfolge der Märkte CH, dann übrige alphabetisch (E247); index.html lädt Daten, Smart, app-v45.js",
+   "status": "PASS",
+   "detail": "['CH', 'AT', 'LI']"
+  },
+  {
+   "nr": "V1",
+   "name": "Vertrag: Soll {Markt: Anzahl} in jeder Datendatei gleich und = gezählte Datensätze; Daten und Smart melden Markt und Anzahl; meta in allen Smart-Dateien gleich, erste gesetzte bleibt",
+   "status": "PASS",
+   "detail": "{\"soll\": {\"CH\": 850, \"AT\": 157, \"LI\": 4}, \"daten\": {\"CH\": 850, \"AT\": 157, \"LI\": 4}, \"suche\": {\"CH\": 850, \"AT\": 157, \"LI\": 4}}"
+  },
+  {
+   "nr": "P02c",
+   "name": "Fehlfälle Marktzuordnung: doppelte id, release_markt leer, unbekannter ISO-Code, Smart ohne Angebot, Angebot ohne Smart → Abbruch, nichts geschrieben",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "nr": "P07",
+   "name": "Land ohne deutschen Namen (Testkopie Master, ein sichtbares CH-Angebot mit Durchführungsland NZ): Build meldet es, Filter zeigt «NZ»",
+   "status": "PASS",
+   "detail": "Optionen ['Alle Orte', 'Schweiz', 'Belgien', 'Deutschland', 'Liechtenstein', 'NZ', 'Österreich', 'Online', 'keine Angabe']"
+  },
+  {
+   "nr": "P09",
+   "name": "Fehlfälle Build (8): Abbruch, früheres Release im Ziel bytegleich, kein Zwischenordner",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "nr": "P12",
+   "name": "Paket ≤ 9 MB; Erstbesuch (gzip: index.html, CSS, App, Daten, Smart) höchstens +2 KB gegenüber P28",
+   "status": "FAIL",
+   "detail": "website/ 2238758 Byte; Erstbesuch P28 265642, P29 269612, Differenz +3970 Byte (Daten+Smart +3055, App +860, index.html +55)"
+  },
+  {
+   "nr": "P13",
+   "name": "Zwei Bauten: gesamtes Release samt Bauprotokoll und SHA256SUMS.txt bytegleich",
+   "status": "PASS",
+   "detail": "19 Dateien"
+  },
+  {
+   "nr": "A5",
+   "name": "Übrige Dateien bytegleich mit P28 (4 Seiten, robots.txt, sitemap.xml, 2 CSS); index.html gleich ausser Skriptzeilen (Kursliste bytegleich); htaccess.txt bytegleich (E246)",
+   "status": "PASS",
+   "detail": "abweichend []; index ohne Skripte gleich True; htaccess True"
+  },
+  {
+   "nr": "REPO",
+   "name": "Repo nach allen Tests unverändert (git status)",
+   "status": "PASS",
+   "detail": ""
+  }
+ ],
+ "erstbesuch": {
+  "p28": {
+   "index.html": 47463,
+   "daten-f4c09083ea1e.js": 165466,
+   "suche-c13b3f8dd871.js": 20241,
+   "app-v43.js": 26904,
+   "styles-v24.css": 5568
+  },
+  "p29": {
+   "index.html": 47518,
+   "daten-2ff5ab1bcc79.js": 141703,
+   "daten-419ca38572b4.js": 23303,
+   "daten-de706b179fcd.js": 1991,
+   "suche-034663519026.js": 17095,
+   "suche-2aa9d64473f0.js": 3922,
+   "suche-8ccee546958c.js": 748,
+   "app-v45.js": 27764,
+   "styles-v24.css": 5568
+  }
+ }
+}

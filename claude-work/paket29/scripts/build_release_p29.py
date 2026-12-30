@@ -1,10 +1,10 @@
 """Paket 29 «Website-Architektur» (SPEZIFIKATION_PAKET29_20261123.md §4 A1, A5, §7 V1, V4; E241, E246, E247, E248): Release-Bau.
 = Release-Bau P28 (paket28/scripts/build_release_p28.py, Schritte 1–4 und 6–10 unverändert) + Aufteilung nach release_markt.
 Nur bauen, nicht hochladen (Upload nur mit eigener Freigabe, E227).
-Ziel/website/   = index.html (Liste, «Stand der Angaben»), 4 Seiten, app-v44.js, styles-v22.css, styles-v24.css,
+Ziel/website/   = index.html (Liste, «Stand der Angaben»), 4 Seiten, app-v45.js, styles-v22.css, styles-v24.css,
                   je Markt daten-<hash>.js und suche-<hash>.js, robots.txt, sitemap.xml, SHA256SUMS.txt
 Ziel/htaccess.txt = bytegleich mit Release P28 (E246; = Live-.htaccess seit E239), Ziel/BAUPROTOKOLL.json (Markt je Datei)
-- Auswahl, Feldliste, Smart ohne Leerwerte, meta wie P28 (A1–A3 P28); App app-v44.js (port_p29.py, A2, A3, E248).
+- Auswahl, Feldliste, Smart ohne Leerwerte, meta wie P28 (A1–A3 P28); App app-v45.js (port_v45.py aus app-v44.js, E353; A2, A3, E248).
 - Aufteilung (A1, E247, V1): Märkte in Ladereihenfolge CH, dann übrige alphabetisch nach ISO-Code; je Markt Master-Reihenfolge.
   Datendatei: hängt an window.WEITERBILDUNGSRADAR_OFFERS an, setzt window.MEDIA_SKILLS_KATALOG.soll ({Markt: Anzahl}, in allen
   Datendateien gleich) und meldet zuletzt ihren Markt in MEDIA_SKILLS_KATALOG.daten. Smart-Datei: legt
@@ -14,7 +14,7 @@ Ziel/htaccess.txt = bytegleich mit Release P28 (E246; = Live-.htaccess seit E239
 - Abbruch, nichts geschrieben: doppelte id im Master; release_markt leer oder nicht in scripts/iso3166_alpha2.csv (geprüft
   über alle Master-Zeilen, siehe pruefe_master); ungleiches meta; Smart-Eintrag ohne Angebot oder umgekehrt; Datensatz doppelt oder fehlend
   nach der Aufteilung.
-- Meldung (kein Abbruch, P07): Durchführungsland ohne deutschen Namen in app-v44.js (COUNTRY_NAMES), Filter zeigt ISO-Code.
+- Meldung (kein Abbruch, P07): Durchführungsland ohne deutschen Namen in app-v45.js (COUNTRY_NAMES), Filter zeigt ISO-Code.
 Aufruf (aus claude-work/): NODE_PATH=<nm> python3 -I paket29/scripts/build_release_p29.py JJJJ-MM-TT <Ziel>
 Ziel: neuer Ordner in einem vorhandenen Ordner oder ein früheres Release (genau BAUPROTOKOLL.json, htaccess.txt, website/);
 nie das Repo selbst, ein Ordner darüber oder ein Ordner im Repo ausserhalb von paket29/out/.
@@ -32,8 +32,8 @@ SPRE = "window.MEDIA_SKILLS_SMART_DATA = "
 VORLAGE = R / "paket22/website/index.html"
 VORLAGE_SHA = "9de6bdab8d6f40e3b42c521da326244bff12665f8feec96497071a5a69bfad02"
 SEITEN = ("404.html", "datenschutz.html", "impressum.html", "methodik.html", "robots.txt")
-APP = R / "paket29/website/app-v44.js"
-APP_SHA = "a417dff1c571c3081e77b9268c0407f3a06aaba741230c151fbdeffaec226519"   # = Ausgabe von paket29/scripts/port_p29.py
+APP = R / "paket34/website/app-v45.js"
+APP_SHA = "3527b063f81eeb42d40d1708ffba7de067f46da2f32627b2f2401f8041c0ddee"   # = Ausgabe von paket34/scripts/port_v45.py
 CSS = (R / "live-snapshot-20261109/styles-v22.css", R / "live-snapshot-20261109/styles-v24.css")
 HTACCESS_P28 = R / "paket28/out/release_20261123/htaccess.txt"
 HTACCESS_P28_SHA = "a4ed18a2dbf912604d874ee13ce81bee07cd7629de78620f29c39bd78e9e9392"   # = htaccess.txt P28 = Live-.htaccess (E239)
@@ -118,18 +118,18 @@ def aufteilen(master_zeilen, sichtbar, auswahl2, by, meta, iso):
 def baue(stichtag, tmp, a):
     web, aus = tmp / "website", tmp / "bau"
     web.mkdir(); aus.mkdir()
-    # 1 Vorlage und Seiten (wie P28, App app-v44.js)
+    # 1 Vorlage und Seiten (wie P28, App app-v45.js)
     vorlage = pathlib.Path(a.vorlage)
     if sha(vorlage.read_bytes()) != VORLAGE_SHA: raise Abbruch(f"Vorlage {vorlage} hat nicht SHA-256 {VORLAGE_SHA[:12]}…")
     shutil.copyfile(vorlage, web / "index.html")
     for f in SEITEN: shutil.copyfile(R / "paket22/website" / f, web / f)
     app_bytes = APP.read_bytes()
-    if APP_SHA and sha(app_bytes) != APP_SHA: raise Abbruch(f"app-v44.js hat nicht SHA-256 {APP_SHA[:12]}… (port_p29.py)")
-    shutil.copyfile(APP, web / "app-v44.js")
+    if APP_SHA and sha(app_bytes) != APP_SHA: raise Abbruch(f"app-v45.js hat nicht SHA-256 {APP_SHA[:12]}… (port_v45.py)")
+    shutil.copyfile(APP, web / "app-v45.js")
     for c in CSS: shutil.copyfile(c, web / c.name)
     app_text = app_bytes.decode("utf-8")
     try: P28.pruefe_felder(a.felder_weg, app_text)
-    except P28.Abbruch as e: raise Abbruch(str(e).replace("app-v43.js", "app-v44.js"))
+    except P28.Abbruch as e: raise Abbruch(str(e).replace("app-v43.js", "app-v45.js"))
     # 2 Master prüfen (V1), Generator (unverändert)
     sb = lade_modul("sichtbarkeit", R / "scripts/sichtbarkeit.py")
     master = sb.lies_master(pathlib.Path(a.master))
@@ -175,10 +175,10 @@ def baue(stichtag, tmp, a):
     deutsch = set(re.findall(r"\b([A-Z]{2}):", namen.group(1))) if namen else set()
     ohne_name = sorted({c for o in auswahl2 for c in str((o.get("laender") or {}).get("ortLand") or "").split("|")
                         if re.fullmatch(r"[A-Z]{2}", c.strip() or "-") and c.strip() not in deutsch})
-    for c in ohne_name: print(f"MELDUNG P07: Durchführungsland {c} ohne deutschen Namen in app-v44.js, Filter zeigt «{c}»")
+    for c in ohne_name: print(f"MELDUNG P07: Durchführungsland {c} ohne deutschen Namen in app-v45.js, Filter zeigt «{c}»")
     # 6 Liste, «Stand der Angaben», Sitemap (build_liste_p29.js = build_liste_p25.js mit Dateilisten, V2)
     env = dict(os.environ, TZ="Europe/Zurich", WEBSITE=str(web), OUTDIR=str(aus), DATA=",".join(daten_namen),
-               SMART_JS=",".join(such_namen), APP="app-v44.js")
+               SMART_JS=",".join(such_namen), APP="app-v45.js")
     lb = subprocess.run(["node", str(R / "paket29/scripts/build_liste_p29.js"), stichtag], env=env, capture_output=True, text=True)
     if lb.returncode: raise Abbruch("Listenbau: " + (lb.stderr or lb.stdout).strip()[-400:])
     if a.fehler_nach == "liste": raise Abbruch("künstlicher Fehler nach dem Listenbau (Test P09)")
@@ -190,13 +190,13 @@ def baue(stichtag, tmp, a):
     if idx.count("<!-- P19-LISTE -->") != 1 or idx.count("Stand der Angaben:") != 1:
         raise Abbruch("index.html: nicht genau ein Listenblock bzw. ein «Stand der Angaben»")
     neu = ("\n  ".join(f'<script src="{n}"></script>' for n in daten_namen),
-           "\n  ".join(f'<script src="{n}"></script>' for n in such_namen), '<script src="app-v44.js"></script>')
+           "\n  ".join(f'<script src="{n}"></script>' for n in such_namen), '<script src="app-v45.js"></script>')
     for alt, n in zip(VERWEISE, neu):
         if idx.count(alt) != 1: raise Abbruch(f"index.html: Verweis {alt} nicht genau einmal")
         idx = idx.replace(alt, n)
     (web / "index.html").write_text(idx, encoding="utf-8")
     skripte = re.findall(r'<script src="([^"]+)"></script>', idx)
-    if skripte != daten_namen + such_namen + ["app-v44.js"]: raise Abbruch(f"index.html lädt {skripte}")
+    if skripte != daten_namen + such_namen + ["app-v45.js"]: raise Abbruch(f"index.html lädt {skripte}")
     for h in web.glob("*.html"):
         for ref in re.findall(r'(?:src|href)="([^"#:?]+\.(?:js|css|html|xml|txt))"', h.read_text(encoding="utf-8")):
             if not (web / ref).is_file(): raise Abbruch(f"{h.name}: Verweis {ref} fehlt im Paket")
@@ -205,7 +205,7 @@ def baue(stichtag, tmp, a):
     if sha(hta) != HTACCESS_P28_SHA: raise Abbruch(f"htaccess.txt P28: SHA-256 ≠ {HTACCESS_P28_SHA[:12]}… (E246)")
     muster = re.findall(r'<FilesMatch "([^"]+)">\s*\n\s*Header set Cache-Control "max-age=31536000, immutable"', hta.decode("ascii"))
     if len(muster) != 1: raise Abbruch("htaccess.txt: Cache-Regel «immutable» nicht genau einmal")
-    for n in daten_namen + such_namen + ["app-v44.js"]:
+    for n in daten_namen + such_namen + ["app-v45.js"]:
         if not re.search(muster[0], n): raise Abbruch(f"Cache-Regel greift nicht für {n}")
     (tmp / "htaccess.txt").write_bytes(hta)
     # 9 Prüfsummen, Grösse

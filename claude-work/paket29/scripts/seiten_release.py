@@ -3,6 +3,7 @@
    aus BAUPROTOKOLL.json (wie die Startseite, E154, E312).
 2. methodik.html: Satz zum Prüfabruf am Schluss von «Aktualisierung und abgelaufene Angebote» und neuer Abschnitt
    «Einsatz von KI» direkt danach (Wortlaut vom Owner freigegeben, E311, E188; Satz zur Dokumentation präzisiert, E314).
+   Satz zum CH-Zugang nach E351/E353 (offene Anmeldung bei Kursen im Ausland und online).
 3. sitemap.xml: lastmod der Methodik = Build-Stichtag.
 4. SHA256SUMS.txt neben website/ neu; Nachweis SEITEN.json (Dateien vorher/nachher mit SHA-256).
 Bricht ab, ohne etwas zu ändern, wenn eine Fundstelle nicht genau einmal vorkommt.
@@ -27,6 +28,9 @@ KI_ABSCHNITT = ('      <section class="content-section" aria-labelledby="ki">\n'
                 "Kurslink und Prüfdatum festgehalten, zu jeder Angabe ihre Herkunft. Über Aufnahme, Zweifelsfälle und "
                 "Veröffentlichung entscheidet der Betreiber.</p>\n"
                 "      </section>\n\n")
+CH_ALT = "«CH-Zugang: ja» steht, wenn ein Durchführungsort in der Schweiz genannt ist."
+CH_NEU = ("«CH-Zugang: ja» steht, wenn ein Durchführungsort in der Schweiz genannt ist oder wenn die Anmeldung zu einem Kurs "
+          "im Ausland oder online offen ist und der Anbieter keine Beschränkung nennt, etwa auf Wohnsitz oder Mitgliedschaft.")
 SITEMAP_ALT = "<loc>https://mediaskills.ch/methodik.html</loc><lastmod>"
 
 
@@ -44,8 +48,8 @@ def main():
     for s in SEITEN:
         t = (web / s).read_text(encoding="utf-8"); einmal(t, FUSS_ALT, s); t = t.replace(FUSS_ALT, FUSS_NEU.format(d=d))
         if s == "methodik.html":
-            for a in (PRUEF_ANKER, KI_ANKER): einmal(t, a, s)
-            t = t.replace(PRUEF_ANKER, PRUEF_ANKER + PRUEF_SATZ).replace(KI_ANKER, KI_ABSCHNITT + KI_ANKER)
+            for a in (PRUEF_ANKER, KI_ANKER, CH_ALT): einmal(t, a, s)
+            t = t.replace(PRUEF_ANKER, PRUEF_ANKER + PRUEF_SATZ).replace(KI_ANKER, KI_ABSCHNITT + KI_ANKER).replace(CH_ALT, CH_NEU)
         neu[s] = t
     sm = (web / "sitemap.xml").read_text(encoding="utf-8"); einmal(sm, SITEMAP_ALT, "sitemap.xml")
     i = sm.index(SITEMAP_ALT) + len(SITEMAP_ALT); alt_lm = sm[i:i + 10]; datetime.date.fromisoformat(alt_lm)
@@ -54,10 +58,10 @@ def main():
     for f, t in neu.items(): (web / f).write_text(t, encoding="utf-8", newline="")
     summen = "".join(f"{sha(p.read_bytes())}  website/{p.name}\n" for p in sorted(web.iterdir()) if p.is_file())
     (rel / "SHA256SUMS.txt").write_text(summen, encoding="utf-8", newline="")
-    (rel / "SEITEN.json").write_text(json.dumps({"auftrag": ["E311", "E312", "E314"], "stichtag": st.isoformat(), "fusszeile": f"Stand der Angaben: {d}",
+    (rel / "SEITEN.json").write_text(json.dumps({"auftrag": ["E311", "E312", "E314", "E353"], "stichtag": st.isoformat(), "fusszeile": f"Stand der Angaben: {d}",
         "sitemap_methodik_lastmod": [alt_lm, st.isoformat()], "vorher": vorher,
         "nachher": {f: sha((web / f).read_bytes()) for f in neu}}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"OK Seiten nachgeführt: Fusszeile «Stand der Angaben: {d}» in {len(SEITEN)} Seiten, Methodik +2 Absätze, sitemap {alt_lm} → {st}")
+    print(f"OK Seiten nachgeführt: Fusszeile «Stand der Angaben: {d}» in {len(SEITEN)} Seiten, Methodik +2 Absätze und Satz CH-Zugang, sitemap {alt_lm} → {st}")
 
 
 if __name__ == "__main__":

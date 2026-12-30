@@ -86,9 +86,9 @@ def main():
     check("P02a", "Marktzuordnung: jede Datei nur ihr Markt, Daten = Smart je Markt, 0 doppelt, 0 fehlend gegenüber P28",
           not fehl and len(alle) == len(set(alle)) and set(alle) == set(p28ids), "; ".join(fehl) + f" {len(alle)} / P28 {len(p28ids)}")
     reihe = list(prot["maerkte"])
-    check("P02b", "Ladereihenfolge der Märkte CH, dann übrige alphabetisch (E247); index.html lädt Daten, Smart, app-v44.js",
+    check("P02b", "Ladereihenfolge der Märkte CH, dann übrige alphabetisch (E247); index.html lädt Daten, Smart, app-v45.js",
           reihe == ["CH"] + sorted(set(reihe) - {"CH"}) and prot["ladereihenfolge"] == [prot["maerkte"][m]["daten"] for m in reihe]
-          + [prot["maerkte"][m]["suche"] for m in reihe] + ["app-v44.js"], f"{reihe}")
+          + [prot["maerkte"][m]["suche"] for m in reihe] + ["app-v45.js"], f"{reihe}")
     # V1 Vertrag: Soll gleich in allen Datendateien, Geladen-Meldung, meta gleich und nicht überschrieben
     kat = jsdom_eval(web, prot["ladereihenfolge"][:-1], "window.MEDIA_SKILLS_KATALOG")
     metas = [jsdom_eval(web, [prot["maerkte"][m]["suche"]], "window.MEDIA_SKILLS_SMART_DATA.meta") for m in reihe]
@@ -169,7 +169,7 @@ def main():
           prot["website_byte"] <= 9 * 1024 * 1024 and d <= 2048,
           f"website/ {prot['website_byte']} Byte; Erstbesuch P28 {sum(e28.values())}, P29 {sum(e29.values())}, Differenz {d:+d} Byte "
           f"(Daten+Smart {sum(v for k, v in e29.items() if k[:5] in ('daten', 'suche')) - sum(v for k, v in e28.items() if k[:5] in ('daten', 'suche')):+d}, "
-          f"App {e29['app-v44.js'] - e28['app-v43.js']:+d}, index.html {e29['index.html'] - e28['index.html']:+d})")
+          f"App {e29['app-v45.js'] - e28['app-v43.js']:+d}, index.html {e29['index.html'] - e28['index.html']:+d})")
     # ---------- P13 zwei Bauten ----------
     B = tmp / "rel_b"; r = bau(S0, B, "--jetzt", jetzt)
     check("P13", "Zwei Bauten: gesamtes Release samt Bauprotokoll und SHA256SUMS.txt bytegleich", r.returncode == 0 and baum(A) == baum(B),
