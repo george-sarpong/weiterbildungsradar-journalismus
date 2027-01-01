@@ -1,8 +1,8 @@
-# P34 AT Lauf 051 Runde 2: drei Detailseiten APA-Campus
-stichtag=2026-12-29
+# P34 AT Lauf 053 Runde 1: Einstiegsseiten, Sitemaps, unbelegte Kurse
+stichtag=2027-01-01
 ids=
 nur_ids=ja
 volltext=ja
 links=ja
-textgrenze=40000
+textgrenze=60000
 zusatz=ja
