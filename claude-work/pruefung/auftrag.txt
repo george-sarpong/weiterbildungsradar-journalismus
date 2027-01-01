@@ -1,4 +1,4 @@
-# P34 AT Lauf 053 Runde 1: Einstiegsseiten, Sitemaps, unbelegte Kurse
+# P34 AT Lauf 053 Runde 2: Kursübersichten und Kursseiten
 stichtag=2027-01-01
 ids=
 nur_ids=ja
