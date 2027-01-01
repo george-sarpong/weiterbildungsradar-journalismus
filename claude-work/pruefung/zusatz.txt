@@ -1,19 +1,6 @@
-# P34 AT Lauf 053 Runde 6: neue Termine bei Altangeboten, WordPress Atelier 04
-ANB-1462	https://www.atelier04.at/wordpress/aufbau
-ANB-1462	https://www.atelier04.at/wordpress/intensivkurs-aufbau
-ANB-1462	https://www.atelier04.at/wordpress/intensivkurs-grundlagen
-ANB-0011	https://oema.at/seminare/das-oesterreichische-gesundheitssystem-entschluesselt/
-ANB-0011	https://oema.at/seminare/tiktok-erfolgreich-nutzen/
-ANB-0011	https://oema.at/seminare/lehrgang-ki-kompakt/
-ANB-0011	https://oema.at/seminare/auf-den-ton-kommt-es-an-wie-sie-ihre-stimme-besser-nutzen/
-ANB-0011	https://oema.at/seminare/magazinkritik/
-ANB-0011	https://oema.at/seminare/bildgenerierung-videoproduktion-und-ki/
-ANB-0011	https://oema.at/seminare/medienrecht-ki-ki-kompakt/
-ANB-0011	https://oema.at/seminare/auf-den-ton-kommt-es-an-wie-sie-ihre-stimme-besser-nutzen-2/
-ANB-0011	https://oema.at/seminare/journalistisches-schreiben-kompakt/
-ANB-0030	https://www.plus.ac.at/universitaetslehrgang-sportjournalismus/
-ANB-0030	https://www.plus.ac.at/postgraduale-weiterbildung/universitaetslehrgaenge-plus/sportjournalismus/
-ANB-0008	https://radiofabrik.at/workshops/radio-basics/basisworkshop/
-ANB-0003	https://www.commit.at/veranstaltungen/details/deine-sendung-als-erfolgreicher-podcast-1
-ANB-0018	https://weiterbildung.hochschule-burgenland.at/
-ANB-0009	https://www.apa-campus.at/de/e/moderation-und-interviews-professionell-f%C3%BChren-672
+# P34 AT Lauf 053 Runde 7: AMT-Termine, Effizient schreiben
+ANB-1465	https://www.dasamt.at/termine/
+ANB-0011	https://oema.at/seminare/effizient-schreiben_1/
+ANB-0011	https://oema.at/seminare/social-media-ki-2/
+ANB-0011	https://oema.at/seminare/freier-journalismus-unternehmensgruendung-life-hacks/
+ANB-0019	https://www.postgraduatecenter.at/weiterbildungsprogramme/kommunikation-medien/medienkompetenz/

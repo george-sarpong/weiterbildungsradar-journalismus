@@ -1,4 +1,4 @@
-# P34 AT Lauf 053 Runde 6: neue Termine bei Altangeboten
+# P34 AT Lauf 053 Runde 7: AMT-Termine, Effizient schreiben
 stichtag=2027-01-01
 ids=
 nur_ids=ja
