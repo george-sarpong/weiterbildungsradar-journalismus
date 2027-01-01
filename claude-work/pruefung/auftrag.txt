@@ -1,4 +1,4 @@
-# P34 AT Lauf 053 Runde 4: Kursseiten WIFI NÖ und Tirol
+# P34 AT Lauf 053 Runde 5: Detailseiten fjum, FH JOANNEUM, Universität Graz
 stichtag=2027-01-01
 ids=
 nur_ids=ja
