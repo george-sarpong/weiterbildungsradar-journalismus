@@ -1,4 +1,4 @@
-# P34 AT Lauf 053 Runde 3: Kursseiten
+# P34 AT Lauf 053 Runde 4: Kursseiten WIFI NÖ und Tirol
 stichtag=2027-01-01
 ids=
 nur_ids=ja
