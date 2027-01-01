@@ -16,6 +16,21 @@ PROTOKOLL_ZEILEN = 14338   # Zeilen des Protokolls auf c161845; spätere Läufe 
 GEWOLLT = {("AT-PROD-OFFER-196", "publikationsstatus"): "HOLD",   # E346, Lauf 050
            ("AT-PROD-OFFER-196", "publikationsgrund"): "ARCHIV: österreichisches Recht, in der Schweiz nicht anwendbar (E345; E346)"}
 
+# E360: gewollte Änderungen an bestehenden AT-Angeboten (Läufe 053 und 054), nur diese Kennungen werden zurückgerechnet
+NACHGEFUEHRT = {f"AT-PROD-OFFER-{n}" for n in "008 015 028 036 049 051 084 135 138 204 212 215 218 222 134 168 186 191 198 201".split()}
+PROTOKOLL_VOR_053 = 21856   # Zeilen des Protokolls nach Lauf 052 (mit Kopf)
+
+
+def zurueck(z, ix):
+    """Nimmt die Protokollzeilen ab Lauf 053 der Kennungen NACHGEFUEHRT in umgekehrter Reihenfolge zurück; der Wert muss dem Protokoll entsprechen."""
+    zeile = {r[ix["id"]]: r for r in z}
+    with open(R / "paket3/out/master_nachtraege_protokoll.csv", encoding="utf-8-sig", newline="") as f: p = list(csv.DictReader(f))[PROTOKOLL_VOR_053 - 1:]
+    for q in reversed(p):
+        if q["id"] not in NACHGEFUEHRT: continue
+        r = zeile[q["id"]]; assert r[ix[q["feld"]]] == q["neu"], (q["id"], q["feld"])
+        r[ix[q["feld"]]] = q["alt"]
+        if q["h_feld"]: r[ix[q["h_feld"]]] = q["h_alt"]
+
 
 def altbestand(pfad):
     """Bytes des Stands c161845, zurückgerechnet aus dem aktuellen Stand (E347)."""
@@ -24,6 +39,7 @@ def altbestand(pfad):
     z = list(csv.reader(io.StringIO(roh.decode("utf-8"), newline=""))); ix = {c.lstrip("\ufeff"): i for i, c in enumerate(z[0])}
     neu = lambda k: k.startswith("NEU_") and k[4:].isdigit() and int(k[4:]) >= 48
     alt = [r for r in z[1:] if not neu(r[ix["kohorte"]])]
+    zurueck(alt, ix)
     for r in alt:
         for (i, c), wert in GEWOLLT.items():
             if r[ix["id"]] == i and r[ix[c]] == wert and r[ix["h_" + c]] == "OWNER_E346": r[ix[c]], r[ix["h_" + c]] = "nicht erfasst", "LEER"
@@ -34,7 +50,7 @@ def altbestand(pfad):
 
 
 F1, F2, OK = T.FREI1, T.FREI2, T.OK
-TESTDATEI = "999_20261231_kernliste.csv"   # Datum nach dem jüngsten Lauf (K01 Laufnummern aufsteigend)
+TESTDATEI = "999_20271231_kernliste.csv"   # Datum nach dem jüngsten Lauf (K01 Laufnummern aufsteigend)
 
 
 def lauf(zeilen):
