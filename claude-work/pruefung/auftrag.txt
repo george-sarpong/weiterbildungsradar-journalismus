@@ -1,4 +1,4 @@
-# P34 AT Lauf 053 Runde 5: Detailseiten fjum, FH JOANNEUM, Universität Graz
+# P34 AT Lauf 053 Runde 6: neue Termine bei Altangeboten
 stichtag=2027-01-01
 ids=
 nur_ids=ja
