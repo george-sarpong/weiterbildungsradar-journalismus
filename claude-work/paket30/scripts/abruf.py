@@ -269,7 +269,7 @@ TEXTGRENZE = 9000    # P31b: Länge des Haupttexts im Volltext (ORSYS-Terminlist
 LINK_RE = re.compile(r"<a\b[^>]*?href\s*=\s*[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", re.I | re.S)
 
 
-def links_von(roh, basis, n=400):
+def links_von(roh, basis, n=1500):   # P34 Lauf 053: 400 schnitt die Kurslinks der WIFI-Kategorieseiten ab
     """Absolute http(s)-Ziele mit Linktext (ohne Markup, ≤ 120 Zeichen), je Ziel einmal, höchstens n."""
     aus, gesehen = [], set()
     for m in LINK_RE.finditer(roh):
